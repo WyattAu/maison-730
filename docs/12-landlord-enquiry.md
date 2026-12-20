@@ -4,7 +4,7 @@
 
 ## Before sending
 
-- [ ] Identify the correct addressee. If the landlord is an agent or factor, address them; if it is Glasgow City Council (the box sits beside Botanic Gardens land), use the council's property/enquiries route instead of this template and expect a tender process.
+- [ ] **Addressee: almost certainly Glasgow City Council.** The box stands in a gap between the dwarf wall and railings enclosing the Botanic Gardens (HES LB32515 statement of special interest), the Gardens' own address is 730 Great Western Road, and the gardens are owned and operated by Glasgow City Council. The gardens' gates and boundary railings at 730 are separately listed (LB32511, group with the box's setting). Route the enquiry to GCC's commercial property / land and property team via glasgow.gov.uk, and expect a leasing policy or informal tender rather than a private negotiation. Verify ownership from the letting listing or title before sending anything else.
 - [ ] Fill every `[placeholder]`; delete the business-description lines that do not apply.
 - [ ] Send from the name your other businesses trade under (credibility), attach nothing in the first email.
 - [ ] Log the send date in docs/07; no reply in 7 days, phone, then 7 more, then chase in writing.
@@ -57,5 +57,20 @@ Maison 730
 
 - Tenant churn at this box (4+ operators since 2004) strengthens your negotiating position: you are offering a 5-year fixed commitment with a premium, quiet, licence-compliant concept. Ask for rent to reflect it; docs/04 budgets £7,500/yr and the 2017 ask was £5,220.
 - Reveal no revenue numbers, no COGS, no EBITDA. The "business-plan summary on request" is a one-pager you prepare separately; it shows the concept and your other businesses, not the model.
-- Get the late-hours answer in writing before paying any deposit, even a holding deposit. If they pre-variagree verbally, still ask for the email; docs/07 requires it.
+- Get the late-hours answer in writing before paying any deposit, even a holding deposit. If they pre-agree verbally, still ask for the email; docs/07 requires it.
 - If they refuse 03:00 but hint 01:00/02:00 is possible, that is the ladder in docs/07 Gate 1: 02:00 is minimum viable; below that, pivot or walk.
+
+## If the addressee is Glasgow City Council (likely here)
+
+The evidence (box in the gardens' boundary, gardens owned by GCC, unit address 730 GWR) points to a council landlord. If confirmed, replace the opening line with a council-shaped framing and add these asks:
+
+**Opening line:** *"I am writing to ask whether the former police call box at the Botanic Gardens gate, 730 Great Western Road (LB32515), is available to lease, and what process the council uses for letting it."*
+
+**Add to the asks list:**
+
+9. **Asset status**: is the box on the council's asset register, who holds repair responsibility for the listed fabric, and what condition survey exists?
+10. **Letting process**: does the council lease the unit by informal tender, and what is the timetable?
+
+**Tone shift for a council landlord:** lead with public benefit alongside commercial credibility. The one-paragraph description gains a closing line: *"The concept serves the Gardens' 400,000+ annual visitors and the evening economy at the Queen Margaret Drive gateway, targets a 5 food-hygiene rating, and keeps a listed heritage structure in active, maintained use, which the council's own guidance on police-box reuse encourages."* Cite HES's reuse guidance if useful; HES's 2025 blog names the Botanics box as a food-use exemplar (Westend Roasters).
+
+**What changes in the deal:** expect standard council lease terms (often no rent review flexibility you can negotiate away, but also no upward-only surprises), a longer process, and the licensing committee relationship mattering even more: the council is landlord, licensing authority, and (via ward councillors) neighbour in one.

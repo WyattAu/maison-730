@@ -10,7 +10,7 @@
 
 ## The site itself is a constraint, not just an asset
 
-The GWR/Queen Margaret Drive box is **Category B listed** (Gilbert MacKenzie & Trench, c.1935, HES designation LB32515). Any interior or exterior alteration needs **Listed Building Consent (LBC)**. Food use has precedent (the box type is being reused citywide; a comparable box currently trades as Westend Roasters), so the strategy is:
+The GWR/Queen Margaret Drive box is **Category B listed** (Gilbert MacKenzie & Trench, c.1935, HES designation LB32515; statutory address "Great Western Road and Queen Margaret Drive, Botanic Gardens": it stands in the gardens' boundary railings, and those gates and railings at 730 Great Western Road are separately listed, LB32511). The Gardens are owned and operated by Glasgow City Council, so the likely landlord is the council. Any interior or exterior alteration needs **Listed Building Consent (LBC)**. Food use has precedent (the box type is being reused citywide; a comparable box currently trades as Westend Roasters), so the strategy is:
 
 1. **Minimal-intervention fit-out**: freestanding equipment, no fixings into listed cast iron.
 2. **No extract penetrations**: electric-only, zero-fryer, contact-press + dispensers. This is also the strongest possible pitch to licensing and residents.
