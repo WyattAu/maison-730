@@ -1,0 +1,63 @@
+# 13: Evidence Register
+
+**Rule: no number enters a decision without a classification.** Every load-bearing figure in this repo is one of three states: **VERIFIED** (primary source cited), **DERIVED** (computed by `maison730`, locked by a test), or **ASSUMED** (marked, with the measurement that upgrades it). A figure quoted in a decision without its marker is a guess; guesses are treated as review blockers. Run `python -m maison730 --markdown` and `pytest` before any docs edit; this register is updated in the same commit as any parameter change.
+
+## VERIFIED (primary source on file)
+
+| ID | Figure | Source |
+|---|---|---|
+| V-1 | NLW 21+: £12.71 (1 Apr 2026), £13.21 (1 Apr 2027) | gov.uk LPC announcements + SI 2026/357 |
+| V-2 | Employer NI 15% above £96/wk secondary threshold, frozen | gov.uk rates-and-thresholds-for-employers-2026-to-2027 |
+| V-3 | Employment Allowance £10,500, one per connected group | HMRC EA guidance; NIM06560 |
+| V-4 | Rolled-up holiday 12.07% for irregular-hours contracts | gov.uk holiday entitlement; WTR reg 15B(3)(b) |
+| V-5 | Pension: 3% of qualifying earnings £6,240–£50,270, trigger £10,000 | The Pensions Regulator |
+| V-6 | VAT: registration £90,000 taxable turnover incl. zero-rated, frozen through 2027/28; hot takeaway food/drinks/chocolate standard-rated | gov.uk VAT thresholds; Budget 2026 OOTLAR Annex A |
+| V-7 | LHC licence: £233 3-year grant; £97 = 6-week temporary only; 28-day consultation; 03:00 policy cap outwith city centre | GCC fee schedule + LHC guidance |
+| V-8 | Site: Cat B listing LB32515, statutory address "Great Western Road and Queen Margaret Drive, Botanic Gardens"; gates/railings at 730 also listed (LB32511); gardens owned by Glasgow City Council | HES portal; Friends of the Gardens |
+| V-9 | Subway: 06:30–23:40 Mon–Sat (first Hillhead train 06:36/06:38), 4-min peak headways 08:00–10:00, **10:00 Sunday start** | SPT; glasgowsubway.org timetable pages |
+| V-10 | Botanic Gardens open from 07:00, free entry | Friends of the Gardens; visitor guides |
+| V-11 | Òran Mór: One Mór club Thu 23:00–03:00, Fri/Sat 22:30–03:00, "only West End venue open until 3am"; 12–13 exit waves/month | oran-mor.co.uk |
+| V-12 | UoG term dates: ~31–33 full-presence weeks/yr | gla.ac.uk session dates 2026/27 |
+| V-13 | Competitor hours/prices, 13 venues (incl. Toastie Kitchin opening 1 Dec 2026) | docs/10, each row sourced |
+| V-14 | ONS commute timing: mean away-from-home work start 09:13 (TUS 2015); out-of-home activity ramp 07:50→09:00 (OTUS Mar 2023: 24%→42%) | ONS Time Use Survey |
+| V-15 | ONS SIC-56 survival: 54.9% at 3yr, 32.9% at 5yr (2020 births) | ONS business demography |
+| V-16 | Cost pass-through: ~60% to prices near-term (OBR); 86% long-run (NIESR) | OBR 2025; NIESR NiGEM 2025 |
+| V-17 | VWRL (GBP, LSE): 5-yr price CAGR 8.2%, div yield 1.5% (Dec 2026) | IBKR market data, contract 108004916 |
+| V-18 | Sector benchmarks: gross margin 65–75%, labour 30–35%, net 3–8% | docs/11 §1, sourced per row |
+| V-19 | 536 GWR refused past-midnight (Aug 2025), granted 11:30pm on resubmission | GCC refs 25/01092, 25/01914 |
+
+## DERIVED (computed by `maison730`, locked by pytest)
+
+| ID | Figure | Where |
+|---|---|---|
+| D-1 | Loaded rates: £17.86/hr (£14 base), £19.16/hr (£15 base), ~£19.93 year-2 | `wages.py`, `tests/test_wages.py` |
+| D-2 | Blended COGS: 24.7% theoretical, 26.2–27.2% all-in | `menu.py`, `tests/test_menu.py` |
+| D-3 | Scenario EBITDA/RTC/P(loss): plan of record £16,963 / 236% / 11% | `scenarios.py`, `tests/test_pnl.py`, `tests/test_risk.py` |
+| D-4 | Break-evens £60.2k–£139.9k; margins of safety −6.7% to 26.8% | `feasibility.py`, bisection-verified |
+| D-5 | Morning marginal break-even: +£17.7k/yr ≈ 15 orders/day at £6 | `tests/test_pnl.py::test_morning_pilot_is_not_free_money` |
+| D-6 | 7-day 19.5h model: EBITDA −£103,623, P(loss) 100%, break-even ~£322k/yr | `tests/test_pnl.py::test_daily_19h_proposition_refuted` |
+| D-7 | Demand feasibility: 220–300 orders/wk; 10.6% egress conversion; 30% queue utilisation | `feasibility.py` |
+| D-8 | 07:30-vs-08:00 start delta: +2 staff-hrs/wk ≈ £1,722/yr ≈ 2 orders/day to self-fund | derived from D-1 rates |
+
+## ASSUMED (marked; each carries its upgrade measurement)
+
+| ID | Assumption | Current basis | Upgrade measurement |
+|---|---|---|---|
+| A-1 | Unit COGS per SKU (£0.82 chaud etc.) | operator prep estimates | supplier quotes + weighed portions; weekly COGS% check vs POS for weeks 1–4 |
+| A-2 | Plan-of-record revenue £120k (= 10.6% of Òran Mór egress + 1.5% subway day capture) | feasibility headroom argument (docs/09 §4) | POS orders/day vs One Mór calendar + footfall observation walk; 12-week gate |
+| A-3 | Morning tranche 07:30–08:00 volume (user proposal) | V-14 shows the national ramp peaks 08:00–10:00, so 07:30 catches the early tail; Gardens 07:00 open adds a non-commuter tranche | hourly POS buckets; keep 07:30 if the 07:30–08:00 bucket averages ≥2 orders/day (its wage cost) |
+| A-4 | REPRICE demand haircut 8% | planning guess for a post-launch rise | moot under plan of record (launch priced); if ever repricing, A/B month-1 |
+| A-5 | Baklava zero-rated | cake-like classification | written accountant confirmation before relying on the £0 line |
+| A-6 | EA claimable (+£3.7k/yr) | depends on company connection | accountant's written connected-companies opinion (docs/07 Gate 3) |
+| A-7 | 03:00 grantable at this site | V-7 policy cap + 536 GWR refusal precedent cuts both ways | licensing pre-application meeting (docs/07 Gate 1); fallback ladder fixed |
+| A-8 | Queue cap 40–60 orders/hr | industry rule-of-thumb for a single hatch | observed counts at the first sold-out gig night; set the true cap |
+| A-9 | Rent £7,500/yr | 2017 box ask £5,220; Edinburgh comparable £10,800 | landlord negotiation with docs/12 instrument |
+| A-10 | B2B pipeline +£3.6k/yr | Grosvenor capacity + 1 wedding/month conversion guess | events-manager pitch; count bookings per quarter |
+| A-11 | Box available to lease | unknown; last known tenant The Butter Box (Jul 2024) | Gate 0 enquiry (docs/12) , the email itself is the measurement |
+| A-12 | Waste buffer 1.5–2.5% | sector-normal planning figure | weekly waste log vs COGS% reconciliation, weeks 1–8 |
+
+## Governance
+
+- Any doc quoting an ASSUMED figure carries the A-id; docs/09 §7 risk register carries the measurement owners.
+- When an ASSUMED upgrade lands (measurement or source), update the register and the dependent docs in one commit; the tests pin every DERIVED figure so silent drift fails CI.
+- Voice-lint strict + pytest run on every push; the em-dash, filler, hedge and decoration bans keep the register readable.

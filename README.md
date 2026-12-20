@@ -52,6 +52,7 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/10-competitive-intel.md` | 13 competitors verified, the 23:00 gap, pricing headroom, Toastie Kitchin threat |
 | `docs/11-benchmarks.md` | sector economics, survival base rates, pass-through evidence, licensing precedent, rent/CapEx sanity |
 | `docs/12-landlord-enquiry.md` | ready-to-send landlord email draft: Gate 0 + Gate 1 instrument, ask-by-ask rationale, negotiation notes |
+| `docs/13-evidence-register.md` | every number classified VERIFIED (cited) / DERIVED (test-locked) / ASSUMED (with upgrade measurement) |
 | `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `cli` |
 | `tests/` | pytest suite locking every headline figure |
 
@@ -73,6 +74,7 @@ This repo now carries a full evidence layer beyond the corrected P&L:
 - [x] Model + tests (38 tests, CI on every push)
 - [x] Deep analysis: Monte Carlo, competitor OSINT, site/demand, benchmarks (docs/09–11)
 - [x] **Plan of record defined**: R-signature-120k, signature-tier launch pricing, seasonal rosters, licensing ladder, exit triggers
+- [x] **Evidence register** (docs/13): every number VERIFIED / DERIVED / ASSUMED-with-measurement; no figure enters a decision unclassified
 - [ ] **Gate 0: confirm 730D is actually available to lease** (The Butter Box held it Jul 2024)
 - [ ] Gates 1–3 diligence (docs/07), **nothing is spent before these clear**
 - [ ] Fit-out, licence application, first trade

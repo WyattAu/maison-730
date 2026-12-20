@@ -41,11 +41,12 @@ Marketing claim (competitor-verified, docs/10): **"the only non-chain food on Gr
 
 | Source | Fact | Implication |
 |---|---|---|
-| SPT | Subway runs 06:30–23:40 Mon–Sat, 4-min headways before 08:00; first Hillhead train 06:36/06:38 | real commuter wave through Hillhead (busiest West End station, ~400m walk from the corner), Thu–Sat mornings |
+| SPT | Subway runs 06:30–23:40 Mon–Sat, 4-min headways **08:00–10:00** (6-min before 08:00); first Hillhead train 06:36/06:38 | real commuter wave through Hillhead (busiest West End station, ~400m walk from the corner), Thu–Sat mornings |
 | SPT | **Sunday: no service until 10:00** | zero Sunday commuter wave; Sunday morning = dog walkers and garden strollers only |
-| Glasgow Botanic Gardens | open from 07:00 daily, free entry | morning dog-walker/gate traffic passes the door |
+| ONS Time Use Survey | mean away-from-home work start **09:13** (2015); out-of-home activity on a weekday climbs 07:50→09:00 (Mar 2023: 24%→42%) | the commute ramp builds 07:50–08:50 and peaks 08:00–10:00; a 07:30 open catches the early tail, not the peak |
+| Glasgow Botanic Gardens | open from 07:00 daily, free entry | morning dog-walker/gate traffic passes the door; a non-commuter tranche the commuter timing ignores |
 | Competitors (docs/10) | Cottonrake 8:00, its café 8:30, Subway 8:00, GDK 11:00, Papercup 9:00 | before 08:00: no hot food, no independent coffee in the catchment |
-| Tenant history | all 4 predecessors opened 9:00 or later (butter box 9–4) | morning demand at this exact spot is unproven; nobody ever tested 07:30 |
+| Tenant history | all 4 predecessors opened 9:00 or later (Butter Box 9–4) | morning demand at this exact spot is unproven; nobody ever tested 07:30 |
 
 **The economics (model output, locked in tests):**
 
@@ -57,14 +58,14 @@ Marketing claim (competitor-verified, docs/10): **"the only non-chain food on Gr
 | Success demand (+£25k/yr, ~20/day) | **≈ +£4.7k/yr** |
 | No espresso CapEx required | batch brew (£3.00) + bought-in croissant (£3.80, zero-rated ambient) |
 
-**The pilot protocol (adopt before committing):**
+**The pilot protocol (07:30 start is the operator decision; the count is the referee):**
 
-1. Run the morning window as a **counted 4-week pilot** starting at **08:00 Thu–Sat, 09:00 Sun** (Sunday has no commuter wave; 08:00 catches the commute wave and avoids the darkest hour; 07:30 is the summer stretch goal, Apr–Sep).
-2. Count orders/day on the POS, hourly buckets. Winter mornings (dark until ~08:45 Nov–Jan) are structurally weaker: if the pilot runs Oct–Mar, judge it on the April figures, not the January ones.
-3. **Decision rule**: ≥15 orders/day average by week 3 → adopt 07:30 (summer) / 08:00 (winter) permanently and add the morning daypart to the plan of record. 10–15/day → keep 08:00 Thu–Sat only. **<10/day → revert to 10:30**; the window does not pay its wages.
+1. **Open 07:30 Thu–Sat, 08:00 Sun** (Sunday has no commuter wave until 10:00; 08:00 Sunday still catches gardens traffic). Rationale for 07:30 over 08:00: it captures the 07:15–07:50 pre-8am commute tranche for workers on 08:00 starts, plus the early dog-walker cohort. National timing evidence (V-14) shows the commute *peak* is 08:00–10:00, so the 07:30 tranche is the early tail: **ASSUMED A-3**, and the extra half-hour costs only 2 staff-hrs/wk ≈ **£1,722/yr ≈ 2 orders/day** (D-8) , nearly free as a demand-measurement window.
+2. **Count hourly POS buckets** (07:30–08:00, 08:00–09:00, 09:00–10:30) plus orders/day. Winter mornings (dark until ~08:45 Nov–Jan) are structurally weaker: if the pilot runs Oct–Mar, judge it on the April figures, not the January ones.
+3. **Decision rule**: ≥15 orders/day average by week 3 → morning window becomes permanent (add to plan of record). Keep the 07:30 start only if the **07:30–08:00 bucket averages ≥2 orders/day** (that is its self-funding threshold, D-8); otherwise shift the start to 08:00 and keep the window. **<10 orders/day → revert to 10:30**; the window does not pay its wages.
 4. Staffing note: a 07:30 Thursday start clashes with morning lectures for the under-21 student crew; the morning shift needs either a dedicated early hire or a senior split shift. Solve this before the pilot, not during.
 
-The morning window is a **measured bet, not a plan assumption**: at 14+ orders/day it adds ~£4–5k/yr; below 10 it subtracts ~£3k. The count decides.
+The morning window is a **measured bet, not a plan assumption**: at 15+ orders/day it adds ~£4–5k/yr; below 10 it subtracts ~£3k. The count decides (register A-3).
 
 ## Hours-demand inventory: why "07:30–03:00, seven days" fails quantitatively
 
