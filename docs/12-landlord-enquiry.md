@@ -26,7 +26,7 @@ I run [business name] in Glasgow, and I am planning a small specialist kiosk for
 
 Questions I would need answered before we discuss terms:
 
-1. Availability: is the box currently let? I believe a bakery traded from it in 2024; if there is a sitting tenancy, when does it end?
+1. Availability: is the box currently let? Public listings show a bakery trading from it in 2024; if there is a sitting tenancy, when does it end?
 2. Rent: the asking rent, the review basis, and whether you would consider a fixed rent for an initial five-year term.
 3. Service charge: is there one, and what does it cover?
 4. Rates: is the tenant the ratepayer, and does the box have an entry on the valuation roll? My model assumes Small Business Bonus Scheme relief.
@@ -55,7 +55,7 @@ Maison 730
 
 ## Negotiation notes (do not put in the email)
 
-- Tenant churn at this box (4+ operators since 2004) is leverage: you are offering a 5-year fixed commitment with a premium, quiet, licence-compliant concept. Ask for the rent to reflect it; docs/04 budgets £7,500/yr and the 2017 ask was £5,220.
+- Tenant churn at this box (4+ operators since 2004) strengthens your negotiating position: you are offering a 5-year fixed commitment with a premium, quiet, licence-compliant concept. Ask for rent to reflect it; docs/04 budgets £7,500/yr and the 2017 ask was £5,220.
 - Reveal no revenue numbers, no COGS, no EBITDA. The "business-plan summary on request" is a one-pager you prepare separately; it shows the concept and your other businesses, not the model.
 - Get the late-hours answer in writing before paying any deposit, even a holding deposit. If they pre-variagree verbally, still ask for the email; docs/07 requires it.
 - If they refuse 03:00 but hint 01:00/02:00 is possible, that is the ladder in docs/07 Gate 1: 02:00 is minimum viable; below that, pivot or walk.
