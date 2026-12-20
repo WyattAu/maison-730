@@ -1,5 +1,7 @@
 # 07: Diligence Checklist (before spending a single pound)
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **Four gates decide everything. Gate 0 comes first because nothing else matters if the box isn't actually available.**
 
 ## Gate 0: Availability of 730D itself

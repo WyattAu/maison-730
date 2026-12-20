@@ -1,5 +1,7 @@
 # 13: Evidence Register
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **Rule: no number enters a decision without a classification.** Every load-bearing figure in this repo is one of three states: **VERIFIED** (primary source cited), **DERIVED** (computed by `maison730`, locked by a test), or **ASSUMED** (marked, with the measurement that upgrades it). A figure quoted in a decision without its marker is a guess; guesses are treated as review blockers. Run `python -m maison730 --markdown` and `pytest` before any docs edit; this register is updated in the same commit as any parameter change.
 
 ## VERIFIED (primary source on file)

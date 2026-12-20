@@ -1,5 +1,7 @@
 # 01: Concept & Brand
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **Maison 730** (working name; alternates: *No. 730 Cacao*), a 4ft × 4ft heritage police box at **730D Great Western Road, Glasgow**, trading as a quiet-luxury Parisian *croque & chocolat* window: refined cacao destination by day, two-item express hatch after the Òran Mór clubs kick out.
 
 ## Positioning

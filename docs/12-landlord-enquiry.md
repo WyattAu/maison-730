@@ -1,5 +1,7 @@
 # 12: Landlord enquiry draft (Gate 0 + Gate 1 instrument)
 
+*Doc control: v1.0, 2026-12-20, DRAFT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **Status: DRAFT, ready to personalise and send.** Purpose: one round-trip that answers Gate 0 (is the box available), extracts written consent in principle to 03:00 Fri/Sat trading (Gate 1), and surfaces the lease facts (rates status, rent basis, utilities) before any deposit is paid. The evidence points to a Glasgow City Council landlord (the box stands in the gardens' council-owned boundary railings, and the Gardens' address is 730 GWR); the email below is worded to work for a council or a private landlord either way, with council-specific extras in the notes.
 
 ## Before sending

@@ -1,5 +1,7 @@
 # 05: Operations & SOPs
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **Design principle: a brand-new staffer at 2:30am only ever unwraps and presses. All judgement happens at prep, all compliance happens on laminates.**
 
 ## Rosters (policy-compliant, 03:00 late close)

@@ -1,5 +1,7 @@
 # 11: Industry Benchmarks & External Evidence (Dec 2026)
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **The plan's cost lines are mostly conservative against the sector, rent and CapEx are well below comparable; pricing headroom is real. But two assumptions look optimistic: labour is ~39% of revenue in the capped scenario (sector band 30–35%), and the late-hours licence is assumed grantable to 03:00 when a near-identical GWR premises was refused past-midnight as recently as Aug 2025. The single most underweighted force is the wage escalator compounding against a fixed revenue forecast.**
 
 ## 1. Sector economics (UK café/coffee 2024–26)

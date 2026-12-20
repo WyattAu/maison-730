@@ -1,5 +1,7 @@
 # Maison 730: 730D Great Western Road
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **Business plan, financial model, and ops documentation for a 4ft × 4ft heritage police box kiosk** trading as a quiet-luxury Parisian *croque & chocolat* window opposite Òran Mór, Glasgow.
 
 ## Verdict (read this first)
@@ -53,6 +55,10 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/11-benchmarks.md` | sector economics, survival base rates, pass-through evidence, licensing precedent, rent/CapEx sanity |
 | `docs/12-landlord-enquiry.md` | ready-to-send landlord email draft: Gate 0 + Gate 1 instrument, ask-by-ask rationale, negotiation notes |
 | `docs/13-evidence-register.md` | every number classified VERIFIED (cited) / DERIVED (test-locked) / ASSUMED (with upgrade measurement) |
+| `docs/14-risk-register.md` | formal register: L×I scoring, matrix, 14 ID'd risks with owners, deep dives, 8 escalation triggers |
+| `docs/15-decision-analysis.md` | gated decisions D1–D5 with modelled branches + exogenous-event plays D6–D8 |
+| `docs/16-data-room-index.md` | question-by-question map for landlord, licensing, accountant, investor; reconciliation statement |
+| `docs/17-roadmap.md` | 4 dated phases, Gate 0 → first trade, with exit criteria per phase |
 | `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `cli` |
 | `tests/` | pytest suite locking every headline figure |
 

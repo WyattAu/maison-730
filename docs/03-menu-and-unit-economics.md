@@ -1,5 +1,7 @@
 # 03: Menu & Unit Economics
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **Every ingredient does double or triple duty; 11 shared ingredients across 8 core SKUs; nothing perishable crosses the Sunday–Wednesday closure.** Generated from `maison730.menu`, run `python -m maison730 --markdown --section menu` to re-render.
 
 ## Core menu (prices VAT-inclusive)

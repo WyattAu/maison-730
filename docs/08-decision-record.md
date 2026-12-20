@@ -1,5 +1,7 @@
 # 08: Decision Record: what the audit changed and why
 
+*Doc control: v1.0, 2026-12-20, SUPERSEDED in part by docs/14–16, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 This repo exists because a second pass (CFO + UK compliance review, Dec 2026) stress-tested the original conversation plan. The concept survived; roughly a third of the arithmetic did not. Every correction below is enforced by a test in `tests/`.
 
 ## The five corrections that move money

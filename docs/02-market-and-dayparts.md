@@ -1,5 +1,7 @@
 # 02: Market & Dayparts
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **You cannot capture all the foot flow, and trying to would lower profit.** A 4×4 box has a physical queue cap (~40–60 orders/hour, only with <75s items), wage drag in dead hours, and a brand-coherence limit. The play is surgical dayparting.
 
 ## Resident pool (~57,200 within ~15 min walk)

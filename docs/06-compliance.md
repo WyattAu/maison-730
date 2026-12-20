@@ -1,5 +1,7 @@
 # 06: Compliance
 
+*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **Five things can kill this business faster than slow sales: the late-hours licence, the listed-building consent, VAT registration timing, Natasha's Law scoping, and the cheese rennet claim.** Everything below verified Dec 2026; sources in docs/07.
 
 ## 1. Late Hours Catering licence (Scotland): the make-or-break

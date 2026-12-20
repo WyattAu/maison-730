@@ -1,5 +1,7 @@
 # 10: Competitive Intelligence (verified Dec 2026)
 
+*Doc control: v1.0, 2026-12-20, CURRENT (watch items monthly), owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
 **The late-night gap is real, but it starts at 23:00, not 22:00, and the true rival for the 3am wave is GDK (4.7★, 100m away), not Domino's. On price: £4.80 hot chocolate is already at/above every visible Glasgow price; £9.00 croque sits in genuinely unoccupied territory between Subway's floor and Wee Paree's £16 brasserie anchor. One live threat: Toastie Kitchin opened on Byres Rd on 1 Dec 2026.**
 
 ## The competitor map (13 profiled)
