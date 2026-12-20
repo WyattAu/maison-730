@@ -1,0 +1,94 @@
+"""P&L scenario outputs — the headline numbers quoted in docs/.
+
+These tests lock the docs to the model: if a scenario output shifts
+(parameter change or bug), the docs table and these asserts move
+together.
+"""
+
+import pytest
+
+from maison730.pnl import NO_BONUS, TIERED_LEAD_BONUS, Scenario, BonusScheme, compute
+from maison730.roster import ROSTER_CAPPED, ROSTER_FULL, staff_hours
+from maison730.scenarios import SCENARIOS, run_all
+from maison730.vat import VatParams, VatStrategy
+
+
+def test_roster_hours():
+    # Policy-compliant late close (03:00): day 25 + late 15 + prep 5.
+    assert staff_hours(ROSTER_FULL) == pytest.approx(45.0)
+    # VAT-capped variant trims low-density daytime only.
+    assert staff_hours(ROSTER_CAPPED) == pytest.approx(39.0)
+
+
+def test_bonus_scheme_tiers():
+    assert TIERED_LEAD_BONUS.amount(10_000) == pytest.approx(500)   # 5% band
+    assert TIERED_LEAD_BONUS.amount(20_000) == pytest.approx(750 + 600)
+    assert TIERED_LEAD_BONUS.with_ni(20_000) == pytest.approx((750 + 600) * 1.15)
+    assert NO_BONUS.amount(50_000) == 0.0
+    assert BonusScheme(tiers=((0, 0),)).amount(-5_000) == 0.0
+
+
+def test_original_models_reproduce():
+    r = compute(SCENARIOS["A-day-only"])
+    assert r.ebitda == pytest.approx(-2_787, abs=5)     # was "-£1,580" pre-VAT/overheads
+
+    r = compute(SCENARIOS["B-full-four-day"])
+    assert r.ebitda == pytest.approx(-1_343, abs=5)     # was "+£7,070"
+
+    r = compute(SCENARIOS["C-surgical-30pct"])
+    assert r.wages == pytest.approx(43_121, abs=5)      # 45h roster, £19.16 loaded
+    assert r.ebitda == pytest.approx(3_120, abs=5)      # was "+£14,125"
+
+    r = compute(SCENARIOS["C-surgical-26pct"])
+    assert r.gross_profit == pytest.approx(77_885, abs=1)
+    assert r.ebitda == pytest.approx(6_874, abs=5)      # was "+£18,335" without VAT
+
+
+def test_refined_set_headlines():
+    assert compute(SCENARIOS["R-absorb-115k"]).ebitda == pytest.approx(12_126, abs=5)
+    assert compute(SCENARIOS["R-cap-88k"]).ebitda == pytest.approx(9_616, abs=5)
+    assert compute(SCENARIOS["R-cap-88k-ea"]).ebitda == pytest.approx(13_073, abs=5)
+    assert compute(SCENARIOS["R-reprice-115k"]).ebitda == pytest.approx(19_452, abs=5)
+    # vs the plan's claimed £27,199 — see docs/08 for the bridge.
+
+
+def test_stress_and_year_two():
+    r = compute(SCENARIOS["R-cap-88k-stress"])
+    assert r.ebitda < 0  # -20% revenue with a locked roster loses money
+
+    y2 = compute(SCENARIOS["R-cap-88k-ea-y2"])
+    y1 = compute(SCENARIOS["R-cap-88k-ea"])
+    assert y2.wages > y1.wages          # Apr-2027 NLW drag is real
+    assert 1_000 < (y1.ebitda - y2.ebitda) < 2_500
+
+
+def test_ea_relief_capped_at_ni_due():
+    r = compute(SCENARIOS["R-cap-88k-ea"])
+    assert 0 < r.ea_relief <= 10_500
+    # kiosk NI is well under the £10,500 allowance -> fully wiped
+    assert r.ea_relief == pytest.approx(3_667, abs=5)
+
+
+def test_no_unregistered_scenario_breaks_the_threshold():
+    # Lawfulness gate: any NONE-strategy scenario must sit under £90k.
+    for name, s in SCENARIOS.items():
+        r = compute(s)
+        if s.vat.strategy is VatStrategy.NONE:
+            assert r.revenue <= 90_000, f"{name} is unlawful (NONE strategy above threshold)"
+            assert not r.warnings
+
+
+def test_vat_warning_fires():
+    bad = Scenario(
+        name="bad", description="x", revenue=115_000, cogs_pct=0.26,
+        base_hourly=15.0, hours=45.0,
+        vat=VatParams(strategy=VatStrategy.NONE), bonus=NO_BONUS,
+    )
+    r = compute(bad)
+    assert r.warnings, "unregistered scenario above £90k must warn"
+
+
+def test_revenue_density_flagged_range():
+    for r in run_all():
+        # Every scenario must show its £/staff-hour so ambition is visible.
+        assert r.revenue_density > 0

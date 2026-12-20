@@ -1,0 +1,97 @@
+"""The scenario set. Every scenario is named and documented in docs/04.
+
+Historical naming from the conversation:
+  A = Daytime Only, B = Full 4-day + evening, C = Surgical Peak,
+  R = Refined (VAT-aware variants introduced by this repo).
+"""
+
+from .pnl import NO_BONUS, TIERED_LEAD_BONUS, Scenario, compute
+from .vat import VatParams, VatStrategy
+from .roster import ROSTER_CAPPED, ROSTER_FULL
+
+BASE_HOURLY = 15.00  # £/hr base pay, Apr-2026 roster year
+
+VAT_NONE = VatParams(strategy=VatStrategy.NONE)
+VAT_ABSORB = VatParams(strategy=VatStrategy.ABSORB)
+VAT_REPRICE = VatParams(strategy=VatStrategy.REPRICE)  # +20% on VATable, 8% haircut
+
+SCENARIOS: dict[str, Scenario] = {
+    # --- original conversation models, kept for comparison ------------
+    "A-day-only": Scenario(
+        name="A-day-only",
+        description="Thu-Sun daytime only (original Model A)",
+        revenue=60_600, cogs_pct=0.30, base_hourly=BASE_HOURLY,
+        hours=30.0, vat=VAT_NONE, bonus=NO_BONUS,
+    ),
+    "B-full-four-day": Scenario(
+        name="B-full-four-day",
+        description="Full 4-day + evening, 69 staff-hrs (original Model B)",
+        revenue=137_600, cogs_pct=0.30, base_hourly=BASE_HOURLY,
+        hours=69.0, vat=VAT_ABSORB, bonus=NO_BONUS,
+    ),
+    "C-surgical-30pct": Scenario(
+        name="C-surgical-30pct",
+        description="Surgical 45h/wk at 30% COGS (original Model C)",
+        revenue=105_250, cogs_pct=0.30, base_hourly=BASE_HOURLY,
+        roster=ROSTER_FULL, vat=VAT_ABSORB, bonus=NO_BONUS,
+    ),
+    "C-surgical-26pct": Scenario(
+        name="C-surgical-26pct",
+        description="Model C with the 26% COGS trade engineering applied",
+        revenue=105_250, cogs_pct=0.26, base_hourly=BASE_HOURLY,
+        roster=ROSTER_FULL, vat=VAT_ABSORB, bonus=NO_BONUS,
+    ),
+    # --- VAT-aware refined set (this repo's contribution) --------------
+    "R-absorb-115k": Scenario(
+        name="R-absorb-115k",
+        description="Refined plan as proposed (£115k, tiered bonus) with VAT absorbed",
+        revenue=115_000, cogs_pct=0.26, base_hourly=BASE_HOURLY,
+        roster=ROSTER_FULL, vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS,
+    ),
+    "R-cap-88k": Scenario(
+        name="R-cap-88k",
+        description="VAT-capped: hold revenue under £90k, trimmed daytime",
+        revenue=88_000, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        roster=ROSTER_CAPPED, vat=VAT_NONE, bonus=TIERED_LEAD_BONUS,
+    ),
+    "R-cap-88k-ea": Scenario(
+        name="R-cap-88k-ea",
+        description="VAT-capped + Employment Allowance (standalone company case)",
+        revenue=88_000, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        roster=ROSTER_CAPPED, vat=VAT_NONE, bonus=TIERED_LEAD_BONUS,
+        employment_allowance=True,
+    ),
+    "R-reprice-115k": Scenario(
+        name="R-reprice-115k",
+        description="VAT-registered with +20% on VATable items, 8% demand haircut",
+        revenue=115_000, cogs_pct=0.26, base_hourly=BASE_HOURLY,
+        roster=ROSTER_FULL, vat=VAT_REPRICE, bonus=TIERED_LEAD_BONUS,
+    ),
+    # --- stress and year-2 ---------------------------------------------
+    "R-cap-88k-stress": Scenario(
+        name="R-cap-88k-stress",
+        description="VAT-capped at -20% revenue (wet-summer downside)",
+        revenue=70_400, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        roster=ROSTER_CAPPED, vat=VAT_NONE, bonus=TIERED_LEAD_BONUS,
+    ),
+    "R-cap-88k-ea-y2": Scenario(
+        name="R-cap-88k-ea-y2",
+        description="Year 2 (from 1 Apr 2027): NLW £13.21 drag, wages +3.9%",
+        revenue=88_000, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        roster=ROSTER_CAPPED, vat=VAT_NONE, bonus=TIERED_LEAD_BONUS,
+        employment_allowance=True, wage_index=1.039,
+    ),
+}
+
+HEADER = [
+    "Scenario", "Revenue", "Gross profit", "Overheads", "Wages",
+    "Net VAT", "EA relief", "Lead bonus", "EBITDA", "RTC",
+]
+
+
+def run_all() -> list:
+    return [compute(s) for s in SCENARIOS.values()]
+
+
+def find(name: str) -> Scenario:
+    return SCENARIOS[name]
