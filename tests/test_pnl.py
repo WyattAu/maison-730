@@ -49,6 +49,10 @@ def test_refined_set_headlines():
     assert compute(SCENARIOS["R-cap-88k"]).ebitda == pytest.approx(9_616, abs=5)
     assert compute(SCENARIOS["R-cap-88k-ea"]).ebitda == pytest.approx(13_073, abs=5)
     assert compute(SCENARIOS["R-reprice-115k"]).ebitda == pytest.approx(19_452, abs=5)
+    # PLAN OF RECORD: launch priced for VAT via the signature tier
+    sig = compute(SCENARIOS["R-signature-120k"])
+    assert sig.ebitda == pytest.approx(14_946, abs=5)
+    assert sig.ebitda > compute(SCENARIOS["R-absorb-115k"]).ebitda
     # vs the plan's claimed £27,199 — see docs/08 for the bridge.
 
 

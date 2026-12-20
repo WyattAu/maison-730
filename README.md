@@ -4,11 +4,14 @@
 
 ## Verdict (read this first)
 
-The original plan claimed **~£27.2k/yr hands-off EBITDA (RTC 378%)**. A full CFO + compliance stress-test (docs/08) found the model omitted VAT entirely, mis-scoped the late-hours licence (Glasgow policy caps late trading at 03:00, not 03:15), and under-counted roster hours. **The honest passive range is £9.6k–£19.5k/yr (RTC 134–270%)** depending on VAT strategy and Employment Allowance eligibility — still a real return on £7.2k CapEx, but only worth doing if three gates clear:
+The original plan claimed **~£27.2k/yr hands-off EBITDA (RTC 378%)**. A full CFO + compliance stress-test (docs/08) found the model omitted VAT entirely, mis-scoped the late-hours licence (Glasgow policy caps late trading at 03:00, not 03:15), and under-counted roster hours. The deep-analysis pass (docs/09–11) then replaced point estimates with distributions, verified 13 competitors, the demand calendar, and sector benchmarks.
 
-1. **Late-hours licence ≥ 03:00** grantable (or accept the 02:45 case) + written landlord consent — otherwise daytime-only loses ~£2.8k/yr; walk away.
-2. **Ratepayer-friendly lease** (SBBS £0 rates verified in writing, fixed/CPI-capped rent) + Listed Building Consent feasibility (the box is Cat B listed, LB32515).
-3. **Tax opinion** on company connection (Employment Allowance = +£3.7k/yr) + a decided **VAT strategy** (£90k threshold — zero-rated supplies count).
+**Plan of record — `R-signature-120k`: ~£14.9k/yr EBITDA (RTC 208%), Monte-Carlo P(loss) 14%, median year £11.3k** — achieved by launching the menu already priced for VAT via the Signature tier (£6.50 chaud, V60 £5.00; specialist-anchored per docs/11), so there is no surcharge announcement and no absorb squeeze. Worth pursuing **only if four gates clear, in order**:
+
+0. **Availability** — the box has had 4+ tenants since 2004 (last: The Butter Box, Jul 2024). No vacant lease, no project.
+1. **Late-hours licence ≥ 02:00** (target 03:00) + written landlord consent — below 02:00 the passive case collapses (`R-midnight-clip` ≈ £1.4k → pivot or walk).
+2. **Ratepayer-friendly lease** (SBBS £0 rates verified in writing, fixed/CPI-capped rent) + Listed Building Consent feasibility (the box is Cat B listed, LB32515; 2011 coffee-kiosk LBC precedent helps).
+3. **Tax opinion** on company connection (Employment Allowance = +£3.7k/yr) and the VAT registration plan (priced-in via the signature tier).
 
 ## The model is the source of truth
 
@@ -16,8 +19,8 @@ Every number in `docs/` is generated or locked by the `maison730` Python package
 
 ```bash
 pip install -e '.[dev]'        # or: uv pip install -e '.[dev]'
-pytest                         # 25 tests: menu, wages, VAT, scenario outputs
-python -m maison730 --markdown # re-render the tables pasted into docs/
+pytest                         # 39 tests: menu, wages, VAT, scenarios, Monte Carlo, feasibility
+python -m maison730 --markdown # re-render the tables pasted into docs/ (sections: scenarios, risk, ...)
 ```
 
 Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
@@ -25,12 +28,12 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | Scenario | Revenue | EBITDA | RTC |
 |---|---:|---:|---:|
 | A-day-only (Thu–Sun days) | £60,600 | **−£2,787** | −39% |
-| B-full-four-day (69h) | £137,600 | **−£1,343** | −19% |
 | C-surgical-26pct (45h, VAT absorbed) | £105,250 | **£6,874** | 95% |
-| R-absorb-115k (refined plan + VAT) | £115,000 | **£12,126** | 168% |
-| R-cap-88k (held under VAT threshold) | £88,000 | **£9,616** | 134% |
-| R-cap-88k-ea (…+ Employment Allowance) | £88,000 | **£13,073** | 182% |
-| R-reprice-115k (VAT in prices) | £115,000 | **£19,452** | 270% |
+| R-absorb-115k (VAT absorbed) | £115,000 | **£12,126** | 168% |
+| R-cap-88k-ea (under VAT threshold + EA) | £88,000 | **£13,073** | 182% |
+| **R-signature-120k (PLAN OF RECORD)** | **£120,000** | **£14,946** | **208%** |
+| R-reprice-115k (post-launch surcharge variant) | £115,000 | **£19,452** | 270% |
+| R-midnight-clip (licence floor case) | £62,200 | **£1,377** | 19% |
 | R-cap-88k-stress (−20% revenue) | £70,400 | **−£2,434** | −34% |
 
 ## Repo map
@@ -39,11 +42,11 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 |---|---|
 | `docs/01-concept-and-brand.md` | concept, positioning, Cat B listed-building strategy, 5-point aesthetic rulebook |
 | `docs/02-market-and-dayparts.md` | demographics (~57.2k residents), 5 foot-flow engines, daypart map |
-| `docs/03-menu-and-unit-economics.md` | 10 SKUs + VAT classes, blended COGS 26.1–27.1%, combos, summer pivot |
-| `docs/04-financial-model.md` | wage loading (NI/pension/holiday), VAT strategies, itemised overheads, full scenario table |
-| `docs/05-operations.md` | policy-compliant rosters (45h/39h), Thursday prep SOP, late-night protocol, equipment list |
+| `docs/03-menu-and-unit-economics.md` | 11 SKUs + VAT classes (incl. Signature Chaud), blended COGS 26.2–27.2%, combos, summer pivot |
+| `docs/04-financial-model.md` | wage loading (NI/pension/holiday), VAT strategies, itemised overheads, full scenario table, decision matrix |
+| `docs/05-operations.md` | policy-compliant rosters (45h/39h + seasonal overlay), Thursday prep SOP, late-night protocol, exit triggers, equipment list |
 | `docs/06-compliance.md` | LHC licence, listed building consent, VAT, Natasha's Law PPDS trap, halal/rennet, CCTV |
-| `docs/07-diligence-checklist.md` | 3 make-or-break gates + pre-trade checklist + primary sources |
+| `docs/07-diligence-checklist.md` | 4 gates (availability → licence → lease/LBC → tax) + pre-trade checklist + primary sources |
 | `docs/08-decision-record.md` | what the audit changed, what survived, refinements ranked by £/yr |
 | `docs/09-uncertainty-and-risk.md` | Monte Carlo (P(loss) 9–36%), break-even, capture feasibility, seasonality, risk register |
 | `docs/10-competitive-intel.md` | 13 competitors verified, the 23:00 gap, pricing headroom, Toastie Kitchin threat |
@@ -65,8 +68,9 @@ This repo now carries a full evidence layer beyond the corrected P&L:
 ## Status
 
 - [x] Plan refinement + audit (docs/08)
-- [x] Model + tests (37 tests, CI on every push)
+- [x] Model + tests (38 tests, CI on every push)
 - [x] Deep analysis: Monte Carlo, competitor OSINT, site/demand, benchmarks (docs/09–11)
+- [x] **Plan of record defined**: R-signature-120k — signature-tier launch pricing, seasonal rosters, licensing ladder, exit triggers
 - [ ] **Gate 0: confirm 730D is actually available to lease** (The Butter Box held it Jul 2024)
 - [ ] Gates 1–3 diligence (docs/07) — **nothing is spent before these clear**
 - [ ] Fit-out, licence application, first trade

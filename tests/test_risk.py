@@ -29,7 +29,7 @@ def _bisect_be(s, lo=20_000.0, hi=200_000.0):
     return (lo + hi) / 2
 
 
-@pytest.mark.parametrize("name", ["R-cap-88k-ea", "R-absorb-115k", "R-reprice-115k", "A-day-only"])
+@pytest.mark.parametrize("name", ["R-cap-88k-ea", "R-absorb-115k", "R-reprice-115k", "R-signature-120k", "A-day-only"])
 def test_break_even_matches_bisection(name):
     s = SCENARIOS[name]
     closed = break_even(s)

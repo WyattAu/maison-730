@@ -24,10 +24,12 @@
 
 | Window | Crowd | Menu | Staff |
 |---|---|---|---|
-| Thu–Sun day | dog-walkers, Kelvinside locals, 11am check-outs, Botanics, *Play Pie & Pint* exits (~1:50pm) | full day menu | 1 |
-| Fri–Sat 17:00–22:00 | Òran Mór gig doors (7pm), Grosvenor dinner guests | warm croque + brioche melt + chaud | 1 |
-| Fri–Sat 23:15–03:00 | One Mór 3am exit (500 cap) + Main Bar/Fonn Mór | **3-item express only** | 2 (speed + safety) |
+| Thu–Sun day (winter 11:00–16:00, summer 10:30–18:00) | dog-walkers, Kelvinside locals, 11am check-outs, Botanics, *Play Pie & Pint* exits (~1:50pm) | full day menu incl. Signature Chaud | 1 |
+| Fri–Sat 17:00–23:00 (pre-club warm-up; Òran Mór gig doors 19:00) | dinner/wedding guests, gig-goers | warm croque + brioche melt + chaud | 1 |
+| Fri–Sat 23:15–03:00 (the contested-until-23:00 window is *ours* after — competitors all close at exactly 23:00) | One Mór 3am exit (500 cap) + Main Bar/Fonn Mór | **3-item express only** | 2 (speed + safety) |
 | Mon–Wed | — | **CLOSED** (restock, prep off-site, Too Good To Go Sunday run) | 0 |
+
+Marketing claim (competitor-verified, docs/10): **"the only non-chain food on Great Western Road after 23:00."** Never claim "evenings" — 22:00–23:00 is contested by three independents.
 
 **Correction vs the original plan:** the late shift was modelled to 3:15am. Glasgow City Council licensing policy does not generally grant late-hours catering beyond **03:00** outwith the city centre — the rosters here close at 03:00, with a 02:45 downside case held at the diligence gate (docs/07).
 
@@ -38,4 +40,4 @@
 
 ## Revenue density honesty
 
-£115k/yr on a 45h roster = **£51 per staff-hour**. That is achievable only if late-night conversion is strong (the 3am exit is the engine; the box closes with it). The VAT-capped £88k scenario on the 39h roster = £45/staff-hour. If the club-exit observation walk (docs/07) shows weaker conversion, cut daytime hours further, not the nights.
+£120k/yr on the 45h roster = **£53 per staff-hour** (plan of record; signature-tier tickets). That is achievable only if late-night conversion is strong (the 3am exit is the engine; the box closes with it) and the average ticket holds ~£8.90 late / £6.80+ day. The VAT-capped £88k scenario on the 39h roster = £45/staff-hour but runs labour at 39% of revenue (docs/11 §1) — above the sector band. If the club-exit observation walk (docs/07) shows weaker conversion, cut daytime hours further, not the nights.

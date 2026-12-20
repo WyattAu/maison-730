@@ -30,8 +30,9 @@ class SKU:
 
 MENU: tuple[SKU, ...] = (
     SKU("No. 730 Chocolat Chaud (55% dark-milk)", 4.80, 0.82, VatClass.STANDARD, "drinks"),
+    SKU("No. 730 Signature Chaud (torched mallow + pistachio)", 6.50, 1.26, VatClass.STANDARD, "drinks"),
     SKU("70% Single-Origin Dark (dairy-free/oat)", 5.20, 0.95, VatClass.STANDARD, "drinks"),
-    SKU("Single-Origin V60 (day only)", 4.50, 0.68, VatClass.STANDARD, "drinks"),
+    SKU("Single-Origin V60 (day only)", 5.00, 0.68, VatClass.STANDARD, "drinks"),
     SKU("Chilled Canned Water (still/sparkling)", 2.50, 0.45, VatClass.ZERO, "drinks"),
     SKU("Truffle Alpine Croque", 9.00, 1.95, VatClass.STANDARD, "food"),
     SKU("Croque Monsieur", 8.50, 2.05, VatClass.STANDARD, "food"),

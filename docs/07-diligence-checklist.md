@@ -1,13 +1,20 @@
 # 07 — Diligence Checklist (before spending a single pound)
 
-**Three gates are make-or-break. If any fails, walk — the day-only model loses money and no menu fixes that.**
+**Four gates decide everything. Gate 0 comes first because nothing else matters if the box isn't actually available.**
+
+## Gate 0 — Availability of 730D itself
+
+- [ ] **Confirm the box is vacant / leasable.** It has changed hands 4+ times since 2004 (Coppuchino → Westend Roasters → Mrs Falafel → **The Butter Box, opened Jul 2024**). If The Butter Box (or any successor) holds a live lease, there is no project.
+- [ ] If available: why did each predecessor leave? (Churn cuts rent-negotiation both ways — high tenant turnover at this exact spot is a demand signal, not just leverage.)
+- [ ] Landlord identity + written late-trading consent willingness *before* paying any deposit.
 
 ## Gate 1 — Late-hours licence feasibility
 
 - [ ] **Written landlord consent for Fri/Sat trading to 03:00** (the licence is useless without lease permission).
-- [ ] Pre-application meeting with Glasgow licensing standards officer: confirm 03:00 is grantable for this site (policy cap outwith city centre; 02:45 fallback accepted?).
+- [ ] Pre-application meeting with Glasgow licensing standards officer — ask directly: *"03:00, zero-fryer, no-alcohol, 4×4ft kiosk, 60m from Òran Mór's 3am exit — yes or no?"* Evidence base: 536 GWR refused past-midnight Aug 2025, granted 11:30pm on resubmission; Cottonrake granted 11pm; GCC policy caps non-city-centre at 03:00.
+- [ ] **Decision ladder (agree with yourself before the meeting):** 03:00 = plan of record · **02:00–03:00 = minimum viable** (late nights shortened, 2 staff → 1 after 01:30) · **<02:00 = pivot to owner-operated day/evening box or walk** (`R-midnight-clip` at ~£1.4k EBITDA is not an investment).
 - [ ] Reserve the £233 3-year LHC grant fee — the £97 figure is the 6-week temporary only.
-- [ ] Walk the site **one Friday and one Saturday, 00:30–03:15**: exact One Mór exit timing, queue physics, ambient noise, lighting. This is also your revenue-density evidence (docs/02).
+- [ ] Walk the site **one Friday and one Saturday, 00:30–03:15**: exact One Mór exit timing (confirmed: club runs to 03:00, "only West End venue open until 3am"), queue physics, ambient noise, lighting. This is also your revenue-density evidence (docs/02).
 
 ## Gate 2 — Site & lease
 
@@ -33,7 +40,8 @@
 - [ ] Trade waste contract signed; TGTG account live; PPL PRS licence if music is played.
 - [ ] CCTV: ICO registration, hatch notice, retention policy.
 - [ ] POS: cashless-only configured, rolling-turnover VAT monitor on the monthly report.
-- [ ] One Mór calendar scraped into the weekly ops sheet.
+- [ ] One Mór calendar scraped into the weekly ops sheet; **Toastie Kitchin weekly watch logged** (docs/05, first 90 days mandatory).
+- [ ] Menu launched on the signature-tier price architecture (docs/03) — VAT priced in from day 1, no surcharge later.
 
 ## Sources (primary)
 

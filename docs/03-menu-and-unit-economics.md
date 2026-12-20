@@ -7,8 +7,9 @@
 | SKU | Price | COGS | GP% | VAT | Operational secret |
 |---|---:|---:|---:|---|---|
 | No. 730 *Chocolat Chaud* (55% dark-milk) | £4.80 | £0.82 | 83% | 20% | silky at 65°C in Dispenser #1, 2.5kg trade couverture + whole milk, 15s pour |
+| **No. 730 Signature Chaud** (torched mallow + pistachio crème) | **£6.50** | £1.26 | **81%** | 20% | the theatre item: torch finish, pistachio drizzle, Maldon pinch — priced against Knoops (£7.90) and Unorthodox (£8.50–£12), not against Costa |
 | 70% Single-Origin Dark (dairy-free/oat) | £5.20 | £0.95 | 82% | 20% | Dispenser #2, zero dairy cross-contact; vegan + purist option |
-| Single-Origin V60 (day only) | £4.50 | £0.68 | 85% | 20% | 16g pre-weighed corked glass vials on a brass rack; off after dark |
+| Single-Origin V60 (day only) | **£5.00** | £0.68 | **86%** | 20% | 16g pre-weighed corked glass vials on a brass rack; off after dark. **Raised from £4.50** — Godshot charges £5.50–£6.50 for the same category |
 | Chilled Canned Water (still/sparkling) | £2.50 | £0.45 | 82% | **0%** | classier than plastic; impulse margin beside salty croques |
 | Truffle Alpine Croque | £9.00 | £1.95 | 78% | 20% | pre-built in parchment at prep; press 90s → slice → sleeve |
 | Croque Monsieur | £8.50 | £2.05 | 76% | 20% | same loaf/cheese/béchamel; smoked turkey keeps the hatch halal-friendly |
@@ -39,11 +40,13 @@ Torched marshmallow fluff +£1.00 (COGS £0.16) · pistachio crème drizzle +£1
 
 | Measure | Value |
 |---|---:|
-| Theoretical mix blend | **24.6%** |
-| + 2.5% waste buffer (no TGTG) | **27.1%** |
-| + 1.5% waste (Sunday TGTG live) | **26.1%** |
+| Theoretical mix blend | **24.7%** |
+| + 2.5% waste buffer (no TGTG) | **27.2%** |
+| + 1.5% waste (Sunday TGTG live) | **26.2%** |
 
 The original plan's "23.7% + 2.5% = 26.2%" was mix-optimistic — it only holds if gift tin + tasting bars stay ≤ ~10% of revenue combined. That is exactly why the tin and bars are **retail-shelf items, not daily-menu items**: they carry 37–40% COGS and dead cash. Mix is pinned in `maison730.menu.REVENUE_MIX`.
+
+**Pricing rationale (competitor-verified, docs/10–11):** the classic £4.80 chaud holds the everyday price point; the Signature tier at £6.50 captures the specialist-chocolate market (Knoops £7.90, Unorthodox £8.50–£12) that no West End competitor serves — and it launches VAT-priced from day 1, so there is never a visible "VAT rise" (the REPRICE-without-the-announcement). Late-night express keeps the classic chaud for speed; the Signature is a day/evening item.
 
 ## Summer pivot (May–Sep), zero new machinery
 

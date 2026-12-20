@@ -14,12 +14,14 @@ Sampling: demand shock (downside-skewed triangular ±28% on revenue, correlated 
 | R-cap-88k | £5,350 | −£10,208 | £6,260 | £16,916 | **23%** | 10% | −£18,788 | £22,566 |
 | R-cap-88k-ea | £8,709 | −£8,167 | £9,795 | £20,109 | **14%** | 23% | −£16,901 | £25,728 |
 | R-reprice-115k | £14,557 | −£5,328 | £15,911 | £28,343 | **9%** | 54% | −£15,898 | £35,060 |
+| **R-signature-120k (plan of record)** | **£10,135** | **−£7,786** | **£11,281** | **£23,215** | **14%** | **33%** | −£16,101 | £31,209 |
 | C-surgical-26pct | £2,518 | −£12,220 | £3,187 | £15,102 | **36%** | 5% | −£20,504 | £21,785 |
 
 Read this as the honest answer to "what is this business worth":
-- **R-reprice is the only scenario where the median year clears £15k** — and it carries pricing-execution risk the MC can't see (demand haircut is an assumption).
+- **The plan of record (signature tier) carries roughly half the loss probability of the original Model C** (14% vs 36%) with a median year of £11.3k — premium launch pricing converts pricing risk (which we control at launch) into a buffer instead of carrying absorption risk (which we don't).
+- **R-reprice has the best distribution but the worst assumption** — it models a *post-launch price rise*; the signature tier achieves most of the same effect inside the launch menu itself.
 - **Model C as the plan pitched it (VAT-blind, 30% COGS) has a 36% loss probability.** Nobody should sign a lease on that basis.
-- Even the best case shows a ~9% chance of a losing year — the £2,800 cash reserve covers roughly one bad year, not two. **Two consecutive bad years = exit trigger.**
+- Even the best case shows a ~9–14% chance of a losing year — the £2,800 cash reserve covers roughly one bad year, not two. **Two consecutive bad years = exit trigger** (docs/05).
 
 ## 2. Break-even & margin of safety
 
@@ -48,11 +50,14 @@ Two conclusions: (1) **sell more, everything else is noise** — the entire cost
 
 ## 4. Physical feasibility of the demand numbers
 
-At £88k: **220 orders/week** (114 day / 25 evening / 82 late), i.e. ~41 orders per late night = **10.9 orders/hr vs a 40–60/hr single-queue cap (22% utilisation)**. Capture rates required:
-- **7.8% of the Òran Mór 3am egress** (525 capacity + bar spillover) — plausible for the only non-chain food open at 3am;
-- **1.1% of Hillhead Subway's 5,000 daily entries** during day trade — trivially plausible *if* the daytime offer lands.
+At the £88k cap: **220 orders/week** (114 day / 25 evening / 82 late), i.e. ~41 orders per late night = **10.9 orders/hr vs a 40–60/hr single-queue cap (22% utilisation)**. At the £120k plan of record: **300 orders/week**, 56 per late night (14.8/hr, 30% of cap), day 164/trading day. Capture rates required:
 
-Verdict: the demand model is **physically feasible with wide headroom** — the risk is not throughput, it is whether 220 people/week choose you at all.
+| Plan | Late-night conversion of Òran Mór egress (525) | Day capture of Subway entries (5,000/day) |
+|---|---:|---:|
+| Capped £88k | 7.8% | 1.1% |
+| **Plan of record £120k** | **10.6%** | **1.5%** |
+
+Verdict: the demand model is **physically feasible with wide headroom** — the risk is not throughput, it is whether 220–300 people/week choose you at all. The 10.6% egress conversion is the aggressive-but-defensible number: at 3am the box is the only non-chain food open (docs/10).
 
 ## 5. Seasonality & the demand calendar (verified)
 

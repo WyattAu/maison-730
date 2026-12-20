@@ -67,6 +67,12 @@ SCENARIOS: dict[str, Scenario] = {
         revenue=115_000, cogs_pct=0.26, base_hourly=BASE_HOURLY,
         roster=ROSTER_FULL, vat=VAT_REPRICE, bonus=TIERED_LEAD_BONUS,
     ),
+    "R-signature-120k": Scenario(
+        name="R-signature-120k",
+        description="PLAN OF RECORD: launch priced for VAT via signature tier (no surcharge framing)",
+        revenue=120_000, cogs_pct=0.26, base_hourly=BASE_HOURLY,
+        roster=ROSTER_FULL, vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS,
+    ),
     # --- stress and year-2 ---------------------------------------------
     "R-cap-88k-stress": Scenario(
         name="R-cap-88k-stress",

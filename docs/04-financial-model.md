@@ -64,8 +64,12 @@ Rosters: FULL = 45 staff-hrs/wk (day 25 + late 15 at the 03:00 policy close + pr
 | R-cap-88k | £88,000 | £64,680 | −£17,226 | −£37,251 | £0 | — | −£587 | **£9,616** | 134% |
 | R-cap-88k-ea | £88,000 | £64,680 | −£17,226 | −£37,251 | £0 | +£3,667 | −£798 | **£13,073** | 182% |
 | R-reprice-115k | £115,000 | £94,907 | −£17,852 | −£43,121 | −£12,769 | — | −£1,713 | **£19,452** | 270% |
+| **R-signature-120k** ★ | £120,000 | £88,800 | −£17,770 | −£43,121 | −£11,971 | — | −£992 | **£14,946** | **208%** |
 | R-cap-88k-stress (−20%) | £70,400 | £51,744 | −£16,927 | −£37,251 | £0 | — | — | **−£2,434** | −34% |
+| R-midnight-clip (licence floor) | £62,200 | £45,717 | −£16,787 | −£27,469 | £0 | — | −£84 | **£1,377** | 19% |
 | R-cap-88k-ea-y2 (Apr 2027 NLW) | £88,000 | £64,680 | −£17,226 | −£38,739 | £0 | +£3,839 | −£722 | **£11,832** | 164% |
+
+**★ Plan of record = `R-signature-120k`:** the menu launches already priced for VAT (Signature Chaud £6.50, V60 £5.00 — specialist-anchored per docs/11 §3), so VAT is absorbed inside premium pricing from day 1. No surcharge announcement, no absorb-margin squeeze: £14.9k EBITDA, 21.6% margin of safety, Monte-Carlo P(loss) 14% (docs/09).
 
 How to read this against the original conversation's claims:
 
@@ -76,14 +80,20 @@ How to read this against the original conversation's claims:
 | Daytime-only "−£1,580" | **−£2,787** | itemised overheads + contingency added |
 | "Pure daytime hands-off loses money" | ✅ **confirmed, worse** | the late-night window remains the engine |
 
-## 5. Decision matrix
+## 5. Decision matrix (post-deep-analysis)
 
-| Your situation | Best scenario | EBITDA |
-|---|---|---:|
-| Standalone entity (EA claimable) + discipline to hold £88k | `R-cap-88k-ea` | **£13.1k** |
-| Connected group, prices can rise ~8-20% on VATable items | `R-reprice-115k` | **£19.5k** |
-| Connected group, fixed menu prices | `R-absorb-115k` | **£12.1k** |
-| Landlord blocks post-11pm trading | `A-day-only` | **−£2.8k → walk away** |
+| Your situation | Scenario | EBITDA | Note |
+|---|---|---:|---|
+| **Default: launch priced-for-VAT via signature tier** | **`R-signature-120k`** | **£14.9k** | **plan of record** |
+| Standalone entity (EA claimable) | `R-cap-88k-ea` | £13.1k | + deepest safety margin (MoS 22%) |
+| Connected group, absorb pricing (no signature tier) | `R-absorb-115k` | £12.1k | dominated by plan of record |
+| Late surcharge experiment after launch | `R-reprice-115k` | £19.5k | highest ceiling, execution risk (8% haircut assumed) |
+| **Licence granted only to midnight** | `R-midnight-clip` | **£1.4k** | **pivot-or-walk trigger** |
+| Landlord blocks post-11pm trading | `A-day-only` | −£2.8k | walk away |
+
+**Licensing decision ladder (bake into Gate 1):** 03:00 = plan of record · **≥02:00 = minimum viable grant** (run shorter late nights, cut 2 staff→1 after 01:30) · **<02:00 = pivot** (owner-operated day/evening lifestyle box, no staffed late trade) **or walk**. Evidence: 536 GWR refused past-midnight Aug 2025 (docs/11 §8).
+
+**Labour-ratio watch (docs/11 §1):** at £88k, labour is ~39% of revenue (sector 30–35%); at £120k it is ~30%. This is a second argument for the signature tier beyond VAT — revenue growth fixes the ratio, hour-cutting only hides it. Staff to the wave; trim hours *seasonally* (docs/05), not structurally.
 
 **Sensitivity:** `R-cap-88k-stress` shows −20% revenue on a locked roster loses ~£2.4k — the downside requires operational response (cut daytime hours, not nights; bonus has a £0 floor; TGTG on every unsold croque). Keep the £2,800 cash reserve untouched as the buffer.
 

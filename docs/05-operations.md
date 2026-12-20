@@ -19,7 +19,22 @@
 
 ### ROSTER_CAPPED — 39 staff-hrs/wk (VAT-capped scenario)
 
-Trims the low-£/hr daytime (Thu 4h, Fri 5h, Sat 6h, Sun 5h, prep 4h) and keeps both late nights intact — nights are the revenue engine.
+Trims the low-£/hr daytime (Thu 4h, Fri day 5h, Sat day 6h, Sun 5h, prep 4h) and keeps both late nights intact — nights are the revenue engine.
+
+### Seasonal overlay (winter trough is certain — docs/09 §5)
+
+The 45h roster is the **summer/standard** overlay. Nov–Feb (17 weeks) run the **winter roster (−4h daytime)**: Thu 11–15, Fri day 11–16, Sat day 10:30–17, Sun 10:30–16, late nights unchanged, prep 4h → **41h**. May–Sep add +2h evening Fri/Sat (daylight to 21:00+) → **43–45h**. Hours flex is the mechanism the Monte-Carlo tornado rewards (−10% hours ≈ +£3k at capped revenue); the labour-ratio fix comes from the signature tier (docs/04 §5), not from structural hour cuts.
+
+### Toastie Kitchin watch (first 90 days mandatory)
+
+Toastie Kitchin opened on Byres Rd 1 Dec 2026 — the only direct category entrant. Weekly, for 13 weeks: record menu, prices, hours, late trade. Trigger: if they run premium toasties **after 23:00**, move the croque launch forward and lead all marketing with the chocolate ritual (category they cannot follow).
+
+### Exit triggers (the kill-switch, written before opening)
+
+1. **Two consecutive losing quarters** (EBITDA-basis, from the POS P&L pack) → strategic review.
+2. **Rolling 12-week revenue < 75% of plan** for two separate periods → cut to ROSTER_CAPPED and re-test 12 weeks.
+3. **Any licence condition breach or committee review** → immediate compliance freeze, no trading past granted hours.
+4. **Second year ending below £6k EBITDA** → sell the fit-out (recover ~£3–4k of the £7.2k), return the box. Sunk-cost guard: the 5-yr sector survival rate is 32.9% (docs/11 §2) — the plan survives only above the corrected P&L floor, not on hope.
 
 ## Thursday prep SOP (the zero-waste lock)
 
