@@ -91,14 +91,15 @@ SCENARIOS: dict[str, Scenario] = {
             Role("senior-crew", 20.0, BASE_HOURLY + 0.50),
         ),
     ),
-    "R-morning-pilot": Scenario(
-        name="R-morning-pilot",
-        description="PILOT: 07:30-10:30 Thu-Sun morning window added (+12h/wk, conservative demand)",
-        revenue=135_000, cogs_pct=0.265, base_hourly=BASE_HOURLY,
-        roster=ROSTER_FULL, vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS,
+    "R-daily-19h": Scenario(
+        name="R-daily-19h",
+        description="7 days, 07:30-03:00 daily: demand-capped revenue vs full staffing (refuted proposal)",
+        revenue=150_000, cogs_pct=0.27, base_hourly=BASE_HOURLY,
+        hours=192.5,  # day 11.5h x 1 staff x 7 + night 8h x 2 staff x 7
+        vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS,
         roles=(
-            Role("morning+day-crew", 37.0, BASE_HOURLY, under_21=True),
-            Role("senior-crew", 20.0, BASE_HOURLY + 0.50),
+            Role("day-crew-all-week", 80.5, BASE_HOURLY, under_21=True),
+            Role("night-crew-all-week", 112.0, BASE_HOURLY + 0.50),
         ),
     ),
     # --- stress and year-2 ---------------------------------------------

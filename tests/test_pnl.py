@@ -62,6 +62,17 @@ def test_morning_pilot_is_not_free_money():
     assert delta_rev / 50 / 4 / 6.0 == pytest.approx(14.7, abs=0.5)
 
 
+def test_daily_19h_proposition_refuted():
+    """7 days x 19.5h: the full-staffing wage bill exceeds demand-capped
+    revenue. Kept as a locked refutation, not a planning option."""
+    d = compute(SCENARIOS["R-daily-19h"])
+    assert d.weekly_hours == pytest.approx(192.5)
+    assert d.wages == pytest.approx(179_779, abs=100)
+    assert d.ebitda == pytest.approx(-103_623, abs=200)
+    assert d.wages > d.revenue            # wage bill exceeds revenue outright
+    assert d.rtc_pct < 0
+
+
 def test_refined_set_headlines():
     assert compute(SCENARIOS["R-absorb-115k"]).ebitda == pytest.approx(12_126, abs=5)
     assert compute(SCENARIOS["R-cap-88k"]).ebitda == pytest.approx(9_616, abs=5)

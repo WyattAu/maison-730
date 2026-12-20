@@ -66,6 +66,29 @@ Marketing claim (competitor-verified, docs/10): **"the only non-chain food on Gr
 
 The morning window is a **measured bet, not a plan assumption**: at 14+ orders/day it adds ~£4–5k/yr; below 10 it subtracts ~£3k. The count decides.
 
+## Hours-demand inventory: why "07:30–03:00, seven days" fails quantitatively
+
+Opening 19.5 hours a day, 7 days a week, means **192.5 staff-hours/week**: day 11.5h × 1 staff + night 8h × 2 staff, × 7 days, against the plan's 45. Wages at the two-role rates: **~£179.8k/yr**, which is **120% of demand-capped revenue** (£150k/yr is the generous ask). Model output (`R-daily-19h`): **EBITDA −£103,623/yr, P(loss) = 100%, break-even ~£322k/yr ≈ 689 orders/day** , 2.3× the physical queue cap could deliver even at perfect utilisation, and roughly the entire branded turnover of a mid-size café.
+
+Where the hours are dead (staffed-hours vs evidence of demand):
+
+| Block | Staffed-hrs/wk | Demand evidence | Verdict |
+|---|---:|---|---|
+| Day Thu–Sun 07:30/10:30–19:00 | 25 | gardens gate, check-outs, students (31–33 term-wks) | **live** |
+| Morning window (pilot) | 12 | subway 06:36 + 4-min peak headways; gardens 07:00; 15 orders/day to clear | pilot-grade |
+| Evening Fri–Sat 19:00–23:00 | 12 | gig doors 19:00, Grosvenor dinners | live |
+| **Evening Sun–Thu** | 20 | no anchor; pubs/restaurants own this window | **dead** |
+| Late Thu–Sat 23:00–03:00 | 15 | One Mór to 03:00, 12–13 waves/month | **live, the engine** |
+| **Late Sun–Wed** | 16 | Òran Mór club is Thu–Sat only; West End streets empty | **dead** |
+| **Day Mon–Wed** | 16.5 | students only, 31–33 wks/yr; 4 tenants died here | **marginal** |
+
+Roughly 50–56 of the 192.5 added hours have no demand story, and the wage bill for the dead hours alone (~£55k/yr) exceeds the entire plan-of-record EBITDA. Student demand corrects to: UofG is a 15-minute walk off the desire line, in-session only ~60% of the year, and skews to £2 machine-coffee price points at 8am. It supports a *term-time daytime* add-on at best, not a 19.5-hour day.
+
+Student-facility demand, quantified honestly: even capturing 1% of the 49,500 campus population daily = 495 orders/day, which would be wonderful and is fantasy; realistic walk-in capture for a 4ft box off the main desire line is single-digit to low-tens per morning, which the pilot count will measure.
+
+**The defensible expansion ladder** (each with its own count-based kill rule): morning pilot (docs/02) → term-time Mon/Tue daytime 10:30–16:00 pilot (needs ~25 orders/day to carry its wages) → calendar-owned Sunday late nights (Hogmanay, bank holidays, sold-out Sunday gigs only). Anything bigger is buying dead hours.
+
+
 ## Two structural demand facts the plan must respect
 
 
