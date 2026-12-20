@@ -83,6 +83,33 @@ def main(argv: list[str] | None = None) -> int:
             r = compute(s)
             for w in r.warnings:
                 print(f"WARNING [{name}]: {w}", file=sys.stderr)
+    if args.section in ("risk", "all"):
+        print("## Break-even & margin of safety\n")
+        from .feasibility import break_even, margin_of_safety
+        rows = []
+        for name, s in SCENARIOS.items():
+            try:
+                rows.append([name, f"£{break_even(s):,.0f}", f"{margin_of_safety(s):+.1%}"])
+            except ValueError:
+                rows.append([name, "unlawful", "—"])
+        print(_fmt(rows, ["Scenario", "Break-even", "Margin of safety"]) if md else "\n".join(r.replace("|", "") for r in _fmt(rows, ["Scenario", "Break-even", "Margin of safety"]).splitlines()))
+        print("\n## Monte Carlo (10k draws, seed 730)\n")
+        from .montecarlo import MC_HEADER, simulate
+        mrows = [simulate(s).as_row() for s in SCENARIOS.values()
+                 if s.name.startswith(("R-absorb", "R-cap-88k", "R-reprice", "C-surgical-26", "R-midnight"))]
+        t = _fmt(mrows, MC_HEADER)
+        print(t if md else "\n".join(l.replace("|", "") for l in t.splitlines()))
+        print("\n## Orders & capture (capped £88k)\n")
+        from .feasibility import capture_rates, orders_for
+        od = orders_for(88_000)
+        caps = capture_rates(od)
+        lines = [
+            f"orders/week: {od.orders_per_week:,} (day {od.orders_per_daypart['day']:.0f} / evening {od.orders_per_daypart['evening']:.0f} / late {od.orders_per_daypart['late']:.0f})",
+            f"per late night: {od.orders_per_late_night:.0f} orders = {od.orders_per_open_late_hour:.1f}/hr ({od.vs_queue_cap:.0%} of single-queue cap)",
+        ]
+        lines += [f"{k}: {v:.1%}" for k, v in caps.items()]
+        print("\n".join(lines))
+        print()
     return 0
 
 

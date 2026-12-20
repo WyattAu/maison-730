@@ -74,6 +74,13 @@ SCENARIOS: dict[str, Scenario] = {
         revenue=70_400, cogs_pct=0.265, base_hourly=BASE_HOURLY,
         roster=ROSTER_CAPPED, vat=VAT_NONE, bonus=TIERED_LEAD_BONUS,
     ),
+    "R-midnight-clip": Scenario(
+        name="R-midnight-clip",
+        description="Licensing downside: late window clipped to 23:15-00:30 (536 GWR precedent)",
+        revenue=62_200, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        hours=29.0,  # capped roster with late cut from 15h to 5h
+        vat=VAT_NONE, bonus=TIERED_LEAD_BONUS,
+    ),
     "R-cap-88k-ea-y2": Scenario(
         name="R-cap-88k-ea-y2",
         description="Year 2 (from 1 Apr 2027): NLW £13.21 drag, wages +3.9%",

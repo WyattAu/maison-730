@@ -56,6 +56,12 @@ def test_stress_and_year_two():
     r = compute(SCENARIOS["R-cap-88k-stress"])
     assert r.ebitda < 0  # -20% revenue with a locked roster loses money
 
+    clip = compute(SCENARIOS["R-midnight-clip"])
+    # Licensing floor case: late window clipped to 00:30 (536 GWR precedent)
+    # collapses the passive case to near-zero.
+    assert clip.ebitda == pytest.approx(1_377, abs=5)
+    assert 0 < clip.ebitda < 2_000
+
     y2 = compute(SCENARIOS["R-cap-88k-ea-y2"])
     y1 = compute(SCENARIOS["R-cap-88k-ea"])
     assert y2.wages > y1.wages          # Apr-2027 NLW drag is real
