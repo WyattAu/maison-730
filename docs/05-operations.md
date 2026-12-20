@@ -1,10 +1,10 @@
-# 05 — Operations & SOPs
+# 05: Operations & SOPs
 
 **Design principle: a brand-new staffer at 2:30am only ever unwraps and presses. All judgement happens at prep, all compliance happens on laminates.**
 
 ## Rosters (policy-compliant, 03:00 late close)
 
-### ROSTER_FULL — 45 staff-hrs/wk
+### ROSTER_FULL: 45 staff-hrs/wk
 
 | Daypart | Hours | Staff | Staff-hrs |
 |---|---|---:|---:|
@@ -17,24 +17,24 @@
 | Prep / restock / deep clean | 5.0 | 1 | 5.0 |
 | **Total** | | | **45.0** |
 
-### ROSTER_CAPPED — 39 staff-hrs/wk (VAT-capped scenario)
+### ROSTER_CAPPED: 39 staff-hrs/wk (VAT-capped scenario)
 
-Trims the low-£/hr daytime (Thu 4h, Fri day 5h, Sat day 6h, Sun 5h, prep 4h) and keeps both late nights intact — nights are the revenue engine.
+Trims the low-£/hr daytime (Thu 4h, Fri day 5h, Sat day 6h, Sun 5h, prep 4h) and keeps both late nights intact, nights are the revenue engine.
 
-### Seasonal overlay (winter trough is certain — docs/09 §5)
+### Seasonal overlay (winter trough is certain: docs/09 §5)
 
 The 45h roster is the **summer/standard** overlay. Nov–Feb (17 weeks) run the **winter roster (−4h daytime)**: Thu 11–15, Fri day 11–16, Sat day 10:30–17, Sun 10:30–16, late nights unchanged, prep 4h → **41h**. May–Sep add +2h evening Fri/Sat (daylight to 21:00+) → **43–45h**. Hours flex is the mechanism the Monte-Carlo tornado rewards (−10% hours ≈ +£3k at capped revenue); the labour-ratio fix comes from the signature tier (docs/04 §5), not from structural hour cuts.
 
 ### Toastie Kitchin watch (first 90 days mandatory)
 
-Toastie Kitchin opened on Byres Rd 1 Dec 2026 — the only direct category entrant. Weekly, for 13 weeks: record menu, prices, hours, late trade. Trigger: if they run premium toasties **after 23:00**, move the croque launch forward and lead all marketing with the chocolate ritual (category they cannot follow).
+Toastie Kitchin opened on Byres Rd 1 Dec 2026, the only direct category entrant. Weekly, for 13 weeks: record menu, prices, hours, late trade. Trigger: if they run premium toasties **after 23:00**, move the croque launch forward and lead all marketing with the chocolate ritual (category they cannot follow).
 
 ### Exit triggers (the kill-switch, written before opening)
 
 1. **Two consecutive losing quarters** (EBITDA-basis, from the POS P&L pack) → strategic review.
 2. **Rolling 12-week revenue < 75% of plan** for two separate periods → cut to ROSTER_CAPPED and re-test 12 weeks.
 3. **Any licence condition breach or committee review** → immediate compliance freeze, no trading past granted hours.
-4. **Second year ending below £6k EBITDA** → sell the fit-out (recover ~£3–4k of the £7.2k), return the box. Sunk-cost guard: the 5-yr sector survival rate is 32.9% (docs/11 §2) — the plan survives only above the corrected P&L floor, not on hope.
+4. **Second year ending below £6k EBITDA** → sell the fit-out (recover ~£3–4k of the £7.2k), return the box. Sunk-cost guard: the 5-yr sector survival rate is 32.9% (docs/11 §2), the plan survives only above the corrected P&L floor, not on hope.
 
 ## Thursday prep SOP (the zero-waste lock)
 
@@ -42,12 +42,12 @@ Toastie Kitchin opened on Byres Rd 1 Dec 2026 — the only direct category entra
 2. All croques assembled, **weighed** (portion = locked COGS), wrapped in parchment, laid in colour-coded dated crates.
 3. Couverture portioned into dispenser reservoirs; V60 vials (16g) filled and corked on the brass rack.
 4. Perishables ordered **only for Thu–Sun**. Monday–Wednesday the box is dark.
-5. **Prep location is an open question** (docs/07): the listed box has no prep space. Either a small off-site commissary, or supplier-prepped inputs (higher COGS — reprice accordingly). Resolve before fit-out design.
+5. **Prep location is an open question** (docs/07): the listed box has no prep space. Either a small off-site commissary, or supplier-prepped inputs (higher COGS, reprice accordingly). Resolve before fit-out design.
 
 ## Late-night express protocol (Fri/Sat 23:15–03:00)
 
 - 2 staff minimum: one presses/pours, one sleeves/takes payment. Speed and safety both.
-- Menu is 3 lines. No exceptions — the queue cap (40–60 orders/hr) depends on the <90s workflow.
+- Menu is 3 lines. No exceptions, the queue cap (40–60 orders/hr) depends on the <90s workflow.
 - Torch finish on chauds in waves of 4 during lulls, never mid-rush.
 - **One Mór calendar checked weekly**; sold-out gig nights only justify any additional opening.
 
@@ -59,11 +59,11 @@ Toastie Kitchin opened on Byres Rd 1 Dec 2026 — the only direct category entra
 ## B2B channels (zero-wage revenue)
 
 - **Grosvenor wedding favours:** mini ribboned chocolate/baklava guest boxes, pitched as ~£5/guest × 100-guest lumps, prepped off-shift. Target one wedding/month ≈ +£500 lump each.
-- **Botanics Date/Picnic Box (£24):** 2 croques or baklava + 2 gift bars in a matte ribbon box — sunny weekend basket £7 → £12+.
+- **Botanics Date/Picnic Box (£24):** 2 croques or baklava + 2 gift bars in a matte ribbon box, sunny weekend basket £7 → £12+.
 
 ## Delivery apps: default OFF
 
-Commission (25–35%) on a 74%-GP menu leaves ~44% before labour — negative against late-night wages. If ever switched on: **Thu/Fri daytime only, menu priced +25–30%, off before midnight.** The walk-up clubber is 100% margin; the app customer is not.
+Commission (25–35%) on a 74%-GP menu leaves ~44% before labour, negative against late-night wages. If ever switched on: **Thu/Fri daytime only, menu priced +25–30%, off before midnight.** The walk-up clubber is 100% margin; the app customer is not.
 
 ## Owner's dashboard (what makes it passive)
 

@@ -1,4 +1,4 @@
-# Maison 730 — 730D Great Western Road
+# Maison 730: 730D Great Western Road
 
 **Business plan, financial model, and ops documentation for a 4ft × 4ft heritage police box kiosk** trading as a quiet-luxury Parisian *croque & chocolat* window opposite Òran Mór, Glasgow.
 
@@ -6,10 +6,10 @@
 
 The original plan claimed **~£27.2k/yr hands-off EBITDA (RTC 378%)**. A full CFO + compliance stress-test (docs/08) found the model omitted VAT entirely, mis-scoped the late-hours licence (Glasgow policy caps late trading at 03:00, not 03:15), and under-counted roster hours. The deep-analysis pass (docs/09–11) then replaced point estimates with distributions, verified 13 competitors, the demand calendar, and sector benchmarks.
 
-**Plan of record — `R-signature-120k`: ~£14.9k/yr EBITDA (RTC 208%), Monte-Carlo P(loss) 14%, median year £11.3k** — achieved by launching the menu already priced for VAT via the Signature tier (£6.50 chaud, V60 £5.00; specialist-anchored per docs/11), so there is no surcharge announcement and no absorb squeeze. Worth pursuing **only if four gates clear, in order**:
+**Plan of record `R-signature-120k`: ~£14.9k/yr EBITDA (RTC 208%), Monte-Carlo P(loss) 14%, median year £11.3k**, achieved by launching the menu already priced for VAT via the Signature tier (£6.50 chaud, V60 £5.00; specialist-anchored per docs/11), so there is no surcharge announcement and no absorb squeeze. Worth pursuing **only if four gates clear, in order**:
 
-0. **Availability** — the box has had 4+ tenants since 2004 (last: The Butter Box, Jul 2024). No vacant lease, no project.
-1. **Late-hours licence ≥ 02:00** (target 03:00) + written landlord consent — below 02:00 the passive case collapses (`R-midnight-clip` ≈ £1.4k → pivot or walk).
+0. **Availability**: the box has had 4+ tenants since 2004 (last: The Butter Box, Jul 2024). No vacant lease, no project.
+1. **Late-hours licence ≥ 02:00** (target 03:00) + written landlord consent; below 02:00 the passive case collapses (`R-midnight-clip` ≈ £1.4k → pivot or walk).
 2. **Ratepayer-friendly lease** (SBBS £0 rates verified in writing, fixed/CPI-capped rent) + Listed Building Consent feasibility (the box is Cat B listed, LB32515; 2011 coffee-kiosk LBC precedent helps).
 3. **Tax opinion** on company connection (Employment Allowance = +£3.7k/yr) and the VAT registration plan (priced-in via the signature tier).
 
@@ -54,25 +54,25 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `cli` |
 | `tests/` | pytest suite locking every headline figure |
 
-## Deep analysis (Dec 2026 — second pass)
+## Deep analysis (Dec 2026: second pass)
 
 This repo now carries a full evidence layer beyond the corrected P&L:
 
-- **Monte Carlo** (10k draws/scenario, seeded): honest outcome distributions — mean EBITDA £2.5k–£14.6k, **P(loss) 9–36%**, worst cases −£16k to −£21k. Revenue is the only lever that matters (tornado: ±15% revenue = ±£7.9k; every cost lever <£2.5k). docs/09
+- **Monte Carlo** (10k draws/scenario, seeded): honest outcome distributions, mean EBITDA £2.5k–£14.6k, **P(loss) 9–36%**, worst cases −£16k to −£21k. Revenue is the only lever that matters (tornado: ±15% revenue = ±£7.9k; every cost lever <£2.5k). docs/09
 - **Break-even**: £68.7k–£94.1k across strategies; day-only cannot break even (needs £64.7k, plans £60.6k). docs/09
 - **Competitive OSINT** (13 venues): the late-night gap is real **from 23:00** (Cottonrake Café/Loop & Scoop/Caravan all close at exactly 23:00; chains-only after). £4.80 chaud is at the neighbourhood ceiling but *below* Scottish specialists (Knoops £7.90, Unorthodox £8.50–£12); £9 croque is unoccupied territory. Live threat: **Toastie Kitchin (Byres Rd, 1 Dec 2026)**. docs/10
-- **Site & demand diligence**: Òran Mór confirmed as the only West End venue open to 3am (12–13 exit waves/month); UoG presence ~31–33 wks/yr; winter daylight (sunset 15:44 Dec) makes day trade bimodal; **the box has had 4+ tenants since 2004 (last: The Butter Box, Jul 2024) — availability is diligence gate 0**. docs/02, docs/09
-- **Benchmarks**: labour is ~39% of revenue in the capped scenario (sector 30–35%) — the quiet case for £115k; ONS SIC-56 survival 54.9% @3yr / 32.9% @5yr; cost pass-through ~60% to prices (OBR) supports REPRICE; a near-identical GWR premises was refused past-midnight hours in Aug 2025 → new **`R-midnight-clip` scenario: EBITDA collapses to ~£1.4k — the pre-app licensing meeting is the highest-value hour in the project**. docs/11
-- **Opportunity cost** (IBKR market data): VWRL 5-yr CAGR 8.2% → £7,200 passively earns ~£600/yr, liquid, zero labour. The kiosk earns 8–23× that at MC mean — it is a job-return question, not a capital-return question. docs/09 §6
+- **Site & demand diligence**: Òran Mór confirmed as the only West End venue open to 3am (12–13 exit waves/month); UoG presence ~31–33 wks/yr; winter daylight (sunset 15:44 Dec) makes day trade bimodal; **the box has had 4+ tenants since 2004 (last: The Butter Box, Jul 2024), availability is diligence gate 0**. docs/02, docs/09
+- **Benchmarks**: labour is ~39% of revenue in the capped scenario (sector 30–35%), the quiet case for £115k; ONS SIC-56 survival 54.9% @3yr / 32.9% @5yr; cost pass-through ~60% to prices (OBR) supports REPRICE; a near-identical GWR premises was refused past-midnight hours in Aug 2025 → new **`R-midnight-clip` scenario: EBITDA collapses to ~£1.4k, the pre-app licensing meeting is the highest-value hour in the project**. docs/11
+- **Opportunity cost** (IBKR market data): VWRL 5-yr CAGR 8.2% → £7,200 passively earns ~£600/yr, liquid, zero labour. The kiosk earns 8–23× that at MC mean, it is a job-return question, not a capital-return question. docs/09 §6
 
 ## Status
 
 - [x] Plan refinement + audit (docs/08)
 - [x] Model + tests (38 tests, CI on every push)
 - [x] Deep analysis: Monte Carlo, competitor OSINT, site/demand, benchmarks (docs/09–11)
-- [x] **Plan of record defined**: R-signature-120k — signature-tier launch pricing, seasonal rosters, licensing ladder, exit triggers
+- [x] **Plan of record defined**: R-signature-120k, signature-tier launch pricing, seasonal rosters, licensing ladder, exit triggers
 - [ ] **Gate 0: confirm 730D is actually available to lease** (The Butter Box held it Jul 2024)
-- [ ] Gates 1–3 diligence (docs/07) — **nothing is spent before these clear**
+- [ ] Gates 1–3 diligence (docs/07), **nothing is spent before these clear**
 - [ ] Fit-out, licence application, first trade
 
-*Private repo — commercial-in-confidence. Not tax or legal advice; the gates in docs/07 exist precisely to get the opinions that are.*
+*Private repo, commercial-in-confidence. Not tax or legal advice; the gates in docs/07 exist precisely to get the opinions that are.*

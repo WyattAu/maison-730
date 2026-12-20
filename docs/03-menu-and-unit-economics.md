@@ -1,24 +1,24 @@
-# 03 — Menu & Unit Economics
+# 03: Menu & Unit Economics
 
-**Every ingredient does double or triple duty; 11 shared ingredients across 8 core SKUs; nothing perishable crosses the Sunday–Wednesday closure.** Generated from `maison730.menu` — run `python -m maison730 --markdown --section menu` to re-render.
+**Every ingredient does double or triple duty; 11 shared ingredients across 8 core SKUs; nothing perishable crosses the Sunday–Wednesday closure.** Generated from `maison730.menu`, run `python -m maison730 --markdown --section menu` to re-render.
 
 ## Core menu (prices VAT-inclusive)
 
 | SKU | Price | COGS | GP% | VAT | Operational secret |
 |---|---:|---:|---:|---|---|
 | No. 730 *Chocolat Chaud* (55% dark-milk) | £4.80 | £0.82 | 83% | 20% | silky at 65°C in Dispenser #1, 2.5kg trade couverture + whole milk, 15s pour |
-| **No. 730 Signature Chaud** (torched mallow + pistachio crème) | **£6.50** | £1.26 | **81%** | 20% | the theatre item: torch finish, pistachio drizzle, Maldon pinch — priced against Knoops (£7.90) and Unorthodox (£8.50–£12), not against Costa |
+| **No. 730 Signature Chaud** (torched mallow + pistachio crème) | **£6.50** | £1.26 | **81%** | 20% | the theatre item: torch finish, pistachio drizzle, Maldon pinch, priced against Knoops (£7.90) and Unorthodox (£8.50–£12), not against Costa |
 | 70% Single-Origin Dark (dairy-free/oat) | £5.20 | £0.95 | 82% | 20% | Dispenser #2, zero dairy cross-contact; vegan + purist option |
-| Single-Origin V60 (day only) | **£5.00** | £0.68 | **86%** | 20% | 16g pre-weighed corked glass vials on a brass rack; off after dark. **Raised from £4.50** — Godshot charges £5.50–£6.50 for the same category |
+| Single-Origin V60 (day only) | **£5.00** | £0.68 | **86%** | 20% | 16g pre-weighed corked glass vials on a brass rack; off after dark. **Raised from £4.50**: Godshot charges £5.50–£6.50 for the same category |
 | Chilled Canned Water (still/sparkling) | £2.50 | £0.45 | 82% | **0%** | classier than plastic; impulse margin beside salty croques |
 | Truffle Alpine Croque | £9.00 | £1.95 | 78% | 20% | pre-built in parchment at prep; press 90s → slice → sleeve |
 | Croque Monsieur | £8.50 | £2.05 | 76% | 20% | same loaf/cheese/béchamel; smoked turkey keeps the hatch halal-friendly |
-| Warm Dark Choc & Pistachio Brioche Melt | £6.50 | £1.25 | 81% | 20% | same press, dispenser chocolate, pistachio crème — zero extra gear |
+| Warm Dark Choc & Pistachio Brioche Melt | £6.50 | £1.25 | 81% | 20% | same press, dispenser chocolate, pistachio crème, zero extra gear |
 | Pistachio Baklava Duo (2 pcs) | £4.80 | £1.40 | 71% | **0%*** | bought wholesale; 7–14 days ambient; survives Mon–Wed closure |
 | Single-Origin Tasting Bar (80g) | £6.50 | £2.40 | 63% | 20% | max 3 SKUs, supplier-labelled (see compliance) |
 | Botanics Gift Tin (3-bar/dipped bites) | £18.00 | £7.20 | 60% | 20% | zero-labour ticket booster; **retail-shelf only, not daily menu** |
 
-\* Baklava treated as zero-rated (cake-like). **Confirm classification with the accountant** before relying on it — misclassification penalties land on the trader.
+\* Baklava treated as zero-rated (cake-like). **Confirm classification with the accountant** before relying on it, misclassification penalties land on the trader.
 
 ## Modifiers (high-margin, torch theatre)
 
@@ -32,7 +32,7 @@ Torched marshmallow fluff +£1.00 (COGS £0.16) · pistachio crème drizzle +£1
 | Botanics Pause + gift bar | as above + tasting bar | £10.00 |
 | After-Hours Trio (Fri/Sat late) | truffle croque + chaud + matte water | £13.50 |
 
-## Late-night express menu — deliberately 3 lines
+## Late-night express menu: deliberately 3 lines
 
 **Truffle croque + chocolat chaud + canned water. Nothing else.** Croque (21.7% COGS) and chaud (17.1% COGS) are the fastest, highest-margin items; no baklava at 3am (crumbs + licence litter conditions), no V60 after dark. This 2-minute workflow is what protects the <90s ticket and the queue cap.
 
@@ -44,9 +44,9 @@ Torched marshmallow fluff +£1.00 (COGS £0.16) · pistachio crème drizzle +£1
 | + 2.5% waste buffer (no TGTG) | **27.2%** |
 | + 1.5% waste (Sunday TGTG live) | **26.2%** |
 
-The original plan's "23.7% + 2.5% = 26.2%" was mix-optimistic — it only holds if gift tin + tasting bars stay ≤ ~10% of revenue combined. That is exactly why the tin and bars are **retail-shelf items, not daily-menu items**: they carry 37–40% COGS and dead cash. Mix is pinned in `maison730.menu.REVENUE_MIX`.
+The original plan's "23.7% + 2.5% = 26.2%" was mix-optimistic, it only holds if gift tin + tasting bars stay ≤ ~10% of revenue combined. That is exactly why the tin and bars are **retail-shelf items, not daily-menu items**: they carry 37–40% COGS and dead cash. Mix is pinned in `maison730.menu.REVENUE_MIX`.
 
-**Pricing rationale (competitor-verified, docs/10–11):** the classic £4.80 chaud holds the everyday price point; the Signature tier at £6.50 captures the specialist-chocolate market (Knoops £7.90, Unorthodox £8.50–£12) that no West End competitor serves — and it launches VAT-priced from day 1, so there is never a visible "VAT rise" (the REPRICE-without-the-announcement). Late-night express keeps the classic chaud for speed; the Signature is a day/evening item.
+**Pricing rationale (competitor-verified, docs/10–11):** the classic £4.80 chaud holds the everyday price point; the Signature tier at £6.50 captures the specialist-chocolate market (Knoops £7.90, Unorthodox £8.50–£12) that no West End competitor serves, and it launches VAT-priced from day 1, so there is never a visible "VAT rise" (the REPRICE-without-the-announcement). Late-night express keeps the classic chaud for speed; the Signature is a day/evening item.
 
 ## Summer pivot (May–Sep), zero new machinery
 

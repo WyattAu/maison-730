@@ -1,4 +1,4 @@
-# 08 — Decision Record: what the audit changed and why
+# 08: Decision Record: what the audit changed and why
 
 This repo exists because a second pass (CFO + UK compliance review, Dec 2026) stress-tested the original conversation plan. The concept survived; roughly a third of the arithmetic did not. Every correction below is enforced by a test in `tests/`.
 
@@ -8,7 +8,7 @@ This repo exists because a second pass (CFO + UK compliance review, Dec 2026) st
 Hot takeaway food, hot drinks and chocolate confectionery are standard-rated; the threshold (£90,000, zero-rated supplies counted, frozen through 2027/28) makes every revenue plan above £105k unlawful without registration. Absorbing VAT at £115k costs ~£11.4k/yr even after input recovery. The whole strategy layer (cap / absorb / reprice) exists because of this.
 
 ### 2. The late-hours licence cannot grant 3:15am
-GCC policy caps late-hours catering at 03:00 outwith the city centre. The rosters now close at 03:00 (which, ironically, makes the roster a genuine 45 staff-hrs — the plan's "43–45h" claims were arithmetically inconsistent with its own dayparts). Fees corrected: £233 is the 3-year grant; £97 is a 6-week temporary; there is no 1-year option.
+GCC policy caps late-hours catering at 03:00 outwith the city centre. The rosters now close at 03:00 (which, ironically, makes the roster a genuine 45 staff-hrs, the plan's "43–45h" claims were arithmetically inconsistent with its own dayparts). Fees corrected: £233 is the 3-year grant; £97 is a 6-week temporary; there is no 1-year option.
 
 ### 3. The EBITDA headline was overstated by ~2.2×
 | Original | Corrected (model) |
@@ -21,7 +21,7 @@ GCC policy caps late-hours catering at 03:00 outwith the city centre. The roster
 The "23.7% + 2.5% = 26.2%" claim only reproduces if gift tins and tasting bars stay ≤ ~10% of revenue. The pinned mix gives **24.6% theoretical → 26.1–27.1% all-in**. Hence: tin and bars are retail-shelf items, not daily-menu items.
 
 ### 5. The site is Category B listed
-LB32515 (c.1935, Gilbert MacKenzie & Trench). Fit-out needs Listed Building Consent; no penetrations, no extract, electric-only, signage scheme pre-agreed. Food-use precedent exists, so the plan survives — with a new diligence gate and £1–2k budget line.
+LB32515 (c.1935, Gilbert MacKenzie & Trench). Fit-out needs Listed Building Consent; no penetrations, no extract, electric-only, signage scheme pre-agreed. Food-use precedent exists, so the plan survives, with a new diligence gate and £1–2k budget line.
 
 ## What survived scrutiny unchanged
 
@@ -34,7 +34,7 @@ LB32515 (c.1935, Gilbert MacKenzie & Trench). Fit-out needs Listed Building Cons
 
 1. VAT strategy decision before pricing (±£10k).
 2. Employment Allowance opinion (+£3.7k if standalone).
-3. Bankable overheads: itemised £14.3k + contingency + card fees (the plan's £16.8k was roughly right but unproven — now it's built up, not assumed).
+3. Bankable overheads: itemised £14.3k + contingency + card fees (the plan's £16.8k was roughly right but unproven, now it's built up, not assumed).
 4. Retail tin/bars demoted to shelf-only (protects the 26% COGS and cash cycle).
 5. Late-night menu locked to 3 lines (speed + licence litter conditions + COGS mix).
 6. Year-2 NLW £13.21 pre-modelled (+3.9% wage drag ≈ −£1.4k/yr).

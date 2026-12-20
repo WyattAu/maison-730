@@ -1,6 +1,6 @@
-# 10 — Competitive Intelligence (verified Dec 2026)
+# 10: Competitive Intelligence (verified Dec 2026)
 
-**The late-night gap is real — but it starts at 23:00, not 22:00, and the true rival for the 3am wave is GDK (4.7★, 100m away), not Domino's. On price: £4.80 hot chocolate is already at/above every visible Glasgow price; £9.00 croque sits in genuinely unoccupied territory between Subway's floor and Wee Paree's £16 brasserie anchor. One live threat: Toastie Kitchin opened on Byres Rd on 1 Dec 2026.**
+**The late-night gap is real, but it starts at 23:00, not 22:00, and the true rival for the 3am wave is GDK (4.7★, 100m away), not Domino's. On price: £4.80 hot chocolate is already at/above every visible Glasgow price; £9.00 croque sits in genuinely unoccupied territory between Subway's floor and Wee Paree's £16 brasserie anchor. One live threat: Toastie Kitchin opened on Byres Rd on 1 Dec 2026.**
 
 ## The competitor map (13 profiled)
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | Cottonrake Bakery (497 GWR) | M–Sa 8–17 | almond croissant £5.20 | 4.6 (801) | none |
 | Cottonrake Café (717 GWR) | **F–Sa to 23:00** | espresso £2.90 | 4.4 (276) | none |
-| George Mewes (Byres Rd) | 9–17 | — | 4.8 (171) | none |
+| George Mewes (Byres Rd) | 9–17 | n/a | 4.8 (171) | none |
 | Cuvée West End | **F–Sa to 01:00** | Moët glass £15 | 4.9 (23) | none |
 | Loop & Scoop (665 GWR) | **F–Sa to 23:00** | scoop £3.50–5.50 | 4.4 (2,358) | Deliveroo +35% |
 | Tiramisù (QMD) | 9–18 | tiramisù £5.95 | 4.7 (147) | none |
@@ -27,14 +27,14 @@ Full data with sources: compiled by the competitive OSINT pass of Dec 2026; FHIS
 
 - **22:00–23:00 is contested:** Cottonrake Café, Loop & Scoop and the Caravan Shop all trade premium product until exactly 23:00.
 - **23:00 onward is chains-only** (Domino's 03:00, Subway 03:00 F–Sa, GDK 02:00). From 23:00 to ~01:30+, a premium chaud+croque hatch would be **the only non-chain option in the catchment**.
-- The maison-730 late window (23:15–03:00) therefore claims the gap **correctly timed** — but its marketing must say "after the bars shut", not "evenings".
+- The maison-730 late window (23:15–03:00) therefore claims the gap **correctly timed**: but its marketing must say "after the bars shut", not "evenings".
 
 ## Pricing headroom
 
 | Item | Plan price | Local evidence | Verdict |
 |---|---:|---|---|
 | Chocolat chaud | £4.80 | Costa luxury £4.85; Nero luxury £5.30; no £6+ hot chocolate found anywhere in Glasgow | **At the visible ceiling.** Hold £4.80; a £6+ "signature" only with ritual/theatre to justify it |
-| Croque | £9.00 | Subway floor ~£5–7; Wee Paree croque £16 sit-down anchor | **Unoccupied territory** — no standalone premium takeaway croque locally. First-mover, untested |
+| Croque | £9.00 | Subway floor ~£5–7; Wee Paree croque £16 sit-down anchor | **Unoccupied territory**: no standalone premium takeaway croque locally. First-mover, untested |
 | Baklava duo | £4.80 | SugarFall patisserie £7.90–8.50; Tiramisù £5.95 | Inside local dessert pricing |
 | Gift tin | £18.00 | hotel-gifting category | No local anchor; gifting is impulse/season |
 
@@ -42,9 +42,9 @@ Full data with sources: compiled by the competitive OSINT pass of Dec 2026; FHIS
 
 | Opening | When | Distance | Threat level |
 |---|---|---|---|
-| **Toastie Kitchin** (Byres Rd) | **1 Dec 2026** | 400m | **Direct category threat — premium toastie mindshare; monitor weekly, differentiate on chocolate + theatre** |
+| **Toastie Kitchin** (Byres Rd) | **1 Dec 2026** | 400m | **Direct category threat, premium toastie mindshare; monitor weekly, differentiate on chocolate + theatre** |
 | Lennox (Nico Simeone, fire-cooking + late drinks) | Jun 2026 | Byres Rd | Raises the late-night premium bar; partner-not-rival for 23:00 spill |
-| Pappa's (£5–10 pasta) | May 2026 | **526 GWR — across the street** | Cheap-hot-food rival for the evening window |
+| Pappa's (£5–10 pasta) | May 2026 | **526 GWR, across the street** | Cheap-hot-food rival for the evening window |
 | SpaccaNapoli | May 2026 | Byres Rd | Pizza crowds out one more premium slot |
 | Cellar (Caravan Shop wine den) | Nov 2025 | 364 GWR | Complementary (wine → croque spill) |
 | Noodle Inn / Sprigg / Morso | 2026 | 5–10 min | Neutral |
@@ -57,7 +57,7 @@ Local premium independents run **no third-party delivery** (Cottonrake, Cuvée, 
 
 ## Strategic adjustments adopted
 
-1. Reposition the late window narrative to **"the only non-chain option after 23:00"** — that's the provable claim.
+1. Reposition the late window narrative to **"the only non-chain option after 23:00"**: that's the provable claim.
 2. **Hold chaud at £4.80**; do not chase £6+ without theatre. Croque carries the premium story (£9 vs £16 brasserie anchor).
 3. **Weekly watch on Toastie Kitchin** (menu, hours, pricing) for the first 90 days; if they go late-night premium, move the croque launch forward and lead with the chocolate ritual.
 4. GDK, not Domino's, is the 3am competitor: differentiate on product class (warm chocolate/pastry vs kebab) and setting (listed heritage box, brass glow), not hours.

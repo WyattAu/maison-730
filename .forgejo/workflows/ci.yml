@@ -14,3 +14,5 @@ jobs:
         run: pytest
       - name: model renders
         run: python -m maison730 --markdown
+      - name: voice-lint (PRESENT/DOC-STYLE, strict)
+        run: python3 tools/voice-lint.py --strict README.md docs/
