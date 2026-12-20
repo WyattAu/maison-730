@@ -51,6 +51,7 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/09-uncertainty-and-risk.md` | Monte Carlo (P(loss) 9–36%), break-even, capture feasibility, seasonality, risk register |
 | `docs/10-competitive-intel.md` | 13 competitors verified, the 23:00 gap, pricing headroom, Toastie Kitchin threat |
 | `docs/11-benchmarks.md` | sector economics, survival base rates, pass-through evidence, licensing precedent, rent/CapEx sanity |
+| `docs/12-landlord-enquiry.md` | ready-to-send landlord email draft: Gate 0 + Gate 1 instrument, ask-by-ask rationale, negotiation notes |
 | `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `cli` |
 | `tests/` | pytest suite locking every headline figure |
 

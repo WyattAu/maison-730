@@ -4,6 +4,7 @@
 
 ## Gate 0: Availability of 730D itself
 
+- [ ] **Send the enquiry**: ready-to-send draft in docs/12 (asks availability, written 03:00 consent, ratepayer status, power capacity, rent basis in one round). Log the send date; chase at 7 days (phone), 14 days (written).
 - [ ] **Confirm the box is vacant / leasable.** It has changed hands 4+ times since 2004 (Coppuchino → Westend Roasters → Mrs Falafel → **The Butter Box, opened Jul 2024**). If The Butter Box (or any successor) holds a live lease, there is no project.
 - [ ] If available: why did each predecessor leave? (Churn cuts rent-negotiation both ways, high tenant turnover at this exact spot is a demand signal, not just leverage.)
 - [ ] Landlord identity + written late-trading consent willingness *before* paying any deposit.
