@@ -64,12 +64,19 @@ Rosters: FULL = 45 staff-hrs/wk (day 25 + late 15 at the 03:00 policy close + pr
 | R-cap-88k | £88,000 | £64,680 | −£17,226 | −£37,251 | £0 | n/a | −£587 | **£9,616** | 134% |
 | R-cap-88k-ea | £88,000 | £64,680 | −£17,226 | −£37,251 | £0 | +£3,667 | −£798 | **£13,073** | 182% |
 | R-reprice-115k | £115,000 | £94,907 | −£17,852 | −£43,121 | −£12,769 | n/a | −£1,713 | **£19,452** | 270% |
-| **R-signature-120k** (PLAN OF RECORD) | £120,000 | £88,800 | −£17,770 | −£43,121 | −£11,971 | n/a | −£992 | **£14,946** | **208%** |
+| **R-signature-120k** (PLAN OF RECORD) | £120,000 | £88,800 | −£17,770 | **−£40,780** | −£11,971 | n/a | −£1,112 | **£16,963** | **236%** |
 | R-cap-88k-stress (−20%) | £70,400 | £51,744 | −£16,927 | −£37,251 | £0 | n/a |, | **−£2,434** | −34% |
 | R-midnight-clip (licence floor) | £62,200 | £45,717 | −£16,787 | −£27,469 | £0 | n/a | −£84 | **£1,377** | 19% |
 | R-cap-88k-ea-y2 (Apr 2027 NLW) | £88,000 | £64,680 | −£17,226 | −£38,739 | £0 | +£3,839 | −£722 | **£11,832** | 164% |
 
-**★ Plan of record = `R-signature-120k`:** the menu launches already priced for VAT (Signature Chaud £6.50, V60 £5.00, specialist-anchored per docs/11 §3), so VAT is absorbed inside premium pricing from day 1. No surcharge announcement, no absorb-margin squeeze: £14.9k EBITDA, 21.6% margin of safety, Monte-Carlo P(loss) 14% (docs/09).
+**Plan of record = `R-signature-120k`:** the menu launches already priced for VAT (Signature Chaud £6.50, V60 £5.00, specialist-anchored per docs/11 §3), so VAT is absorbed inside premium pricing from day 1. No surcharge announcement, no absorb-margin squeeze. It also runs the **two-role payroll**:
+
+| Role | Hours/wk | Base | Employer NI | Why |
+|---|---:|---:|---:|---|
+| day-crew (under 21) | 25.0 | £15.00 | **0%** | 38.7k-student catchment; daytime carries no licensing or safety exposure |
+| senior-crew (adult) | 20.0 | £15.50 | 15% above £96/wk | owns the 23:15–03:00 nights (age, safety, licence optics) + the 5h prep block |
+
+Two roles beat one merged role: the £96/wk NI threshold applies per employment, and under-21 NI is exempt entirely. Saving vs single-role: **+£2,017/yr**, EBITDA £16,963 (236% RTC), labour falls to **34% of revenue (in sector band)**, Monte-Carlo loss probability 14% → **11%** (docs/09). Hiring pool: UofG students for days; the Lead Keyholder (senior crew) anchors nights, prep authority, and rota gaps.
 
 How to read this against the original conversation's claims:
 
@@ -84,7 +91,7 @@ How to read this against the original conversation's claims:
 
 | Your situation | Scenario | EBITDA | Note |
 |---|---|---:|---|
-| **Default: launch priced-for-VAT via signature tier** | **`R-signature-120k`** | **£14.9k** | **plan of record** |
+| **Default: launch priced-for-VAT via signature tier + two-role payroll** | **`R-signature-120k`** | **£17.0k** | **plan of record** |
 | Standalone entity (EA claimable) | `R-cap-88k-ea` | £13.1k | + deepest safety margin (MoS 22%) |
 | Connected group, absorb pricing (no signature tier) | `R-absorb-115k` | £12.1k | dominated by plan of record |
 | Late surcharge experiment after launch | `R-reprice-115k` | £19.5k | highest ceiling, execution risk (8% haircut assumed) |

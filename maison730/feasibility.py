@@ -12,9 +12,8 @@ from dataclasses import replace, dataclass
 
 from .constants import UK, UK2026
 from .menu import vatable_revenue_share
-from .pnl import NO_BONUS, Scenario, compute
+from .pnl import NO_BONUS, Scenario, compute, wages_split
 from .vat import VatStrategy
-from .wages import loaded_hour
 
 
 def _be(s: Scenario, u: UK2026) -> float:
@@ -23,9 +22,7 @@ def _be(s: Scenario, u: UK2026) -> float:
     v = vatable_revenue_share()
     kappa = s.vat.cogs_vatable_share
     omega = s.vat.overhead_vatable_share
-    hours = s.weekly_hours()
-    load = loaded_hour(s.base_hourly * s.wage_index, hours, under_21=s.under_21, u=u)
-    wages = load.total * hours * s.weeks
+    wages, ni_annual, _ = wages_split(s, u)
     F = s.fixed_overheads * (1 + s.contingency_pct)
     c = s.cogs_pct
     f = s.card_fee_pct
@@ -42,7 +39,6 @@ def _be(s: Scenario, u: UK2026) -> float:
         slope = (m - c) - f * m - m * v * tau + c * kappa * tau
         intercept = F + wages - F * omega * tau
     if s.employment_allowance:
-        ni_annual = load.ni * hours * s.weeks
         intercept -= min(u.employment_allowance, ni_annual)
     return intercept / slope
 

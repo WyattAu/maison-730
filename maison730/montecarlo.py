@@ -71,6 +71,12 @@ def _sample(base: Scenario, rng: random.Random) -> Scenario:
     if rng.random() < 0.25:
         wage_ix *= 1.08                          # emergency-cover year
     if rng.random() < 0.08:                      # licence loss branch
+        if base.roles:
+            roles = tuple(replace(r, hours=r.hours * 0.55) for r in base.roles)
+            return replace(
+                base, revenue=rev * 0.42, cogs_pct=cogs,
+                fixed_overheads=oh, wage_index=wage_ix, roles=roles,
+            )
         return replace(
             base, revenue=rev * 0.42, cogs_pct=cogs,
             fixed_overheads=oh, wage_index=wage_ix,

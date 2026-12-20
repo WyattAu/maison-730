@@ -40,4 +40,4 @@ Marketing claim (competitor-verified, docs/10): **"the only non-chain food on Gr
 
 ## Revenue density honesty
 
-£120k/yr on the 45h roster = **£53 per staff-hour** (plan of record; signature-tier tickets). That is achievable only if late-night conversion is strong (the 3am exit is the engine; the box closes with it) and the average ticket holds ~£8.90 late / £6.80+ day. The VAT-capped £88k scenario on the 39h roster = £45/staff-hour but runs labour at 39% of revenue (docs/11 §1), above the sector band. If the club-exit observation walk (docs/07) shows weaker conversion, cut daytime hours further, not the nights.
+£120k/yr on the 45h roster = **£53 per staff-hour** (plan of record; signature-tier tickets, two-role payroll at £40.8k = labour 34%, in band). That is achievable only if late-night conversion is strong (the 3am exit is the engine; the box closes with it) and the average ticket holds ~£8.90 late / £6.80+ day. The VAT-capped £88k scenario on the 39h roster = £45/staff-hour but runs labour at 39% of revenue (docs/11 §1), above the sector band. If the club-exit observation walk (docs/07) shows weaker conversion, cut daytime hours further, not the nights.

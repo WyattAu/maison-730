@@ -64,7 +64,7 @@ def menu_table(markdown: bool) -> str:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="maison730")
     ap.add_argument("--markdown", action="store_true", help="emit markdown tables")
-    ap.add_argument("--section", choices=["scenarios", "economics", "menu", "all"], default="all")
+    ap.add_argument("--section", choices=["scenarios", "economics", "menu", "risk", "all"], default="all")
     args = ap.parse_args(argv)
     md = args.markdown
 
@@ -96,7 +96,7 @@ def main(argv: list[str] | None = None) -> int:
         print("\n## Monte Carlo (10k draws, seed 730)\n")
         from .montecarlo import MC_HEADER, simulate
         mrows = [simulate(s).as_row() for s in SCENARIOS.values()
-                 if s.name.startswith(("R-absorb", "R-cap-88k", "R-reprice", "C-surgical-26", "R-midnight"))]
+                 if s.name.startswith(("R-absorb", "R-cap-88k", "R-reprice", "R-signature", "R-midnight", "C-surgical-26"))]
         t = _fmt(mrows, MC_HEADER)
         print(t if md else "\n".join(l.replace("|", "") for l in t.splitlines()))
         print("\n## Orders & capture (capped £88k)\n")

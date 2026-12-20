@@ -47,7 +47,8 @@ Toastie Kitchin opened on Byres Rd 1 Dec 2026, the only direct category entrant.
 ## Late-night express protocol (Fri/Sat 23:15–03:00)
 
 - 2 staff minimum: one presses/pours, one sleeves/takes payment. Speed and safety both.
-- Menu is 3 lines. No exceptions, the queue cap (40–60 orders/hr) depends on the <90s workflow.
+- Menu is 3 lines. No exceptions; the queue cap (40–60 orders/hr) depends on the <90s workflow.
+- **Pre-order channel:** Zettle payment links + a WhatsApp broadcast for regulars; orders placed by 22:00 are bagged and staged for 23:30+ collection. Converts walk-away risk into guaranteed tickets and flattens the 3am peak (docs/09 §6).
 - Torch finish on chauds in waves of 4 during lulls, never mid-rush.
 - **One Mór calendar checked weekly**; sold-out gig nights only justify any additional opening.
 
@@ -56,10 +57,11 @@ Toastie Kitchin opened on Byres Rd 1 Dec 2026, the only direct category entrant.
 - Final-hour surplus listed on TGTG (luxury mystery bag, 16:30 slot Sunday). Moves waste buffer 2.5% → ~1.5% (+~£900–1,100/yr) and builds the West End following.
 - TGTG fee structure (~annual + per-bag commission) already inside the overhead line (docs/04).
 
-## B2B channels (zero-wage revenue)
+## B2B channels (zero-wage revenue; quantified in docs/09 §6)
 
-- **Grosvenor wedding favours:** mini ribboned chocolate/baklava guest boxes, pitched as ~£5/guest × 100-guest lumps, prepped off-shift. Target one wedding/month ≈ +£500 lump each.
-- **Botanics Date/Picnic Box (£24):** 2 croques or baklava + 2 gift bars in a matte ribbon box, sunny weekend basket £7 → £12+.
+- **Grosvenor wedding favours:** mini ribboned chocolate/baklava guest bags at **£4.50/guest (COGS £1.80, 60% GP)**; one wedding/month × 120 guests ≈ £6.5k/yr, prepped inside the existing prep block (+1h/wk). Pitch deck = 3 photos + a sample tin to the events manager.
+- **Corporate Christmas tins (Oct–Dec):** 60 tins × £16 net to local offices and UofG departments.
+- **Botanics Date/Picnic Box (£24):** 2 croques or baklava + 2 gift bars in a matte ribbon box; sunny weekend basket £7 → £12+.
 
 ## Delivery apps: default OFF
 

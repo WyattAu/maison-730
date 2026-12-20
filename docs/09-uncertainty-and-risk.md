@@ -14,7 +14,7 @@ Sampling: demand shock (downside-skewed triangular ±28% on revenue, correlated 
 | R-cap-88k | £5,350 | −£10,208 | £6,260 | £16,916 | **23%** | 10% | −£18,788 | £22,566 |
 | R-cap-88k-ea | £8,709 | −£8,167 | £9,795 | £20,109 | **14%** | 23% | −£16,901 | £25,728 |
 | R-reprice-115k | £14,557 | −£5,328 | £15,911 | £28,343 | **9%** | 54% | −£15,898 | £35,060 |
-| **R-signature-120k (plan of record)** | **£10,135** | **−£7,786** | **£11,281** | **£23,215** | **14%** | **33%** | −£16,101 | £31,209 |
+| **R-signature-120k (plan of record, two-role payroll)** | **£12,245** | **−£6,109** | **£13,515** | **£25,241** | **11%** | **43%** | −£16,115 | £31,589 |
 | C-surgical-26pct | £2,518 | −£12,220 | £3,187 | £15,102 | **36%** | 5% | −£20,504 | £21,785 |
 
 Read this as the honest answer to "what is this business worth":
@@ -32,6 +32,7 @@ Read this as the honest answer to "what is this business worth":
 | R-absorb-115k | £94,064 | 18.2% |
 | R-cap-88k | £73,790 | 16.1% |
 | R-cap-88k-ea | £68,682 | 22.0% |
+| R-signature-120k | £90,255 | 24.8% |
 | R-reprice-115k | £84,177 | 26.8% |
 
 Day-only is structurally loss-making at £60.6k: it needs £64.7k and the demand ceiling (see §5) says even that is doubtful. The capped+EA scenario has the deepest safety cushion per pound of revenue; reprice has the highest ceiling.
@@ -66,13 +67,25 @@ Verdict: the demand model is **physically feasible with wide headroom**: the ris
 - **Òran Mór 3am waves: 12–13 nights/month confirmed** (One Mór Thu 23:00–03:00, Fri/Sat 22:30–03:00, "the only West End venue open until 3am"; Hogmanay to 04:00). But these are 23:00–03:15 events: they monetise *only* the late licence.
 - **Demand ceiling warning:** the box has hosted 4+ tenants since 2004 (Coppuchino → Westend Roasters → Mrs Falafel → The Butter Box, Jul 2024, all daytime 9–4 models) at a 2017 rent ask of £5,220/yr. Day-only demand at this corner is *proven modest*, which is exactly why the plan's day trade must be croque-led (new category) rather than coffee-led (four dead tenants' category).
 
-## 6. Opportunity cost: the £7,200 alternative (IBKR market data)
+## 6. Growth engine: channels beyond walk-up (upside path ~£20k)
+
+The plan-of-record £17.0k is walk-up-only. Three channels lift it without touching the roster's trade hours:
+
+| Channel | Mechanics | Net EBITDA effect |
+|---|---|---:|
+| **B2B wedding favours** (Grosvenor: 300-banquet, weddings to 250 guests) | mini ribboned tin/bag at £4.50/guest, COGS £1.80; 1 wedding/month × 120 guests = £6.5k/yr revenue at 60% GP, prepped inside the existing prep block (+1h/wk ≈ −£950 wages) | **+£2.9k/yr** |
+| **Corporate Christmas tins** (Oct–Dec; local offices, UofG departments) | 60 tins × £16 net per season | +£0.7k/yr |
+| **Pre-orders for late nights** (Zettle payment links + WhatsApp regulars: order by 22:00, collect 23:30+) | converts walk-away risk into guaranteed tickets, flattens the 3am peak, and directly dampens the demand shock that drives the MC left tail | variance reduction: P(loss) down |
+
+**Full-pipeline case: £17.0k base + £3.6k channels + £3.7k EA (if standalone) ≈ £24k/yr (RTC ~333%)** without a single extra traded hour. Each channel is optional; none is load-bearing; the plan of record stands at £17.0k without them.
+
+## 7. Opportunity cost: the £7,200 alternative (IBKR market data)
 
 Vanguard FTSE All-World (VWRL, LSE, GBP): 5-yr price CAGR **8.2%** (Dec 2021–Dec 2026), 3-yr cumulative 62%, dividend yield 1.5%, worst drawdown −12.3%, annualised vol 11.5%. £7,200 invested ≈ **£590–720/yr, fully liquid, zero labour, ~1-in-8 chance of a down year**.
 
 The kiosk at its MC mean (£5.4k–£14.6k) is **8–23× that income**: the whole game is whether 45 staff-hrs/wk of someone's life is worth more than ~£6–14k/yr of risk-adjusted spread. That is a job-return question, not a capital-return question. Treat the £27.2k claims of the original plan as marketing; treat this section as the underwriting.
 
-## 7. Risk register (likelihood × impact × mitigation)
+## 8. Risk register (likelihood × impact × mitigation)
 
 | Risk | L | I | Mitigation |
 |---|---|---|---|

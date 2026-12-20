@@ -16,7 +16,7 @@ from dataclasses import dataclass, field
 from .constants import UK, UK2026, assert_nlw_floor
 from .roster import ROSTER_FULL, Daypart, staff_hours
 from .vat import VatParams, VatStrategy, effective_revenue, net_vat_cost, registration_required
-from .wages import loaded_hour
+from .wages import loaded_hour, weekly_components
 
 
 @dataclass(frozen=True)
@@ -49,15 +49,28 @@ TIERED_LEAD_BONUS = BonusScheme(tiers=((15_000.0, 0.05), (float("inf"), 0.12)))
 NO_BONUS = BonusScheme(tiers=((0.0, 0.0),))
 
 
+@dataclass(frozen=True)
+class Role:
+    """One payroll role: its own NI threshold, pension trigger, and
+    under-21 NI exemption. Two roles (day crew + senior crew) cost less
+    than one merged role because the £96/wk NI threshold applies per
+    employment and under-21s carry a 0% employer NI rate."""
+    name: str
+    hours: float
+    base_hourly: float
+    under_21: bool = False
+
+
 @dataclass
 class Scenario:
     name: str
     description: str
     revenue: float                 # £, gross-inclusive display revenue
     cogs_pct: float                # fraction of revenue
-    base_hourly: float             # £/hr base pay
+    base_hourly: float             # £/hr base pay (single-role mode)
     hours: float | None = None     # staff-hours/wk; or derive from roster
     roster: tuple[Daypart, ...] = ROSTER_FULL
+    roles: tuple[Role, ...] | None = None  # multi-role payroll overrides base/hours
     fixed_overheads: float = 14_300.0  # itemised in docs/04
     card_fee_pct: float = 0.017
     contingency_pct: float = 0.10      # of fixed overheads
@@ -70,7 +83,27 @@ class Scenario:
     capex: float = UK.capex
 
     def weekly_hours(self) -> float:
+        if self.roles:
+            return sum(r.hours for r in self.roles)
         return self.hours if self.hours is not None else staff_hours(self.roster)
+
+
+def wages_split(s: Scenario, u: UK2026) -> tuple[float, float, float]:
+    """(annual wages, annual employer NI, avg loaded £/hr) honouring roles."""
+    hours = s.weekly_hours()
+    if not s.roles:
+        load = loaded_hour(s.base_hourly * s.wage_index, hours, under_21=s.under_21, u=u)
+        wages = load.total * hours * s.weeks
+        ni_annual = load.ni * hours * s.weeks
+        return wages, ni_annual, load.total
+    wages = 0.0
+    ni_annual = 0.0
+    for role in s.roles:
+        base = role.base_hourly * s.wage_index
+        c = weekly_components(base, role.hours, under_21=role.under_21, u=u)
+        wages += sum(c.values()) * s.weeks
+        ni_annual += c["ni_week"] * s.weeks
+    return wages, ni_annual, wages / (hours * s.weeks)
 
 
 @dataclass
@@ -110,12 +143,14 @@ class PnLResult:
 
 
 def compute(s: Scenario, u: UK2026 = UK) -> PnLResult:
-    assert_nlw_floor(s.base_hourly * s.wage_index, u)
+    if s.roles:
+        for role in s.roles:
+            assert_nlw_floor(role.base_hourly * s.wage_index, u)
+    else:
+        assert_nlw_floor(s.base_hourly * s.wage_index, u)
     hours = s.weekly_hours()
 
-    load = loaded_hour(s.base_hourly * s.wage_index, hours, under_21=s.under_21, u=u)
-    wages = load.total * hours * s.weeks
-    ni_annual = load.ni * hours * s.weeks
+    wages, ni_annual, avg_loaded = wages_split(s, u)
 
     cogs_amount = s.revenue * s.cogs_pct
     eff_revenue = effective_revenue(s.revenue, s.vat)
@@ -154,7 +189,7 @@ def compute(s: Scenario, u: UK2026 = UK) -> PnLResult:
         gross_profit=gross_profit,
         overheads=overheads,
         wages=wages,
-        loaded_hourly=load.total,
+        loaded_hourly=avg_loaded,
         weekly_hours=hours,
         ea_relief=ea_relief,
         vat_cost=vat_cost,
