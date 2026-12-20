@@ -6,6 +6,7 @@ Historical naming from the conversation:
 """
 
 from .pnl import NO_BONUS, Role, TIERED_LEAD_BONUS, Scenario, compute
+from .roster import Daypart
 from .vat import VatParams, VatStrategy
 from .roster import ROSTER_CAPPED, ROSTER_FULL
 
@@ -78,6 +79,26 @@ SCENARIOS: dict[str, Scenario] = {
             # owns nights + prep.
             Role("day-crew", 25.0, BASE_HOURLY, under_21=True),
             Role("senior-crew", 20.0, BASE_HOURLY + 0.50),  # 15h late + 5h prep, age premium
+        ),
+    ),
+    "R-morning-pilot": Scenario(
+        name="R-morning-pilot",
+        description="PILOT: 07:30-10:30 Thu-Sun morning window added (+12h/wk, conservative demand)",
+        revenue=135_000, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        roster=ROSTER_FULL, vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS,
+        roles=(
+            Role("morning+day-crew", 37.0, BASE_HOURLY, under_21=True),
+            Role("senior-crew", 20.0, BASE_HOURLY + 0.50),
+        ),
+    ),
+    "R-morning-pilot": Scenario(
+        name="R-morning-pilot",
+        description="PILOT: 07:30-10:30 Thu-Sun morning window added (+12h/wk, conservative demand)",
+        revenue=135_000, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        roster=ROSTER_FULL, vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS,
+        roles=(
+            Role("morning+day-crew", 37.0, BASE_HOURLY, under_21=True),
+            Role("senior-crew", 20.0, BASE_HOURLY + 0.50),
         ),
     ),
     # --- stress and year-2 ---------------------------------------------

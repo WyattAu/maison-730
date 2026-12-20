@@ -44,6 +44,24 @@ def test_original_models_reproduce():
     assert r.ebitda == pytest.approx(6_874, abs=5)      # was "+£18,335" without VAT
 
 
+def test_morning_pilot_is_not_free_money():
+    # Conservative demand (+15k/yr) does NOT cover the added 12 wage-hours:
+    # the pilot is marginal-negative until the count clears ~14 orders/day.
+    sig = compute(SCENARIOS["R-signature-120k"])
+    pilot = compute(SCENARIOS["R-morning-pilot"])
+    assert pilot.ebitda == pytest.approx(15_435, abs=5)
+    assert pilot.ebitda < sig.ebitda
+    assert (sig.ebitda - pilot.ebitda) == pytest.approx(1_529, abs=5)
+
+    # Marginal break-even revenue ~£17.7k/yr = ~15 orders/day at a £6 ticket.
+    from maison730.feasibility import break_even
+    be_pilot = break_even(SCENARIOS["R-morning-pilot"])
+    be_core = break_even(SCENARIOS["R-signature-120k"])
+    delta_rev = be_pilot - be_core
+    assert 17_000 <= delta_rev <= 18_300
+    assert delta_rev / 50 / 4 / 6.0 == pytest.approx(14.7, abs=0.5)
+
+
 def test_refined_set_headlines():
     assert compute(SCENARIOS["R-absorb-115k"]).ebitda == pytest.approx(12_126, abs=5)
     assert compute(SCENARIOS["R-cap-88k"]).ebitda == pytest.approx(9_616, abs=5)

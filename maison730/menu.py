@@ -34,6 +34,8 @@ MENU: tuple[SKU, ...] = (
     SKU("70% Single-Origin Dark (dairy-free/oat)", 5.20, 0.95, VatClass.STANDARD, "drinks"),
     SKU("Single-Origin V60 (day only)", 5.00, 0.68, VatClass.STANDARD, "drinks"),
     SKU("Chilled Canned Water (still/sparkling)", 2.50, 0.45, VatClass.ZERO, "drinks"),
+    SKU("Batch-Brew Filter (morning)", 3.00, 0.60, VatClass.STANDARD, "morning"),
+    SKU("Freedom Bakery Almond Croissant (morning)", 3.80, 1.30, VatClass.ZERO, "morning"),
     SKU("Truffle Alpine Croque", 9.00, 1.95, VatClass.STANDARD, "food"),
     SKU("Croque Monsieur", 8.50, 2.05, VatClass.STANDARD, "food"),
     SKU("Warm Dark Choc & Pistachio Brioche Melt", 6.50, 1.25, VatClass.STANDARD, "food"),
