@@ -52,7 +52,7 @@
 | SAA valuation roll | proprietor/tenant/occupier per subject | free, JS app (phone browser) | pending |
 | Registers of Scotland (ScotLIS) | head title + burdens | ~£15 search | if SAA is blank |
 | Glasgow Times 2011 / Herald 2005 | 1994 handover to GBPT + CDESPT (V-23) | free | done |
-| Gumtree 2017 (Wayback) | £5,220/yr rent anchor | free via Wayback | next |
+| Gumtree 2017 ad | £5,220/yr rent anchor | URL in docs/13 V-20; page not archived | done |
 
 ## 5. Demand / footfall surfaces (hourly question)
 

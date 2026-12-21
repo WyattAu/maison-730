@@ -9,7 +9,7 @@
 | # | Item | Status | Next action | Tier |
 |---|---|---|---|---|
 | A1 | SAA valuation roll entry (G12 0UE) | OPEN | Search on saa.gov.uk in a phone browser; record proprietor/tenant/occupier + RV | P1 |
-| A2 | Wayback: 2017 Gumtree ad | OPEN | web.archive.org lookup; capture £5,220 anchor | P1 |
+| A2 | Wayback: 2017 Gumtree ad | DONE (no snapshot exists) | Ad URL recorded in docs/13 V-20; £5,220 corroborated by Glasgow Live 25 Jul 2017 + Doctor Who Companion 27 Dec 2017 | P1 |
 | A3 | Popular Times (Hillhead) via phone | OPEN (channel works) | adb Chrome, screenshot, feed shape into demand_shape | P1 |
 | A4 | UBDC CCTV counts | OPEN | Check cctv-stage.ubdc.ac.uk for a GWR/Byres camera | P2 |
 | A5 | Monthly review-count deltas for competitors | OPEN | Add a monthly row in docs/10 | P2 |
