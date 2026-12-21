@@ -82,4 +82,63 @@ Freedom via Lomond wins on EV *and* on the local story (Glasgow bakery, Tue–Sa
 
 George Mewes (Byres Rd): Comté 18 months AOC, £56.45/kg (V). Fine as a Signature topping, too costly as the base melt.
 
-Filled as the research lands; each row keeps its URL and marker.
+## Packaging, water, retail and equipment (researched Dec 2026)
+
+### Cups + lids (per serve)
+
+| Option | £/serve | EV verdict | Marker |
+|---|---:|---|---|
+| **Vegware 12oz double-wall black + 89-Series black lid** | **~0.17** (£0.11 + £0.060) | **pick**: proven fit, one size only (halves storage) | V |
+| Decent Packaging 12oz white | ~0.157 + lid n/f | white only, lid price unknown | V/A |
+| Eco-Cup 8-12oz | ~0.073 (listing says 500, description 1000: confirm) | cheapest if lid fit confirmed; unproven | A |
+
+### Parchment wrap
+
+| Option | £/sheet | EV verdict | Marker |
+|---|---:|---|---|
+| **Catering24 250x350mm brown** | **0.022** | **pick**: croque-sized, cheapest | V |
+| Vegware unbleached 380x275mm | 0.052 | only if the compostable on-pack claim matters | V |
+
+### Canned water
+
+| Option | £/can | EV score | Marker |
+|---|---:|---:|---|
+| **Brakes: Cano Water still, 24-pack** | **0.40** | **0.937** | V |
+| Nisbets: Cano Water still (sparkling same) | 0.56 (0.54 at 5+) | 0.775 | V |
+
+Cross-check vs the plan: canned-water COGS assumed £0.45; Brakes lands at £0.40, Nisbets at £0.56. Sparkling is Nisbets-only.
+
+### Baklava + gift tins
+
+| Option | Price | EV verdict | Marker |
+|---|---:|---|---|
+| **Alfa Wholesale (Glasgow): baklava range** | in-store, n/f | **pick for opening**: mix-and-match, no MOQ | A |
+| Medfood baklava trays (250g-5kg) | trade quote n/f | move here once volume known | A |
+| Hafiz Mustafa 1kg tin (Amazon) | £114.99/kg | retail only, not a resale source | V |
+| **The Box UK PL424 tin 59x47x19mm** | **£0.48/tin** (48) | **pick**: fits three mini bars | V |
+| LD Packaging 60x48x15mm | £0.79/tin | printed stock only | V |
+
+Baklava COGS (£1.40/portion assumed) stays A until the first Alfa invoice.
+
+### Equipment
+
+| Item | Option | Price | EV score | Marker |
+|---|---|---:|---:|---|
+| Twin press | **eBay Buffalo FC384 used** | **£129.99** | **0.850** | V |
+| Twin press | eBay Milanotoast used | £168.00 | 0.763 | V |
+| Twin press | eBay refurbished | £250.00 | 0.668 | V |
+| 10L dispenser | **Adexa CH10L new** | **£194.00** | **0.932** | V |
+| 10L dispenser | Gumtree CH10L used once | £200.00 | 0.878 | V |
+
+The new dispenser beats the used one on price, warranty and lead time. The press is the one item where the EV pick (cheapest) trades against failure risk: a £130 used Buffalo vs £250 refurb is a £120 bet on a 90-second service window; buy the cheap one **and keep the refurb as the contingency swap**.
+
+### POS + fees
+
+| Item | Price | Note |
+|---|---:|---|
+| PayPal/Zettle Reader + dock | £58 ex VAT | 1.75% per transaction; skip the £99 tablet stand |
+| Too Good To Go | £46.80/yr inc VAT | price bags at **£4.39 or less** to pay the £1.09 fixed fee, not 25% |
+
+### CapEx reality check
+
+Signature machines sourced (press £130, dispenser £194) against the plan's £1,400 + £1,600 lines. With cups, tins, lighting and fit-out the realistic total is £4.5-5.5k, confirming docs/11 §9. The £7,200 ceiling stays as the prudent budget with the delta as contingency, which lifts every RTC figure (e.g. 236% at £7,200 becomes ~310% at £5,500).
