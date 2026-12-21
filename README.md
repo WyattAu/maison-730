@@ -21,22 +21,25 @@ Every number in `docs/` is generated or locked by the `maison730` Python package
 
 ```bash
 pip install -e '.[dev]'        # or: uv pip install -e '.[dev]'
-pytest                         # 39 tests: menu, wages, VAT, scenarios, Monte Carlo, feasibility
-python -m maison730 --markdown # re-render the tables pasted into docs/ (sections: scenarios, risk, ...)
+pytest                         # full suite: model, DBs, docs, surfaces
+python -m maison730 --markdown # render tables on demand (sections: scenarios, risk, ...)
+python -m maison730 --emit-docs  # rewrite the marked tables in README and docs/
 ```
 
 Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 
-| Scenario | Revenue | EBITDA | RTC |
-|---|---:|---:|---:|
-| A-day-only (Thu–Sun days) | £60,600 | **−£2,787** | −39% |
-| C-surgical-26pct (45h, VAT absorbed) | £105,250 | **£6,874** | 95% |
-| R-absorb-115k (VAT absorbed) | £115,000 | **£12,126** | 168% |
-| R-cap-88k-ea (under VAT threshold + EA) | £88,000 | **£13,073** | 182% |
-| **R-signature-120k (PLAN OF RECORD, two-role payroll)** | **£120,000** | **£16,963** | **236%** |
-| R-reprice-115k (post-launch surcharge variant) | £115,000 | **£19,452** | 270% |
-| R-midnight-clip (licence floor case) | £62,200 | **£1,377** | 19% |
-| R-cap-88k-stress (−20% revenue) | £70,400 | **−£2,434** | −34% |
+<!-- BEGIN:headline -->
+| Scenario                                            | Revenue  | EBITDA      | RTC      |
+| --------------------------------------------------- | -------- | ----------- | -------- |
+| A-day-only (Thu–Sun days)                           | £60,600  | **−£2,787** | **−39%** |
+| C-surgical-26pct (45h, VAT absorbed)                | £105,250 | **£6,874**  | **95%**  |
+| R-absorb-115k (VAT absorbed)                        | £115,000 | **£12,126** | **168%** |
+| R-cap-88k-ea (under VAT threshold + EA)             | £88,000  | **£13,073** | **182%** |
+| R-signature-120k (PLAN OF RECORD, two-role payroll) | £120,000 | **£16,963** | **236%** |
+| R-reprice-115k (post-launch surcharge variant)      | £115,000 | **£19,452** | **270%** |
+| R-midnight-clip (licence floor case)                | £62,200  | **£1,377**  | **19%**  |
+| R-cap-88k-stress (−20% revenue)                     | £70,400  | **−£2,434** | **−34%** |
+<!-- END:headline -->
 
 ## Repo map
 

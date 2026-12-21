@@ -56,9 +56,16 @@ def menu_table(markdown: bool) -> str:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="maison730")
     ap.add_argument("--markdown", action="store_true", help="emit markdown tables")
+    ap.add_argument("--emit-docs", action="store_true", help="rewrite marked doc tables from the model")
     ap.add_argument("--section", choices=["scenarios", "economics", "menu", "risk", "all"], default="all")
     args = ap.parse_args(argv)
     md = args.markdown
+
+    if args.emit_docs:
+        from .docsgen import emit
+        written = emit() or ["(no drift)"]
+        print("\n".join(f"emitted {w}" for w in written))
+        return 0
 
     if args.section in ("economics", "all"):
         print("## Unit economics\n")

@@ -71,7 +71,7 @@
 | # | Item | Status | Next action | Tier |
 |---|---|---|---|---|
 | E1 | Model generated from a declarative spec | OPEN | Fold into C6 | P2 |
-| E2 | Docs tables emitted, never typed | OPEN | Extend `--markdown` render to README/docs | P1 |
+| E2 | Docs tables emitted, never typed | DONE | `docsgen.py` + `--emit-docs`; a test fails on drift | P1 |
 | E3 | One `make check` gate | DONE | `Makefile`: lint + test; `make render` on demand | P1 |
 | E4 | Formal parallel-subagent queue file | OPEN | `.opencode-queue.md` convention in the repo | P2 |
 | E5 | Pre-commit fast subset | OPEN | Hook: voice-lint only; CI stays full | P2 |
