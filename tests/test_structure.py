@@ -9,3 +9,32 @@ def test_every_module_fits_the_budget():
     sizes = {p.name: len(p.read_text().splitlines()) for p in Path("maison730").glob("*.py")}
     over = {name: n for name, n in sizes.items() if n > BUDGET}
     assert not over, f"over {BUDGET} lines: {over} - split the module or file an ADR"
+
+
+COMPLEXITY_CAP = 21  # ratchet: current worst is cli.main at 20, target 15
+IMPORT_BUDGET_S = 0.15  # current 0.057s, generous CI headroom
+
+
+def test_complexity_budget():
+    from radon.complexity import cc_visit
+
+    def blocks(bs):
+        for b in bs:
+            yield b
+            yield from blocks(getattr(b, "methods", []))
+
+    over = []
+    for p in Path("maison730").glob("*.py"):
+        for b in blocks(cc_visit(p.read_text())):
+            if b.complexity > COMPLEXITY_CAP:
+                over.append((p.name, b.name, b.complexity))
+    assert not over, f"over complexity {COMPLEXITY_CAP}: {over} - split the function"
+
+
+def test_import_time_budget():
+    import subprocess, sys
+
+    code = ("import time; t=time.perf_counter(); import maison730.cli; "
+            "print(time.perf_counter()-t)")
+    out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True)
+    assert float(out.stdout) < IMPORT_BUDGET_S, out.stdout

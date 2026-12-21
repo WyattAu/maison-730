@@ -51,8 +51,8 @@
 |---|---|---|---|
 | 82 | Cache `compute()` | DONE: frozen+slots Scenario make it hashable; lru_cache(512). Measured 0.28s vs 0.53s for 10k draws | P1 |
 | 83 | `slots=True` on hot dataclasses | DONE: Scenario/PnLResult/MCResult/Daypart/VatParams/Role/BonusScheme | P1 |
-| 84 | Cyclomatic-complexity budget (radon) | OPEN | P2 |
-| 85 | Import-time budget test | OPEN | P2 |
+| 84 | Cyclomatic-complexity budget (radon) | DONE: cap 21 (worst cli.main 20), ratchet toward 15 | P2 |
+| 85 | Import-time budget test | DONE: import maison730.cli under 150ms (now 57ms) | P2 |
 | 86 | Dependency firewall test | DONE: tests/test_invariants.py asserts stdlib-only imports | P1 |
 | 87 | Golden CLI snapshot | DONE: tests/golden/cli.txt, regenerate with `make golden` | P1 |
 | 88 | Optional numpy fast path (stdlib stays reference) | OPEN | P3 |
@@ -73,7 +73,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 95 | Forgejo Pages static docs site | BLOCKED (instance on Installation page) | P2 |
-| 96 | Pin the toolchain (.python-version + uv lock) | OPEN | P1 |
+| 96 | Pin the toolchain | DONE: .python-version = 3.14 (the verified interpreter; requires-python stays >=3.11). uv lock when uv is adopted | P1 |
 | 97 | SSH-sign commits | OPEN | P2 |
 | 98 | Backup restore drill | OPEN | P1 |
 | 99 | Adopt mcp-kit-core for MCP surfaces | OPEN | P2 |
