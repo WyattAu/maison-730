@@ -74,6 +74,16 @@ CREATE TABLE IF NOT EXISTS scores (
     scored_at TEXT NOT NULL DEFAULT (datetime('now')),
     PRIMARY KEY (supplier_id, category)
 );
+CREATE TABLE IF NOT EXISTS comparables (
+    id INTEGER PRIMARY KEY,
+    category TEXT NOT NULL,
+    venue TEXT NOT NULL,
+    item TEXT NOT NULL,
+    price REAL NOT NULL CHECK (price > 0),
+    evidence TEXT NOT NULL CHECK (evidence IN ('V','D','A')),
+    source_url TEXT,
+    UNIQUE (category, venue, item, price)
+);
 CREATE TABLE IF NOT EXISTS targets (
     id INTEGER PRIMARY KEY,
     category TEXT NOT NULL,
@@ -96,7 +106,7 @@ def load_seed(conn: sqlite3.Connection, seed_path: str | Path = SEED_PATH) -> di
     if raw.get("fmt") != "estate.data" or raw.get("kind") != SEED_KIND:
         raise ValueError(f"not a {SEED_KIND} estate.data file: {seed_path}")
     data = raw["data"]
-    stats = {"suppliers": 0, "quotes": 0, "considerations": 0, "targets": 0}
+    stats = {"suppliers": 0, "quotes": 0, "considerations": 0, "comparables": 0, "targets": 0}
     for s in data.get("suppliers", []):
         conn.execute(
             "INSERT INTO suppliers (name, url, quality, reliability) VALUES (?, ?, ?, ?) "
@@ -125,6 +135,13 @@ def load_seed(conn: sqlite3.Connection, seed_path: str | Path = SEED_PATH) -> di
             (sid[0], c["topic"], c["note"], c["evidence"]),
         )
         stats["considerations"] += 1
+    for c in data.get("comparables", []):
+        conn.execute(
+            "INSERT OR IGNORE INTO comparables (category, venue, item, price, evidence, source_url) "
+            "VALUES (?, ?, ?, ?, ?, ?)",
+            (c["category"], c["venue"], c["item"], c["price"], c["evidence"], c.get("source_url")),
+        )
+        stats["comparables"] += 1
     for t in data.get("targets", []):
         conn.execute(
             "INSERT INTO targets (category, target, action) VALUES (?, ?, ?)",
@@ -179,6 +196,45 @@ def report(conn: sqlite3.Connection) -> list[tuple]:
     ).fetchall()
 
 
+# Which comparable band each menu SKU is priced against (docs/03).
+# A SKU without a band is a pricing guess and fails the test suite.
+SKU_COMPARABLE: dict[str, str] = {
+    "No. 730 Chocolat Chaud (55% dark-milk)": "hot-chocolate",
+    "No. 730 Signature Chaud (torched mallow + pistachio)": "hot-chocolate",
+    "70% Single-Origin Dark (dairy-free/oat)": "hot-chocolate",
+    "Single-Origin V60 (day only)": "filter-coffee",
+    "Batch-Brew Filter (morning)": "filter-coffee",
+    "Freedom Bakery Almond Croissant (morning)": "pastry",
+    "Truffle Alpine Croque": "toastie",
+    "Croque Monsieur": "toastie",
+    "Warm Dark Choc & Pistachio Brioche Melt": "toastie",
+    "Pistachio Baklava Duo (2 pcs)": "baklava",
+}
+
+
+def percentile(values: list[float], x: float) -> float:
+    """Share of observations at or below x (ties count fully)."""
+    if not values:
+        raise ValueError("no observations")
+    return sum(1 for v in values if v <= x) / len(values)
+
+
+def price_position(conn: sqlite3.Connection, sku: str, price: float) -> dict:
+    """Market band for a SKU price: min/median/max comparables + percentile."""
+    cat = SKU_COMPARABLE[sku]
+    vals = sorted(r[0] for r in conn.execute(
+        "SELECT price FROM comparables WHERE category = ?", (cat,)))
+    n = len(vals)
+    median = vals[n // 2] if n % 2 else (vals[n // 2 - 1] + vals[n // 2]) / 2
+    return {"sku": sku, "category": cat, "price": price, "n": n,
+            "min": vals[0], "median": median, "max": vals[-1],
+            "percentile": percentile(vals, price)}
+
+
+def pricing_report(conn: sqlite3.Connection, menu: dict[str, float]) -> list[dict]:
+    return [price_position(conn, sku, price) for sku, price in menu.items()]
+
+
 def open_targets(conn: sqlite3.Connection) -> list[tuple]:
     return conn.execute(
         "SELECT category, target, action FROM targets WHERE status = 'open' ORDER BY category, id"
@@ -201,6 +257,11 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"\n[{cat}]")
                 cur = cat
             print(f"  {ev:.3f}  n={n}  £{cheapest:.2f}  {name}")
+    elif cmd == "pricing":
+        from .menu import MENU
+        for r in pricing_report(conn, {s.name: s.price for s in MENU if s.name in SKU_COMPARABLE}):
+            print(f"  £{r['price']:>5.2f}  p{r['percentile']*100:>3.0f}  band £{r['min']:.2f}-£{r['max']:.2f} "
+                  f"(median £{r['median']:.2f}, n={r['n']})  {r['sku']}")
     elif cmd == "queue":
         for cat, target, action in open_targets(conn):
             print(f"  [{cat}] {target}: {action}")

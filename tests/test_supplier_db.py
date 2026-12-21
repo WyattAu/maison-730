@@ -73,5 +73,5 @@ def test_sample_sizes_reported(db):
 
 def test_open_targets(db):
     targets = open_targets(db)
-    assert len(targets) == 11
+    assert len(targets) == 15
     assert any("microbial-rennet" in t for _, t, _ in targets)

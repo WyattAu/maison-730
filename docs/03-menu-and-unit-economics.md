@@ -82,3 +82,22 @@ Three operating rules follow, and they are now invariants in tests:
 1. **Retail and impulse sit at the payment point**, not on a shelf behind: every retail item out-earns every hot food item per staff-minute (min retail > max food). Attach discipline is the throughput engine, and it is also the highest-margin revenue (37-40% COGS items still earn most per minute because they are 10-second serves).
 2. **V60 stays a daytime slow item forever**: £1.4/min is a tenth of the average serve; at a queue it destroys throughput despite 86% GP. Never after dark.
 3. **At peak, classic Chaud (20s) before Signature (35s)**: the signature is an evening/day ritual, not a rush item. The late-night express menu already enforces this.
+
+## Market-anchored pricing (every price sits in a sourced band)
+
+Prices are set against the comparable band, never a raw figure (`supplier_db.pricing`; bands live in the supplier database with URLs; tests assert every priced SKU is anchored and every band has n>=2).
+
+| SKU | Price | Band | n | Percentile | Reading |
+|---|---:|---|---:|---:|---|
+| Classic Chaud | £4.80 | £4.85-£8.50 | 5 | **0%** | cheaper than every comparable, including Costa's luxury £4.85: a traffic-builder or under-pricing, deliberately revisited after month 1 |
+| 70% Dark | £5.20 | £4.85-£8.50 | 5 | 40% | mid-market, above the chains only |
+| Signature Chaud | £6.50 | £4.85-£8.50 | 5 | 60% | the ritual tier, between Nero and Knoops |
+| V60 | £5.00 | £3.20-£6.50 | 3 | 33% | below Godshot's £5.50-6.50: headroom |
+| Batch Brew | £3.00 | £3.20-£6.50 | 3 | 0% | value entry for the morning |
+| Croissant | £3.80 | £5.20-£7.90 | 3 | 0% | aggressive value vs Cottonrake £5.20 |
+| Truffle Croque | £9.00 | £6.50-£16.00 | 4 | 75% | premium but far under the sit-in anchor |
+| Croque Monsieur | £8.50 | £6.50-£16.00 | 4 | 75% | same |
+| Brioche Melt | £6.50 | £6.50-£16.00 | 4 | 50% | fair mid |
+| Baklava Duo | £4.80 | £3.50-£4.00 | 2 | **100%** | above every anchor: is the duo portion really worth it? (revisit with first invoice) |
+
+Rule: a price change is a decision (docs/15) and requires the band refreshed first. The classic chaud's 0% position is the deliberate month-1 pricing experiment: if traffic does not respond, raise toward the band median (+£0.50 = +£0.5-1k/yr at plan volume).

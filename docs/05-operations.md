@@ -89,3 +89,16 @@ Commission (25–35%) on a 74%-GP menu leaves ~44% before labour, negative again
 | Sleeves/cups/vial stock (opening) | £600 |
 | Paint, signage, etched menu board | £700 |
 | Deep clean, minor repairs, LBC-ready fittings | £1,000 |
+
+## Machines, maintenance, slippage (the full line)
+
+| Asset | Expected life | Maintenance | Failure mode | Mitigation | Cost marker |
+|---|---|---|---|---|---|
+| Twin contact press | 5-8 yrs | daily plate clean; quarterly thermostat check | element/thermostat fails on a trading night | second press from contingency (~£400 used, pre-source); refurb swap | A (service quote target) |
+| 10L chocolate dispenser | 4-6 yrs | monthly descale (food-grade citric); valve-seal spare | clogged tap, failed heater | spare seal kit; classic chaud fallback = kettle + whisk | A |
+| Under-counter fridge | 8-10 yrs | coil clean 6-monthly | compressor failure = milk loss + closure risk | temperature alarm (~£20); Brakes emergency order | A |
+| Zettle POS | 3-5 yrs | none | card outage | cash-in-tin emergency float policy (cashless rule has one exception: outage mode) | V |
+| Electricity supply | site | meter read at viewing | standing charge + winter spike | business tariff quote before lease (target in queue) | A |
+| Insurance | annual renewal | broker review | PL/EL lapse = illegal trading; product-recall excluded | 2 written quotes before signature; allergen controls are the real cover (docs/06) | A |
+
+Slippage rule from the database: every hero ingredient keeps a second supplier (Henrique: chocolate via Henley, water via Nisbets, bread alternate via Brakes) so a missed delivery never closes the box. Short-dated stock is the classic wholesale slippage: order to the Thu-Sun pattern, never ahead of it.

@@ -1,5 +1,143 @@
 {
   "data": {
+    "comparables": [
+      {
+        "category": "hot-chocolate",
+        "evidence": "V",
+        "item": "luxury hot chocolate",
+        "price": 4.85,
+        "source_url": "https://heritageonthehill.co.uk/costa-coffee-menu/",
+        "venue": "Costa"
+      },
+      {
+        "category": "hot-chocolate",
+        "evidence": "V",
+        "item": "luxury hot chocolate",
+        "price": 5.3,
+        "source_url": "https://deliveroo.co.uk/menu/Glasgow/glasgow-city-centre/408-caffe-nero-glasgow-st-enochs",
+        "venue": "Caffe Nero"
+      },
+      {
+        "category": "hot-chocolate",
+        "evidence": "V",
+        "item": "55% dark hot chocolate",
+        "price": 4.95,
+        "source_url": "https://ubereats.com/gb/store/choco-cartel/UMsIVJfkVKq1VN2EGV9ZJw",
+        "venue": "Choco Cartel"
+      },
+      {
+        "category": "hot-chocolate",
+        "evidence": "V",
+        "item": "70% dark hot chocolate (regular)",
+        "price": 7.9,
+        "source_url": "https://knoops.com/pages/our-menu",
+        "venue": "Knoops"
+      },
+      {
+        "category": "hot-chocolate",
+        "evidence": "V",
+        "item": "specialty hot chocolate",
+        "price": 8.5,
+        "source_url": "https://unorthodoxroasters.co.uk/choc",
+        "venue": "Unorthodox Roasters"
+      },
+      {
+        "category": "filter-coffee",
+        "evidence": "V",
+        "item": "batch brew",
+        "price": 3.2,
+        "source_url": "https://www.glasgownews.org.uk/best-coffee-shops-glasgow/",
+        "venue": "Papercup"
+      },
+      {
+        "category": "filter-coffee",
+        "evidence": "V",
+        "item": "single-origin pour-over",
+        "price": 5.5,
+        "source_url": "https://www.glasgownews.org.uk/best-coffee-shops-glasgow/",
+        "venue": "Godshot"
+      },
+      {
+        "category": "filter-coffee",
+        "evidence": "V",
+        "item": "single-origin pour-over (top)",
+        "price": 6.5,
+        "source_url": "https://www.glasgownews.org.uk/best-coffee-shops-glasgow/",
+        "venue": "Godshot"
+      },
+      {
+        "category": "toastie",
+        "evidence": "V",
+        "item": "croque monsieur",
+        "price": 6.5,
+        "source_url": "https://midpointcafebistro.co.uk/our-menu",
+        "venue": "Midpoint Cafe"
+      },
+      {
+        "category": "toastie",
+        "evidence": "V",
+        "item": "toasted melt",
+        "price": 6.5,
+        "source_url": "https://deliveroo.co.uk/menu/glasgow/glasgow-city-centre/picnic-glasgow",
+        "venue": "Picnic"
+      },
+      {
+        "category": "toastie",
+        "evidence": "V",
+        "item": "grilled sandwich",
+        "price": 8.25,
+        "source_url": "https://businessesmap.com/gb/glasgow/cafes/cafe-strange-brew/menu",
+        "venue": "Cafe Strange Brew"
+      },
+      {
+        "category": "toastie",
+        "evidence": "V",
+        "item": "croque monsieur (sit-in, w/ salad+fries)",
+        "price": 16.0,
+        "source_url": "https://www.opentable.com/r/wee-paree-glasgow",
+        "venue": "Wee Paree"
+      },
+      {
+        "category": "pastry",
+        "evidence": "V",
+        "item": "almond croissant",
+        "price": 5.2,
+        "source_url": "https://www.glasgownews.org.uk/best-coffee-shops-glasgow/",
+        "venue": "Cottonrake"
+      },
+      {
+        "category": "pastry",
+        "evidence": "V",
+        "item": "tiramisu (single)",
+        "price": 5.95,
+        "source_url": "https://tiramisuglasgow.com/",
+        "venue": "Tiramisu"
+      },
+      {
+        "category": "pastry",
+        "evidence": "V",
+        "item": "petit gateau",
+        "price": 7.9,
+        "source_url": "https://sugarfall.co.uk/shop/",
+        "venue": "SugarFall"
+      },
+      {
+        "category": "baklava",
+        "evidence": "V",
+        "item": "baklava per piece",
+        "price": 3.5,
+        "source_url": "https://deliveroo.co.uk",
+        "venue": "Hafiz Mustafa"
+      },
+      {
+        "category": "baklava",
+        "evidence": "V",
+        "item": "baklava portion",
+        "price": 4.0,
+        "source_url": "https://tanamedi.co.uk/product/baklava",
+        "venue": "Tana"
+      }
+    ],
     "considerations": [
       {
         "evidence": "V",
@@ -54,6 +192,30 @@
         "note": "New dispenser beats used on price AND warranty AND lead time",
         "supplier": "Adexa",
         "topic": "warranty"
+      },
+      {
+        "evidence": "A",
+        "note": "Dispenser: descale monthly with food-grade citric; valve seal is the wear part, keep one spare kit (~A, upgrade: parts quote)",
+        "supplier": "Adexa",
+        "topic": "maintenance"
+      },
+      {
+        "evidence": "A",
+        "note": "Press: clean plates daily, check thermostat calibration quarterly; failure mode is element/thermostat (A, upgrade: engineer quote)",
+        "supplier": "eBay (Buffalo FC384)",
+        "topic": "maintenance"
+      },
+      {
+        "evidence": "A",
+        "note": "Short-date deliveries and missing lines are the classic wholesale slippage; keep 2 suppliers per hero ingredient (Henley for choc, Nisbets for water)",
+        "supplier": "Brakes",
+        "topic": "slippage"
+      },
+      {
+        "evidence": "A",
+        "note": "Public liability does not cover product recalls; allergen control is the real exposure (zero appetite, docs/06)",
+        "supplier": "Too Good To Go",
+        "topic": "insurance"
       }
     ],
     "quotes": [
@@ -697,6 +859,26 @@
         "action": "Not yet researched",
         "category": "pos",
         "target": "SumUp comparison"
+      },
+      {
+        "action": "Get 2 written quotes before lease signature",
+        "category": "insurance",
+        "target": "Broker quote: PL 2m + EL 5m, late-night use declared"
+      },
+      {
+        "action": "Request service/parts quotes; budget line A until quoted",
+        "category": "maintenance",
+        "target": "Press + dispenser service costs"
+      },
+      {
+        "action": "Trade accounts: Henley (choc), Nisbets (water), Brakes (backup)",
+        "category": "slippage",
+        "target": "Second supplier per hero ingredient"
+      },
+      {
+        "action": "Read the meter at viewing; get a business tariff quote",
+        "category": "energy",
+        "target": "Electricity standing charge + unit price"
       }
     ]
   },
