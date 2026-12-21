@@ -32,7 +32,10 @@ def test_scaffold_writes_the_suite(tmp_path):
         "docs/03-data-room-index.md",
         "docs/04-diligence-gates.md",
         "docs/05-decision-record.md",
+        "model/decision_db.py",
+        "model/demand_shape.py",
         "model/params.py",
+        "model/valuation.py",
         "tests/test_params.py",
         "pyproject.toml",
         ".gitignore",
@@ -77,3 +80,16 @@ def test_starter_gate_fails_on_unclassified_params(tmp_path):
     )
     assert res.returncode != 0
     assert "unclassified parameters" in res.stdout
+
+
+def test_bundled_modules_are_the_living_ones(tmp_path):
+    """E10: valuation/demand/decision ship with the scaffold, by reference."""
+    _scaffold(tmp_path / "v")
+    for rel in ("model/decision_db.py", "model/demand_shape.py", "model/valuation.py"):
+        text = (tmp_path / "v" / rel).read_text()
+        assert text.startswith("# bundled from maison-730"), rel
+        assert "maison730" not in text, f"stale package reference in {rel}"
+    db = (tmp_path / "v" / "model" / "decision_db.py").read_text()
+    assert '"test-venture.decisions"' in db
+    val = (tmp_path / "v" / "model" / "valuation.py").read_text()
+    assert "TODO: wire your P&L" in val and "TODO: wire your Monte Carlo" in val

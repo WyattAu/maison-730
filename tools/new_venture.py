@@ -21,6 +21,21 @@ from pathlib import Path
 
 HEADER = "<!-- venture suite scaffolded from maison-730 tools/new_venture.py; template commit: {{TEMPLATE_COMMIT}} -->"
 
+MODEL_ROOT = Path(__file__).resolve().parent.parent / "maison730"
+
+# E10: living modules are bundled by REFERENCE, not copied into this file: the
+# scaffold reads them from the package at scaffold time, so there is exactly
+# one implementation and a new venture inherits today's rigor. Each entry is
+# (source module, rewrites applied before the placeholder substitution).
+BUNDLED: dict[str, tuple[str, list[tuple[str, str]]]] = {
+    "model/decision_db.py": ("decision_db.py", []),
+    "model/demand_shape.py": ("demand_shape.py", []),
+    "model/valuation.py": ("valuation.py", [
+        ("from .montecarlo import draw_ebitdas", "from model.montecarlo import draw_ebitdas  # TODO: wire your Monte Carlo"),
+        ("from .pnl import Scenario", "from model.pnl import Scenario  # TODO: wire your P&L"),
+    ]),
+}
+
 TEMPLATES: dict[str, str] = {
     "README.md": """{{HEADER}}
 # {{VENTURE}}
@@ -271,6 +286,15 @@ def render(venture: str, template_commit: str, owner: str, today: str) -> dict[s
         for k, v in subs.items():
             body = body.replace(k, v)
         out[path] = body
+    for path, (src, rewrites) in BUNDLED.items():
+        body = (MODEL_ROOT / src).read_text()
+        body = body.replace("maison730.decisions", "{{SLUG}}.decisions")
+        body = body.replace("maison730", "model")
+        for old, new in rewrites:
+            body = body.replace(old, new)
+        for k, v in subs.items():
+            body = body.replace(k, v)
+        out[path] = f"# bundled from maison-730 {src} (template commit {template_commit})\n" + body
     return out
 
 

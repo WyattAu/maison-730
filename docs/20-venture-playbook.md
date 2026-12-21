@@ -37,6 +37,8 @@ Any new venture, micro-business, investment, or acquisition decision where real 
 
 ## 4. The scaffolded suite (what a new venture gets on day one)
 
+The three model modules above are bundled **by reference** from this repo's `maison730/` package at scaffold time: one implementation, and every new venture inherits the rigor of the day it was born, with its wiring TODOs marked.
+
 `tools/new_venture.py` writes a complete starter suite:
 
 ```
@@ -49,6 +51,9 @@ Any new venture, micro-business, investment, or acquisition decision where real 
   docs/04-diligence-gates.md     Gate 0 availability first, ladders pre-agreed
   docs/05-decision-record.md     what changed and why, refutations kept
   model/params.py                constants with source + V/D/A markers
+  model/decision_db.py           every decision quantified (bundled live)
+  model/demand_shape.py          hourly demand composer (bundled live)
+  model/valuation.py             IRR/MOIC/EV underwriting (bundled live)
   tests/test_params.py           starter invariants (register completeness)
   pyproject.toml, .gitignore
 ```

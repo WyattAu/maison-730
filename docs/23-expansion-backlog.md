@@ -79,7 +79,7 @@
 | E7 | Shared CARGO_TARGET_DIR + sccache (done this session) | DONE | Keep |
 | E8 | EVPI-first measurement policy | DONE (pipeline docs/18) | Apply before every new count | P1 |
 | E9 | Handoff protocol (ledger + register + decision DB) | DONE | New sessions read them first | P1 |
-| E10 | Bundle valuation/demand/decision modules into new_venture.py | OPEN | Extend the scaffold templates | P1 |
+| E10 | Bundle valuation/demand/decision modules into new_venture.py | DONE | Bundled by reference at scaffold time; wiring TODOs marked | P1 |
 
 ## F. Strategy and finance
 
