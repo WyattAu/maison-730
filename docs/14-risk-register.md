@@ -37,7 +37,7 @@
 | R6 | Walk-up utilisation shortfall vs £120k | 3 | 4 | 12 Amber | 6 Amber | Wyatt | Pre-order channel + B2B pipeline (+£3.6k, docs/09 §6); 12-week revenue gate |
 | R7 | Night staff no-show / key-man gap | 3 | 3 | 9 Amber | 4 Green | Lead Keyholder | 2-person late rule; trained cover pool (2 extras); tiered Lead bonus (docs/04 §6) |
 | R8 | Contact-press failure on a trading night | 2 | 3 | 6 Amber | 3 Green | Lead Keyholder | Second press from contingency (~£400 used); supplier SLA |
-| R9 | Food-safety incident | 1 | 5 | 5 Amber | 5 Amber (zero appetite) | Lead Keyholder | FHRS prep pack: pest contract, probe logs, cleaning schedule, E. coli controls (docs/06 §4) |
+| R9 | Food-safety incident | 1 | 5 | 5 Amber | 5 Amber (zero appetite) | Lead Keyholder | FHIS prep pack: pest contract, probe logs, cleaning schedule, E. coli controls (docs/06 §4) |
 | R10 | Allergen / PPDS breach (incl. pre-packed trap) | 2 | 4 | 8 Amber | 4 Green (zero appetite) | Lead Keyholder | Laminated 14-allergen matrix; PPDS audit of anything packed pre-order (docs/06 §5) |
 | R11 | Rennet mislabelling (veg/halal claim) | 1 | 4 | 4 Amber | 4 Green (zero appetite) | Wyatt | Microbial-rennet spec sheets on file per cheese SKU (docs/06 §6) |
 | R12 | Cost inflation (wages, energy, fees) | 3 | 2 | 6 Amber | 6 Amber | Wyatt | Apr-2027 NLW modelled (docs/04 §1); menu CPI pass-through per sector evidence (docs/11 §4) |
@@ -61,6 +61,6 @@ The box has had 4+ tenants since 2004 (last known: The Butter Box, Jul 2024). In
 | Any risk enters red | Written decision memo within 48 hours (docs/15 format) |
 | Two consecutive losing quarters | Strategic review; exit triggers 1–4 in docs/05 |
 | Rolling 12-week revenue < 75% of plan | Cut to ROSTER_CAPPED; re-test 12 weeks |
-| FHRS below 5, or any allergen event | Immediate trading pause on affected line; zero-appetite review |
+| FHIS Improvement Required, or any allergen event | Immediate trading pause on affected line; zero-appetite review |
 | Rolling 12m VATable+zero-rated turnover > £81k | VAT registration initiated (90% of threshold = early warning) |
 | Licence condition breach or committee review | Trading freeze past granted hours; compliance review |

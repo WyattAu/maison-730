@@ -18,7 +18,7 @@ The landlord reply is one track; four others start immediately and cost nothing 
 | 3–4 | Heads of terms; LBC pre-application; prep-location decision | Rent at or under ceiling; LBC route agreed | Lease/Fit-out |
 | 3–8 | Supplier quotes for hero ingredients | COGS 26% → 24% or refuted | Unit economics |
 | 5–8 | Fit-out plan frozen; crew plan; POS configured | Costed fit-out under £7,200; dry-run ticket < 90s | Launch prep |
-| 9–12 | Fit-out, food registration (28 days before trade), training | FHRS-visit-ready | Launch prep |
+| 9–12 | Fit-out, food registration (28 days before trade), training | FHIS-visit-ready | Launch prep |
 | Launch | Late spring 2027 (bright mornings, aligns with the morning rung) | 12-week revenue gate armed (docs/14 §5) | Live |
 
 **Hard sequencing rules** (each has a modelled cost of getting it wrong):
@@ -80,7 +80,7 @@ decision database is not a purchase, it is a guess.
 | LHC application lodged (£233) | Application advertised; 28-day consultation clock started |
 | LBC application (freestanding fit-out + signage scheme) | Application validated by GCC |
 | Insurance bound (PL and EL; limits in docs/07) | Certificate naming late-night use |
-| Equipment sourced (press x2, dispensers, fridges) | Phase-1 kit + second dispenser within the £7,200 ceiling; spare press from contingency |
+| Equipment sourced (press, dispensers, fridges) | Phase-1 kit + second dispenser within the £7,200 ceiling; spare press from contingency |
 
 **Phase exit**: consents lodged and insurable; lease live.
 
@@ -94,7 +94,7 @@ decision database is not a purchase, it is a guess.
 | Suppliers contracted | Couverture, Freedom Bakery, cheese spec sheets on file (V-check for rennet) |
 | POS configured | Cashless-only; rolling-turnover VAT monitor; hourly buckets for the morning pilot |
 
-**Phase exit**: FHRS-visit-ready; dry-run ticket times < 90s measured.
+**Phase exit**: FHIS-visit-ready; dry-run ticket times < 90s measured.
 
 ## Phase 3: Launch (target late spring 2027, aligns with the bright-morning season)
 

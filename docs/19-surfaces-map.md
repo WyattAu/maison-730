@@ -13,7 +13,7 @@
 | VAT threshold | £90k cap incl. zero-rated, frozen | free, verified | vat.py (V-6) |
 | ONS consumer prices / food CPI | pass-through and menu pricing | free | docs/11 §4 (V-16) |
 | ONS survival rates (SIC 56) | 54.9% @3yr, 32.9% @5yr base rate | free, verified | docs/11 §2 (V-15) |
-| Glasgow tourism (31.5M visitors, +15.8% YoY) | upside marker for gifting/tourist season | free | docs/02 |
+| Glasgow tourism (31.5M visitors, +15.8% YoY) | upside marker for gifting/tourist season | free | docs/02 (A: figure unverified against a primary VisitScotland source) |
 | Interest rates / VWRL returns | opportunity cost of capital | IBKR, done | docs/09 §7 (V-17) |
 | Scottish rates policy (SBBS, RHL multiplier) | rates exposure | free | overheads |
 | April 2026 SSP day-one | sick-pay cost shock | free | risk R12 |

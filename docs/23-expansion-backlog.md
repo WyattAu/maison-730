@@ -1,6 +1,6 @@
-# 23: Expansion Backlog (55 paths)
+# 23: Expansion Backlog (57 paths)
 
-**Verdict: 55 expansion paths across analysis, prevention, code quality, estate, meta-workflow and strategy, each with an owner and one next action. Status vocabulary: DONE, QUEUED (scheduled in a plan), OPEN (ready to start), BLOCKED (on a gate). Priority tiers: P1 = this quarter, P2 = after launch, P3 = opportunistic.**
+**Verdict: 57 expansion paths across analysis, prevention, code quality, estate, meta-workflow and strategy, each with a status, a tier and one next action. Status vocabulary: DONE, QUEUED (scheduled in a plan), OPEN (ready to start), BLOCKED (on a gate). Priority tiers: P1 = this quarter, P2 = after launch, P3 = opportunistic.**
 
 *Doc control: v1.0, 2026-12-21, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
 

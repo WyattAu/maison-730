@@ -81,7 +81,7 @@ Where the hours are dead (staffed-hours vs evidence of demand):
 | Morning window (pilot) | 12 | subway 06:36 + 4-min peak headways; gardens 07:00; 15 orders/day to clear | pilot-grade |
 | Evening Fri–Sat 19:00–23:00 | 12 | gig doors 19:00, Grosvenor dinners | live |
 | **Evening Sun–Thu** | 20 | no anchor; pubs/restaurants own this window | **dead** |
-| Late Thu–Sat 23:00–03:00 | 15 | One Mór to 03:00, 12–13 waves/month | **live, the engine** |
+| Late Fri–Sat 23:00–03:00 | 15 | One Mór to 03:00, 12–13 waves/month | **live, the engine** |
 | **Late Sun–Wed** | 16 | Òran Mór club is Thu–Sat only; West End streets empty | **dead** |
 | **Day Mon–Wed** | 16.5 | students only, 31–33 wks/yr; 4 tenants died here | **marginal** |
 

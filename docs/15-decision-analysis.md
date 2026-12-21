@@ -26,7 +26,7 @@ Evidence: docs/12 enquiry + landlord reply. Decision owner: Wyatt. No deposit be
 | Grant | Scenario | EBITDA | Action |
 |---|---|---:|---|
 | 03:00 | `R-signature-120k` | £16,721 | Plan of record stands |
-| 02:00–03:00 | Late window trimmed (recompute on observed hourly profile) | between the 03:00 and 02:00 rows in §4 | Proceed; 2 staff → 1 after the trimmed close; marginal maths: each late staff-hour carries ~£70/hr revenue (docs/04 §4), so the clip costs the *tail* hours first; written decision memo required with the recomputed figure |
+| 02:00–03:00 | Late window trimmed (recompute on observed hourly profile) | between the 03:00 and 02:00 rows in §4 | Proceed; keep the two-staff late shift (docs/05) and trim the window; marginal maths: each late staff-hour carries ~£70/hr revenue (docs/04 §4), so the clip costs the *tail* hours first; written decision memo required with the recomputed figure |
 | < 02:00 | midnight grant or refusal (§4 rows) | see §4 | **Pivot** (owner-operated day/evening box, no staffed late trade) **or walk** |
 
 Pre-agreed before application: this ladder is the answer to committee negotiation, decided when unemotional (docs/04 §5).

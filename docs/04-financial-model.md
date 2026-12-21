@@ -106,7 +106,7 @@ How to read this against the original conversation's claims:
 | **Licence granted only to midnight** | midnight `licence_ev` / `R-midnight-clip` stress | **£4,117 / £1,005** | **pivot-or-walk trigger** |
 | Landlord blocks post-11pm trading | `A-day-only` | −£3,195 | walk away |
 
-**Licensing decision ladder (bake into Gate 1):** 03:00 = plan of record · **≥02:00 = minimum viable grant** (run shorter late nights, cut 2 staff→1 after 01:30) · **<02:00 = pivot** (owner-operated day/evening lifestyle box, no staffed late trade) **or walk**. Evidence: 536 GWR refused past-midnight Aug 2025 (docs/11 §8).
+**Licensing decision ladder (bake into Gate 1):** 03:00 = plan of record · **≥02:00 = minimum viable grant** (run shorter late nights to the granted hour, same two-staff late shift as docs/05) · **<02:00 = pivot** (owner-operated day/evening lifestyle box, no staffed late trade) **or walk**. Evidence: 536 GWR refused past-midnight Aug 2025 (docs/11 §8).
 
 **Labour-ratio watch (docs/11 §1):** at £88k, labour is ~42.9% of revenue (sector 30–35%); at £120k it is ~34.2%. This is a second argument for the signature tier beyond VAT, revenue growth fixes the ratio, hour-cutting only hides it. Staff to the wave; trim hours *seasonally* (docs/05), not structurally.
 

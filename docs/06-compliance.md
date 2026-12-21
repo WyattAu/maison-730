@@ -15,7 +15,7 @@
 
 ## 2. Listed Building Consent (Cat B, LB32515)
 
-Interior/exterior alterations need LBC. Minimal-intervention fit-out, no penetrations of listed fabric, no extract, electric-only, signage/paint to an approved scheme. Food use has precedent (police-box food reuse is a recognised pattern; one trades as Westend Roasters). Budget £1–2k + consultant time; **get a pre-application opinion before spending fit-out money**.
+Interior/exterior alterations need LBC. Minimal-intervention fit-out, no penetrations of listed fabric, no extract, electric-only, signage/paint to an approved scheme. Food use has precedent (police-box food reuse is a recognised pattern; this box has hosted food tenants, Westend Roasters among them). Budget £1–2k + consultant time; **get a pre-application opinion before spending fit-out money**.
 
 ## 3. VAT
 
@@ -26,7 +26,7 @@ Interior/exterior alterations need LBC. Minimal-intervention fit-out, no penetra
 ## 4. Food hygiene
 
 - **Register the food business with Glasgow EHO at least 28 days before opening** (free, mandatory).
-- FHRS display is voluntary in Scotland, but a sub-5 rating kills late-night trust trade, treat the 5 as a marketing asset. LA-visit-ready: pest control contract, probe thermometer + logs, cleaning schedule, E. coli O157 cross-contamination controls (vacuum-packable separate prep).
+- Scotland runs FHIS (Pass / Improvement Required), not the FHRS 0-5 scale: an Improvement Required outcome kills late-night trust trade, treat the Pass as a marketing asset. LA-visit-ready: pest control contract, probe thermometer + logs, cleaning schedule, E. coli O157 cross-contamination controls (vacuum-packable separate prep).
 
 ## 5. Natasha's Law / allergens: watch the PPDS trap
 

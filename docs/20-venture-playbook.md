@@ -29,7 +29,7 @@ Any new venture, micro-business, investment, or acquisition decision where real 
 5. **Gate 0 is availability and ownership.** Before anything: is it for sale/lease, and who controls it? Prevents: a whole plan on an unavailable asset (the box had 4+ tenants and was not council-owned).
 6. **Never assume the obvious owner.** Trace via Companies House, valuation roll, title, and press. Prevents: an email to the wrong counterparty for weeks.
 7. **Pre-agree the decision ladder while unemotional.** "03:00 proceed / 02:00 trim / below pivot or walk" written before the meeting. Prevents: sunk-cost negotiation with yourself.
-8. **Monte Carlo is mandatory.** Report P(loss), P5/P50/P95 and worst/best, never one number. Prevents: a point estimate hiding a fat left tail (36% loss chance in the original Model C).
+8. **Monte Carlo is mandatory.** Report P(loss), P5/P50/P95 and worst/best, never one number. Prevents: a point estimate hiding a fat left tail (36% loss chance in the original Model C, before the Dec-2026 corrections; the current C-surgical-26pct is 38%).
 9. **Calibrate, don't guess.** Counts are Poisson; shapes are marked ASSUMED with a named calibration source. Prevents: assumptions quietly becoming "facts".
 10. **Register conformance.** voice-lint strict (no em-dash, filler, hedge, decoration), doc-control stamps, estate.data envelopes for every persisted file. Prevents: documentation rot.
 11. **Exit triggers before opening.** Written kill rules (two losing quarters, revenue below 75%, year-2 floor) with an owner. Prevents: hope as a strategy against a 32.9% 5-year survival base rate.

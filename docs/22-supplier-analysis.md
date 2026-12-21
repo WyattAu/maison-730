@@ -141,7 +141,7 @@ The new dispenser beats the used one on price, warranty and lead time. The press
 
 ### CapEx reality check
 
-Signature machines sourced (press £130, dispenser £194) against the plan's £1,400 + £1,600 lines. With cups, tins, lighting and fit-out the realistic total is £4.5-5.5k, confirming docs/11 §9. The £7,200 ceiling stays as the prudent budget with the delta as contingency, which lifts every RTC figure (e.g. 236% at £7,200 becomes ~310% at £5,500).
+Signature machines sourced (press £130, dispenser £194) against the plan's £1,400 + £1,600 lines. With cups, tins, lighting and fit-out the realistic total is £4.5-5.5k, confirming docs/11 §9. The £7,200 ceiling stays as the prudent budget with the delta as contingency, which lifts every RTC figure (e.g. 232% at £7,200 becomes ~305% at £5,500).
 
 ## The supplier database (sample-size infrastructure)
 

@@ -36,8 +36,8 @@
 |---|---|---|
 | Is the opportunity real? | docs/02; docs/10 | 57.2k residents; 5 flow engines; 23:00 gap mapped across 14 competitors |
 | Do the numbers reconcile? | docs/04; docs/09; `pytest` | pytest lock; Monte Carlo P(loss) 11% on the plan of record (10–38% primary; 62% clip stress, 84% capped stress); every figure DERIVED (docs/13) |
-| What kills it? | docs/14; docs/15 | R1/R2 red-inherent, retired by instruments; 8 escalation triggers |
-| What is the return vs alternatives? | docs/09 §7 | VWRL 8.2% CAGR vs £17.0k plan of record |
+| What kills it? | docs/14; docs/15 | R1/R2 red-inherent, retired by instruments; 6 escalation triggers |
+| What is the return vs alternatives? | docs/09 §7 | VWRL 8.2% CAGR vs £16,721 plan of record |
 | What is the roadmap? | docs/17 | Gate → fit-out → licence → first trade, dated |
 
 ## 5. Reconciliation statement
