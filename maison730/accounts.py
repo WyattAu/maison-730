@@ -87,7 +87,8 @@ def parse_facts(html: str) -> list[Fact]:
         if not m:
             continue
         concept = m.group(1)
-        ctx = (_CONTEXT.search(attrs) or [None, ""])[1] if _CONTEXT.search(attrs) else ""
+        m_ctx = _CONTEXT.search(attrs)
+        ctx = m_ctx.group(1) if m_ctx else ""
         v = _to_float(inner, bool(_SIGN.search(attrs)))
         if v is None:
             continue

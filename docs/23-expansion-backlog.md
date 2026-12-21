@@ -40,8 +40,8 @@
 | C1 | Deduplicate the table renderer | DONE | `maison730/render.py`; cli imports it | P1 |
 | C2 | Property-based tests (hypothesis) | OPEN | Add hypothesis to dev deps; pnl monotonicity properties | P1 |
 | C3 | Zero-runtime-dependency policy documented | OPEN | One line in README + pyproject comment | P1 |
-| C4 | mypy in CI | OPEN | Next session: install, fix reported types, then gate | P1 |
-| C5 | Coverage floor (90%) | OPEN | pytest-cov in CI with --fail-under | P1 |
+| C4 | mypy in CI | DONE | `make types`; 24 files clean | P1 |
+| C5 | Coverage floor (90%) | DONE | `--cov-fail-under=90`; now 96% | P1 |
 | C6 | Declarative scenario table | OPEN | Compile Scenario rows from data; keep tests | P2 |
 | C7 | Single UK constant source | OPEN | Audit `u=UK` usage; keep one default path | P2 |
 | C8 | Monte Carlo benchmark | DONE | `test_monte_carlo_performance_budget` (10k draws < 3s, CI-safe) | P1 |

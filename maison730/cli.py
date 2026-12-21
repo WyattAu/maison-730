@@ -18,15 +18,6 @@ from .scenarios import HEADER, SCENARIOS
 from .wages import loaded_hour
 
 
-def fmt_table(rows: list[list[str]], header: list[str]) -> str:
-    widths = [max(len(r[i]) for r in rows + [header]) for i in range(len(header))]
-    out = ["| " + " | ".join(h.ljust(w) for h, w in zip(header, widths)) + " |"]
-    out.append("| " + " | ".join("-" * w for w in widths) + " |")
-    for r in rows:
-        out.append("| " + " | ".join(c.ljust(w) for c, w in zip(r, widths)) + " |")
-    return "\n".join(out)
-
-
 def scenario_table(markdown: bool) -> str:
     results = [compute(s) for s in SCENARIOS.values()]
     rows = [r.as_row() for r in results]
@@ -59,7 +50,7 @@ def menu_table(markdown: bool) -> str:
          "20%" if s.vat.value == "standard" else "0%"]
         for s in MENU
     ]
-    return fmt_table(rows, header) if markdown else "\n".join(r.replace("|", "") for r in rows)
+    return fmt_table(rows, header) if markdown else fmt_table(rows, header, markdown=False)
 
 
 def main(argv: list[str] | None = None) -> int:
