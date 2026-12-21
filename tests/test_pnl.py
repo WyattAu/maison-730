@@ -73,6 +73,21 @@ def test_daily_19h_proposition_refuted():
     assert d.rtc_pct < 0
 
 
+def test_seven_day_expansion_ladder():
+    """7-day trading, quantified: mornings affordable, full 19.5h refuted."""
+    m7 = compute(SCENARIOS["R-morning-7day"])
+    assert m7.weekly_hours == pytest.approx(67.5)
+    assert m7.ebitda == pytest.approx(13_888, abs=5)
+    mfull = compute(SCENARIOS["R-monwed-full"])
+    assert mfull.weekly_hours == pytest.approx(84.0)
+    assert mfull.ebitda == pytest.approx(13_803, abs=5)
+    # Marginal break-even revenue vs plan of record (docs/13 D-ids)
+    from maison730.feasibility import break_even
+    base = break_even(SCENARIOS["R-signature-120k"])
+    assert break_even(SCENARIOS["R-morning-7day"]) - base == pytest.approx(32_590, abs=60)
+    assert break_even(SCENARIOS["R-monwed-full"]) - base == pytest.approx(55_738, abs=60)
+
+
 def test_refined_set_headlines():
     assert compute(SCENARIOS["R-absorb-115k"]).ebitda == pytest.approx(12_126, abs=5)
     assert compute(SCENARIOS["R-cap-88k"]).ebitda == pytest.approx(9_616, abs=5)

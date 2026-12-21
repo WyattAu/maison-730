@@ -89,7 +89,18 @@ Roughly 50–56 of the 192.5 added hours have no demand story, and the wage bill
 
 Student-facility demand, quantified honestly: even capturing 1% of the 49,500 campus population daily = 495 orders/day, which would be wonderful and is fantasy; realistic walk-in capture for a 4ft box off the main desire line is single-digit to low-tens per morning, which the pilot count will measure.
 
-**The defensible expansion ladder** (each with its own count-based kill rule): morning pilot (docs/02) → term-time Mon/Tue daytime 10:30–16:00 pilot (needs ~25 orders/day to carry its wages) → calendar-owned Sunday late nights (Hogmanay, bank holidays, sold-out Sunday gigs only). Anything bigger is buying dead hours.
+**The defensible expansion ladder**: "open every day" is achievable as *7-day mornings* (rung 2 breaks even at ~16 orders/day Mon–Wed), while *03:00 every night* stays refuted:
+
+| Rung | Added staff-hrs/wk | Added wages/yr | Break-even on the added hours | EBITDA (conservative demand) |
+|---|---:|---:|---|---:|
+| 0: Core Thu–Sun (day + late) | 45 | n/a | n/a | £16,963 |
+| 1: Mornings Thu–Sun 07:30–10:30 | +12 | +£10.4k | 15 orders/day (docs/09 §4) | £15,435 |
+| 2: **Mon–Wed mornings 07:30–13:00 = open 7 days** | +10.5 | +£9.1k | **~16 orders/day Mon–Wed** | £13,888 |
+| 3: Mon–Wed full day to ~16:00 | +16.5 | +£14.1k | ~26 further orders/day Mon–Wed | £13,803 |
+| REFUTED: 19.5h × 7 days | +147.5 | +£139k | ~689 orders/day | **−£103,623** |
+
+Each rung is adopted only on its own POS counts (pilot protocol above, docs/13 A-3); no rung is committed before the previous one clears its threshold.
+
 
 
 ## Two structural demand facts the plan must respect

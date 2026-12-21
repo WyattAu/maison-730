@@ -91,6 +91,27 @@ SCENARIOS: dict[str, Scenario] = {
             Role("senior-crew", 20.0, BASE_HOURLY + 0.50),
         ),
     ),
+    "R-morning-7day": Scenario(
+        name="R-morning-7day",
+        description="7-day mornings: 07:30 open every day, full offer Thu-Sun (+22.5h/wk, conservative)",
+        revenue=147_000, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        roster=ROSTER_FULL, vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS,
+        roles=(
+            Role("morning-day-crew", 47.5, BASE_HOURLY, under_21=True),  # 25 day + 12 Thu-Sun morning + 10.5 Mon-Wed morning
+            Role("senior-crew", 20.0, BASE_HOURLY + 0.50),
+        ),
+    ),
+    "R-monwed-full": Scenario(
+        name="R-monwed-full",
+        description="7-day mornings PLUS Mon-Wed full day (third rung: needs ~24/day Mon-Wed)",
+        revenue=170_000, cogs_pct=0.265, base_hourly=BASE_HOURLY,
+        hours=84.0,  # 45 core + 12 + 10.5 morning + 16.5 Mon-Wed day
+        vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS,
+        roles=(
+            Role("day-crew-extended", 64.0, BASE_HOURLY, under_21=True),
+            Role("senior-crew", 20.0, BASE_HOURLY + 0.50),
+        ),
+    ),
     "R-daily-19h": Scenario(
         name="R-daily-19h",
         description="7 days, 07:30-03:00 daily: demand-capped revenue vs full staffing (refuted proposal)",

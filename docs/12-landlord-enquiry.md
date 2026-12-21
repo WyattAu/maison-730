@@ -2,7 +2,8 @@
 
 **Status: DRAFT, v2, ready to personalise and send.** Purpose: one round-trip that answers Gate 0 (is the box available), extracts written consent in principle to 03:00 Fri/Sat trading (Gate 1), and surfaces the lease facts (rates status, rent basis, utilities) before any deposit is paid. The evidence points to a Glasgow City Council landlord (the box stands in the gardens' council-owned boundary railings, and the Gardens' address is 730 GWR), so the email below is council-facing as primary, with the private-landlord adjustments in the notes.
 
-*Doc control: v1.1, 2026-12-20, DRAFT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+*Doc control: v1.2, 2026-12-21, DRAFT, owner: Wyatt, machine-checked: pytest + voice-lint strict*/
+v1.2: hours updated to seven-day pattern (07:30 start daily, Mon-Wed to early afternoon, Thu-Sun to 18:00, Fri/Sat late); expansion ladder docs/02
 *v1.1: hours updated to 07:30–18:00 (morning window decision, docs/02); council-primary framing; public-benefit paragraph promoted into the body; asks 9–10 integrated*
 
 ## Before sending
@@ -25,7 +26,7 @@ The planned operation, under the working name Maison 730, is a small specialist 
 - Takeaway hatch only; no seating; a small crew across Thursday to Sunday.
 - All-electric; no fryer, no extraction, no gas, no alcohol, no amplified music; a trade-waste contract from day one; target of the top food-hygiene rating.
 - The box is category B listed and sits within the gardens' listed gates and railings. The proposal is a freestanding, reversible fit-out with no fixings into the cast iron; any signage or paint scheme would go through Listed Building Consent with your approval first.
-- Hours: Thursday to Sunday, 07:30 to 18:00, matching the Gardens' 07:00 opening and the morning flow along Queen Margaret Drive, plus Friday and Saturday nights until 03:00 under a Late Hours Catering Licence applied for in my own name, with a managed-queue plan.
+- Hours: seven days a week from 07:30: Thursday to Sunday to 18:00, Monday to Wednesday to early afternoon while the morning trade builds, plus Friday and Saturday nights until 03:00 under a Late Hours Catering Licence applied for in my own name, with a managed-queue plan.
 - The concept serves the Gardens' 400,000+ annual visitors, adds a managed morning and evening offer at the Queen Margaret Drive gateway, and keeps a listed heritage structure in active, maintained use, which the council's own guidance on police-box reuse encourages.
 
 I recognise the 03:00 finish is an unusual request for this stretch: if it can be supported in principle, I would want that reflected in the lease in writing before committing to anything.
