@@ -1,0 +1,93 @@
+## Unit economics
+
+Loaded £14.00/hr base (45h/wk):  £14.00 + holiday £1.69 + NI £1.78 + pension £0.39 = £17.86/hr
+Loaded £15.00/hr base (45h/wk):  £15.00 + holiday £1.81 + NI £1.93 + pension £0.42 = £19.16/hr
+Loaded year-2 £15.59/hr (NLW £13.21 drag): £15.58 + holiday £1.88 + NI £2.02 + pension £0.44 = £19.93/hr
+Blended COGS (theoretical mix):      24.7%
+Blended COGS + 2.5% waste buffer:    27.2%
+Blended COGS + 1.5% (TGTG live):     26.2%
+VATable share of revenue:            82% 
+
+## Menu
+
+ SKU                                                   Price   COGS   GP%  VAT 
+ ----------------------------------------------------  ------  -----  ---  --- 
+ No. 730 Chocolat Chaud (55% dark-milk)                £4.80   £0.82  83%  20% 
+ No. 730 Signature Chaud (torched mallow + pistachio)  £6.50   £1.26  81%  20% 
+ 70% Single-Origin Dark (dairy-free/oat)               £5.20   £0.95  82%  20% 
+ Single-Origin V60 (day only)                          £5.00   £0.68  86%  20% 
+ Chilled Canned Water (still/sparkling)                £2.50   £0.45  82%  0%  
+ Batch-Brew Filter (morning)                           £3.00   £0.60  80%  20% 
+ Freedom Bakery Almond Croissant (morning)             £3.80   £1.30  66%  0%  
+ Truffle Alpine Croque                                 £9.00   £1.95  78%  20% 
+ Croque Monsieur                                       £8.50   £2.05  76%  20% 
+ Warm Dark Choc & Pistachio Brioche Melt               £6.50   £1.25  81%  20% 
+ Pistachio Baklava Duo (2 pcs)                         £4.80   £1.40  71%  0%  
+ Single-Origin Tasting Bar (80g)                       £6.50   £2.40  63%  20% 
+ Botanics Gift Tin (3-bar/dipped bites)                £18.00  £7.20  60%  20%  
+
+Modifiers: Torched marshmallow fluff +£1.00, Pistachio crème drizzle +£1.20, Cardamom / orange-peel dust +£0.50 
+
+## Scenarios
+
+ Scenario          Revenue   Gross profit  Overheads  Wages      Net VAT   EA relief  Lead bonus  EBITDA     RTC    
+ ----------------  --------  ------------  ---------  ---------  --------  ---------  ----------  ---------  ------ 
+ A-day-only        £60,600   £42,420       −£16,760   −£28,447   £0        —          —           £-2,787    -39%   
+ B-full-four-day   £137,600  £96,320       −£18,069   −£66,309   −£13,285  —          —           £-1,343    -19%   
+ C-surgical-30pct  £105,250  £73,675       −£17,519   −£43,121   −£9,915   —          —           £3,120     43%    
+ C-surgical-26pct  £105,250  £77,885       −£17,519   −£43,121   −£10,371  —          —           £6,874     95%    
+ R-absorb-115k     £115,000  £85,100       −£17,685   −£43,121   −£11,429  —          −£740       £12,126    168%   
+ R-cap-88k         £88,000   £64,680       −£17,226   −£37,251   £0        —          −£587       £9,616     134%   
+ R-cap-88k-ea      £88,000   £64,680       −£17,226   −£37,251   £0        +£3,667    −£798       £13,073    182%   
+ R-reprice-115k    £115,000  £94,907       −£17,852   −£43,121   −£12,769  —          −£1,713     £19,452    270%   
+ R-signature-120k  £120,000  £88,800       −£17,770   −£40,780   −£11,971  —          −£1,315     £16,963    236%   
+ R-morning-pilot   £135,000  £99,225       −£18,025   −£51,169   −£13,526  —          −£1,070     £15,435    214%   
+ R-morning-7day    £147,000  £108,045      −£18,229   −£60,260   −£14,821  —          −£847       £13,888    193%   
+ R-monwed-full     £170,000  £124,950      −£18,620   −£74,381   −£17,304  —          −£842       £13,803    192%   
+ R-daily-19h       £150,000  £109,500      −£18,280   −£179,779  −£15,064  —          —           £-103,623  -1439% 
+ R-cap-88k-stress  £70,400   £51,744       −£16,927   −£37,251   £0        —          —           £-2,434    -34%   
+ R-midnight-clip   £62,200   £45,717       −£16,787   −£27,469   £0        —          −£84        £1,377     19%    
+ R-cap-88k-ea-y2   £88,000   £64,680       −£17,226   −£38,739   £0        +£3,839    −£722       £11,832    164%   
+
+## Break-even & margin of safety
+
+ Scenario          Break-even  Margin of safety 
+ ----------------  ----------  ---------------- 
+ A-day-only        £64,681     -6.7%            
+ B-full-four-day   £139,920    -1.7%            
+ C-surgical-30pct  £99,860     +5.1%            
+ C-surgical-26pct  £94,064     +10.6%           
+ R-absorb-115k     £94,064     +18.2%           
+ R-cap-88k         £73,790     +16.1%           
+ R-cap-88k-ea      £68,682     +22.0%           
+ R-reprice-115k    £84,177     +26.8%           
+ R-signature-120k  £90,255     +24.8%           
+ R-morning-pilot   £107,945    +20.0%           
+ R-morning-7day    £122,846    +16.4%           
+ R-monwed-full     £145,993    +14.1%           
+ R-daily-19h       £321,113    -114.1%          
+ R-cap-88k-stress  £73,790     -4.8%            
+ R-midnight-clip   £60,166     +3.3%            
+ R-cap-88k-ea-y2   £70,516     +19.9%           
+
+## Monte Carlo (10k draws, seed 730)
+
+ Scenario          Mean     P5        P50      P95      P(loss)  P(>£15k)  Worst     Best    
+ ----------------  -------  --------  -------  -------  -------  --------  --------  ------- 
+ C-surgical-26pct  £2,518   £-12,220  £3,187   £15,102  36%      5%        £-20,504  £21,785 
+ R-absorb-115k     £7,496   £-9,228   £8,466   £20,158  19%      21%       £-18,542  £26,323 
+ R-cap-88k         £5,350   £-10,208  £6,260   £16,916  23%      10%       £-18,788  £22,566 
+ R-cap-88k-ea      £8,709   £-8,167   £9,795   £20,109  14%      23%       £-16,901  £25,728 
+ R-reprice-115k    £14,557  £-5,328   £15,911  £28,343  9%       54%       £-15,898  £35,060 
+ R-signature-120k  £12,245  £-6,109   £13,515  £25,241  11%      43%       £-16,115  £31,589 
+ R-cap-88k-stress  £-6,038  £-16,673  £-5,626  £3,608   82%      0%        £-23,515  £8,744  
+ R-midnight-clip   £-1,974  £-12,744  £-1,357  £6,541   59%      0%        £-19,400  £11,157 
+ R-cap-88k-ea-y2   £7,506   £-8,950   £8,531   £18,960  17%      18%       £-17,684  £24,592 
+
+## Orders & capture (capped £88k)
+
+orders/week: 220 (day 114 / evening 25 / late 82)
+per late night: 41 orders = 10.9/hr (22% of single-queue cap)
+late-night conversion of Òran Mór egress: 7.8%
+day capture of Hillhead Subway daily entries: 1.1%
+

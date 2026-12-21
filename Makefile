@@ -17,5 +17,11 @@ fix:
 	@.venv/bin/ruff check --fix --select I maison730 tests tools
 	@.venv/bin/ruff format maison730 tests tools
 
+numbers:
+	@.venv/bin/python -m maison730.number_lint
+
+golden:
+	@REGEN=1 .venv/bin/python -m pytest -q tests/test_invariants.py &>/dev/null; echo "golden regenerated: tests/golden/cli.txt"
+
 render:
 	@.venv/bin/python -m maison730 --markdown > /tmp/maison730-render.md && echo "rendered to /tmp/maison730-render.md"

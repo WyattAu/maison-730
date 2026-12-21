@@ -1,0 +1,31 @@
+{
+  "data": {
+    "counts": {
+      "README.md": 21,
+      "docs/01-concept-and-brand.md": 6,
+      "docs/02-market-and-dayparts.md": 21,
+      "docs/03-menu-and-unit-economics.md": 34,
+      "docs/04-financial-model.md": 43,
+      "docs/05-operations.md": 21,
+      "docs/06-compliance.md": 6,
+      "docs/07-diligence-checklist.md": 3,
+      "docs/08-decision-record.md": 16,
+      "docs/09-uncertainty-and-risk.md": 62,
+      "docs/10-competitive-intel.md": 13,
+      "docs/11-benchmarks.md": 37,
+      "docs/12-landlord-enquiry.md": 1,
+      "docs/14-risk-register.md": 4,
+      "docs/15-decision-analysis.md": 23,
+      "docs/16-data-room-index.md": 4,
+      "docs/17-roadmap.md": 5,
+      "docs/19-surfaces-map.md": 16,
+      "docs/21-pe-ma-playbook.md": 5,
+      "docs/22-supplier-analysis.md": 34,
+      "docs/23-expansion-backlog.md": 3
+    }
+  },
+  "fmt": "estate.data",
+  "kind": "maison730.number_lint",
+  "updated_at": "2026-12-21T00:00:00Z",
+  "ver": 1
+}

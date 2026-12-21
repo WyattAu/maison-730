@@ -1,0 +1,94 @@
+# 24: Expansion Backlog II (paths 56-105)
+
+**Verdict: the second wave of expansion paths, continuing docs/23's numbering. Status vocabulary: DONE, PARTIAL (tool shipped, gate not yet), OPEN, QUEUED, BLOCKED. Tiers: P1 = this quarter, P2 = after launch, P3 = opportunistic.**
+
+*Doc control: v1.0, 2026-12-21, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
+## A. New analysis surfaces
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 56 | Companies House filing watcher (parser exists) | OPEN | P1 |
+| 57 | Planning applications feed (G12, food/retail) | OPEN | P2 |
+| 58 | Licensing committee agenda watcher | OPEN | P1 |
+| 59 | Weather into `demand_shape` (Open-Meteo) | OPEN | P1 |
+| 60 | University calendar overlay | OPEN | P2 |
+| 61 | Subway disruption events (SPT) | OPEN | P2 |
+| 62 | Hatch QR survey instrument | OPEN | P2 |
+| 63 | Energy tariff matrix (real quotes) | OPEN | P1 |
+| 64 | One lab COGS verification | OPEN | P2 |
+| 65 | Card-acquirer tariff comparison | OPEN | P2 |
+
+## B. New strategies
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 66 | Corporate gifting pilot | OPEN | P1 |
+| 67 | Hotel concierge network | OPEN | P2 |
+| 68 | University society tastings | OPEN | P3 |
+| 69 | Airbnb Experiences listing | OPEN | P3 |
+| 70 | Wholesale batons to cafes | OPEN | P2 |
+| 71 | Subscription chocolate club | OPEN | P2 |
+| 72 | Farmers-market pop-ups | OPEN | P3 |
+| 73 | Gift cards / corporate vouchers | OPEN | P2 |
+
+## C. Pre-emptive prevention
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 74 | Fire risk assessment before opening | OPEN | P1 |
+| 75 | Lone-working policy + panic alarm | OPEN | P1 |
+| 76 | GDPR pack (ICO, CCTV, POS notice) | OPEN | P1 |
+| 77 | Emergency continuity runbook | OPEN | P1 |
+| 78 | Trademark search + UKIPO application | OPEN | P1 |
+| 79 | Domain and social handle lock-up | OPEN | P2 |
+| 80 | Pest control contract | OPEN | P2 |
+| 81 | Legal-structure matrix (sole trader vs Ltd) | OPEN | P2 |
+
+## D. Performance, memory, complexity, dependencies
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 82 | Cache `compute()` | DONE: frozen+slots Scenario make it hashable; lru_cache(512). Measured 0.28s vs 0.53s for 10k draws | P1 |
+| 83 | `slots=True` on hot dataclasses | DONE: Scenario/PnLResult/MCResult/Daypart/VatParams/Role/BonusScheme | P1 |
+| 84 | Cyclomatic-complexity budget (radon) | OPEN | P2 |
+| 85 | Import-time budget test | OPEN | P2 |
+| 86 | Dependency firewall test | DONE: tests/test_invariants.py asserts stdlib-only imports | P1 |
+| 87 | Golden CLI snapshot | DONE: tests/golden/cli.txt, regenerate with `make golden` | P1 |
+| 88 | Optional numpy fast path (stdlib stays reference) | OPEN | P3 |
+
+## E. Metaprogramming / meta-level
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 89 | Decorator-based decision registry (DB can't disagree with code) | OPEN | P1 |
+| 90 | Evidence layer enforced at the data level | DONE: every decision seed row and every supplier price row carries an evidence marker | P1 |
+| 91 | Number lint (every £ figure classified) | PARTIAL: `python -m maison730.number_lint` + per-file ratchet baseline (378 orphans, 21 files). Drive to zero before it becomes a hard gate | P1 |
+| 92 | Docs manifest from doc-control headers | OPEN | P2 |
+| 93 | Test-to-doc traceability | OPEN | P2 |
+| 94 | Extract the venture-suite workflow as an estate skill | OPEN | P1 |
+
+## F. Estate, migrations, kits
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 95 | Forgejo Pages static docs site | BLOCKED (instance on Installation page) | P2 |
+| 96 | Pin the toolchain (.python-version + uv lock) | OPEN | P1 |
+| 97 | SSH-sign commits | OPEN | P2 |
+| 98 | Backup restore drill | OPEN | P1 |
+| 99 | Adopt mcp-kit-core for MCP surfaces | OPEN | P2 |
+| 100 | Use civil-date for calendar arithmetic | OPEN | P3 |
+
+## G. Gates, parallelisation, infrastructure
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 101 | `make fix` (ruff format + import order) | DONE: adopted, 32 files reformatted, vendored voice-lint excluded, reformat in .git-blame-ignore-revs | P1 |
+| 102 | pytest-xdist + slow markers | OPEN | P2 |
+| 103 | Santa-method review swarm before launch | OPEN | P1 |
+| 104 | Backlog-as-issues | OPEN | P3 |
+| 105 | NAS runbook | OPEN | P1 |
+
+## If only ten get done next
+
+90 (done) -> 91 -> 89 -> 86 (done) -> 87 (done) -> 63 -> 56 -> 78 -> 75 -> 103.
