@@ -6,8 +6,8 @@
 
 ## Gate 0: Availability of 730D itself
 
-- [ ] **Send the enquiry**: ready-to-send draft in docs/12 (asks availability, written 03:00 consent, ratepayer status, power capacity, rent basis in one round). Log the send date; chase at 7 days (phone), 14 days (written).
-- [ ] **Send the enquiry**: ready-to-send draft in docs/12 (asks availability, written 03:00 consent, ratepayer status, power capacity, rent basis in one round). Log the send date; chase at 7 days (phone), 14 days (written).
+- [x] **Enquiry SENT 21 Dec 2026** to macphailproperty@gmail.com (docs/12 v4.0). Chase clock: phone at 7 days (28 Dec), written at 14 days (4 Jan). No deposit, no visit bookings, until reply. (asks availability, written 03:00 consent, ratepayer status, power capacity, rent basis in one round). Log the send date; chase at 7 days (phone), 14 days (written).
+- [x] **Enquiry SENT 21 Dec 2026** to macphailproperty@gmail.com (docs/12 v4.0). Chase clock: phone at 7 days (28 Dec), written at 14 days (4 Jan). No deposit, no visit bookings, until reply. (asks availability, written 03:00 consent, ratepayer status, power capacity, rent basis in one round). Log the send date; chase at 7 days (phone), 14 days (written).
 - [ ] **Gate 0 ANSWERED (21 Dec 2026): the box is VACANT.** The last tenant, The Butter Box (Wee Knob of Butter Ltd, SC723759, opened Jul 2024), is listed **permanently closed** on Google Maps, and the box stands dark (site visit + screenshot `docs/evidence/butterbox-maps-permanently-closed-2026-12-21.png`). Remaining question for the trust: confirm the lease has ended, no sitting-tenant obligations remain, and learn the letting terms.
 - [ ] **Confirm the box is vacant / leasable.** It has changed hands 4+ times since 2004 (Coppuchino → Westend Roasters → Mrs Falafel → **The Butter Box, opened Jul 2024**). If The Butter Box (or any successor) holds a live lease, there is no project *yet* , the plan is hold-ready.
 - [ ] If available: why did each predecessor leave? (Churn cuts rent-negotiation both ways, high tenant turnover at this exact spot is a demand signal, not just leverage.)
