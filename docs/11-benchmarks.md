@@ -2,20 +2,20 @@
 
 *Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
 
-**The plan's cost lines are mostly conservative against the sector, rent and CapEx are well below comparable; pricing headroom is real. But two assumptions look optimistic: labour is ~39% of revenue in the capped scenario (sector band 30–35%), and the late-hours licence is assumed grantable to 03:00 when a near-identical GWR premises was refused past-midnight as recently as Aug 2025. The single most underweighted force is the wage escalator compounding against a fixed revenue forecast.**
+**The plan's cost lines are mostly conservative against the sector, rent and CapEx are well below comparable; pricing headroom is real. But two assumptions look optimistic: labour is 42.9% of revenue in the capped scenario (sector band 30–35%), and the late-hours licence is assumed grantable to 03:00 when a near-identical GWR premises was refused past-midnight as recently as Aug 2025. The single most underweighted force is the wage escalator compounding against a fixed revenue forecast.**
 
 ## 1. Sector economics (UK café/coffee 2024–26)
 
 | Metric | Sector benchmark | Maison 730 (capped £88k) | Verdict |
 |---|---|---:|---|
 | Gross margin | 65–75% | 73.5% | in band |
-| Labour incl. NI/pension | 30–35% of sales (target <30%) | **~39%** | **above band, trim hours or grow revenue** |
+| Labour incl. NI/pension | 30–35% of sales (target <30%) | **42.9%** | **above band, trim hours or grow revenue** |
 | Rent + rates | 10–15% of sales | 6.5–8.5% (£7.5k, SBBS £0) | conservative |
-| Net margin | 3–8% (5–12% after owner wage) | EBITDA 10.9% (capped+EA) | upper band |
+| Net margin | 3–8% (5–12% after owner wage) | EBITDA 14.9% (capped+EA) | upper band |
 
 Sources: sector P&L benchmarks (wearegro, PL Coffee Shop Consulting 2026); Allegra World Coffee Portal 2025 (£6.1bn branded market, +5.2%, avg spend £6.23).
 
-**Labour-ratio nuance:** this is the quiet argument *for* the £115k repriced scenario, at £115k, labour falls to ~30% (in band) without touching the roster. Holding revenue at £88k optimises VAT but de-optimises labour. The two constraints pull in opposite directions; the honest resolution is the roster discipline in docs/04 §7 (staff to the wave).
+**Labour-ratio nuance:** this is the quiet argument *for* the £115k repriced scenario, at £115k, labour is 38.0% without touching the roster. Holding revenue at £88k optimises VAT but de-optimises labour. The two constraints pull in opposite directions; the honest resolution is the roster discipline in docs/04 §7 (staff to the wave).
 
 ## 2. Survival base rates (ONS, SIC 56 food & beverage service)
 
@@ -24,7 +24,7 @@ Sources: sector P&L benchmarks (wearegro, PL Coffee Shop Consulting 2026); Alleg
 | SIC 56 (2020 births, to 2025) | 95.0% | **54.9%** | **32.9%** |
 | All sectors (2020→2025) | 93.4% | 53.0% | 37.6% |
 
-Caveat: VAT/PAYE-registered businesses only, a sub-£90k micro-kiosk is *below* the observation floor, and micro-unit churn is worse than the published curve. **Roughly a coin flip on 3 years; a third survive 5.** This is the prior against which the Monte Carlo's 9–36% annual loss probabilities should be read: the plan is only worth executing because the corrected P&L is materially better than the base rate, not because the base rate is friendly.
+Caveat: VAT/PAYE-registered businesses only, a sub-£90k micro-kiosk is *below* the observation floor, and micro-unit churn is worse than the published curve. **Roughly a coin flip on 3 years; a third survive 5.** This is the prior against which the Monte Carlo's 10–38% primary-scenario loss probabilities should be read: the plan is only worth executing because the corrected P&L is materially better than the base rate, not because the base rate is friendly.
 
 ## 3. Pricing comparables (2025–26, sourced)
 
@@ -63,7 +63,7 @@ NLW £12.71 (Apr 2026, SI 2026/357) → **£13.21 (Apr 2027, confirmed)**; emplo
 
 | Scenario | Revenue | EBITDA | RTC |
 |---|---:|---:|---:|
-| R-midnight-clip (licensing downside) | £62,200 | ~£1.4k | ~19% |
+| R-midnight-clip (licensing downside) | £62,200 | £1,005 | 62% |
 
 **A midnight-only licence collapses the passive case to ~zero.** The pre-application meeting (docs/07 Gate 1) is therefore not a formality, it is the single highest-information-hour in the entire project. Ask the standards officer directly: "03:00 for a zero-fryer, no-alcohol, 4×4ft kiosk 60m from Òran Mór's 3am exit, yes or no?"
 
@@ -76,7 +76,7 @@ NLW £12.71 (Apr 2026, SI 2026/357) → **£13.21 (Apr 2027, confirmed)**; emplo
 
 | Plan input | vs sector | Action |
 |---|---|---|
-| Labour 39% (capped) | **optimistic** | staff-to-the-wave; or accept £115k scenario |
+| Labour 42.9% (capped) | **optimistic** | staff-to-the-wave; or accept £115k scenario |
 | Net margin ~11% | upper band | MC distribution is the honest view (docs/09) |
 | Rent £7.5k | conservative | hold; negotiate churn-leverage |
 | CapEx £7.2k | conservative | keep as budget ceiling |

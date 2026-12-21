@@ -35,7 +35,7 @@ LB32515 (c.1935, Gilbert MacKenzie & Trench). Fit-out needs Listed Building Cons
 ## Refinements adopted (ranked by £/yr)
 
 1. VAT strategy decision before pricing (±£10k).
-2. Employment Allowance opinion (+£3.7k if standalone).
+2. Employment Allowance opinion (+£4,197 capped / +£1,625 on the plan of record, if standalone).
 3. Bankable overheads: itemised £14.3k + contingency + card fees (the plan's £16.8k was roughly right but unproven, now it's built up, not assumed).
 4. Retail tin/bars demoted to shelf-only (protects the 26% COGS and cash cycle).
 5. Late-night menu locked to 3 lines (speed + licence litter conditions + COGS mix).

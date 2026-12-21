@@ -11,7 +11,7 @@
 | Who is the tenant and what is the concept? | docs/01; docs/12 one-pager notes | Maison 730 concept; no fryer/extraction/gas/alcohol; all-electric |
 | Is the heritage structure respected? | docs/01; docs/06 §2 | LB32515 + LB32511 group listing; freestanding reversible fit-out; LBC-first process; 2011 food-fit-out precedent |
 | Does the tenant understand licensing? | docs/06 §1; docs/07 Gate 1 | LHC fee/ladder; 03:00 policy; 536 GWR precedent; managed-queue plan |
-| Can they pay the rent for 5 years? | docs/04 §3–4; docs/09 | Bankable overheads; scenario table; P(loss) 11% on the plan of record (9–36% across all scenarios) |
+| Can they pay the rent for 5 years? | docs/04 §3–4; docs/09 | Bankable overheads; scenario table; P(loss) 11% on the plan of record (10–38% primary; 62% clip stress, 84% capped stress) |
 
 ## 2. Licensing standards officer / committee
 
@@ -35,7 +35,7 @@
 | Question | Answer lives in | Key artefacts |
 |---|---|---|
 | Is the opportunity real? | docs/02; docs/10 | 57.2k residents; 5 flow engines; 23:00 gap mapped across 14 competitors |
-| Do the numbers reconcile? | docs/04; docs/09; `pytest` | pytest lock; Monte Carlo P(loss) 11% on the plan of record (9–36% across all scenarios); every figure DERIVED (docs/13) |
+| Do the numbers reconcile? | docs/04; docs/09; `pytest` | pytest lock; Monte Carlo P(loss) 11% on the plan of record (10–38% primary; 62% clip stress, 84% capped stress); every figure DERIVED (docs/13) |
 | What kills it? | docs/14; docs/15 | R1/R2 red-inherent, retired by instruments; 8 escalation triggers |
 | What is the return vs alternatives? | docs/09 §7 | VWRL 8.2% CAGR vs £17.0k plan of record |
 | What is the roadmap? | docs/17 | Gate → fit-out → licence → first trade, dated |

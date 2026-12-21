@@ -114,6 +114,6 @@ decision database is not a purchase, it is a guess.
 |---|---|
 | Risk register re-score (docs/14) | Residual scores confirmed or escalated |
 | Morning decision executed (docs/15 D4) | Adopt / trim / revert, per the bucket rule |
-| Winter roster switch planned | 41h overlay scheduled Oct–Feb |
+| Winter roster switch planned | 40h overlay scheduled Nov–Feb |
 | Year-2 wage re-run | wage_index 1.039 scenarios refreshed (docs/04) |
 | B2B pipeline review | £3.6k/yr run-rate confirmed or dropped |

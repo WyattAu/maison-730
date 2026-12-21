@@ -91,7 +91,7 @@
 
 | Surface | Yields | Access |
 |---|---|---|
-| Employment Allowance opinion | +£3.7k/yr if standalone | accountant (A-6) |
+| Employment Allowance opinion | +£4,197 capped / +£1,625 plan of record if standalone | accountant (A-6) |
 | VAT strategy (cap/absorb/signature) | ±£10k/yr swing | model + docs/15 D3 |
 | SEIS/EIS investor reliefs | equity raise option (the Homebite suite had a SEIS memo) | optionally, if raising |
 | Corporation tax (19%) | post-EBITDA framing | trivial at this scale |

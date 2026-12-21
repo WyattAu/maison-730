@@ -53,8 +53,8 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/06-compliance.md` | LHC licence, listed building consent, VAT, Natasha's Law PPDS trap, halal/rennet, CCTV |
 | `docs/07-diligence-checklist.md` | 4 gates (availability → licence → lease/LBC → tax) + pre-trade checklist + primary sources |
 | `docs/08-decision-record.md` | what the audit changed, what survived, refinements ranked by £/yr |
-| `docs/09-uncertainty-and-risk.md` | Monte Carlo (P(loss) 9–36%), break-even, capture feasibility, seasonality, risk register |
-| `docs/10-competitive-intel.md` | 13 competitors verified, the 23:00 gap, pricing headroom, Toastie Kitchin threat |
+| `docs/09-uncertainty-and-risk.md` | Monte Carlo (P(loss) 10–38% primary; 62% clip stress, 84% capped stress), break-even, capture feasibility, seasonality, risk register |
+| `docs/10-competitive-intel.md` | 14 competitors verified, the 23:00 gap, pricing headroom, Toastie Kitchin threat |
 | `docs/11-benchmarks.md` | sector economics, survival base rates, pass-through evidence, licensing precedent, rent/CapEx sanity |
 | `docs/12-landlord-enquiry.md` | ready-to-send landlord email draft: Gate 0 + Gate 1 instrument, ask-by-ask rationale, negotiation notes |
 | `docs/13-evidence-register.md` | every number classified VERIFIED (cited) / DERIVED (test-locked) / ASSUMED (with upgrade measurement) |
@@ -78,10 +78,10 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 This repo now carries a full evidence layer beyond the corrected P&L:
 
 - **Monte Carlo** (10k draws/scenario, seeded): honest outcome distributions, plan-of-record mean £11,995, **P(loss) 11%** (10–38% across the primary scenarios; 62% midnight clip, 84% capped stress), worst cases down to −£24,087. Revenue is the only lever that matters (tornado: ±15% revenue = ±£7.9k; every cost lever <£2.5k). docs/09
-- **Break-even**: £68.7k–£94.1k across strategies; day-only cannot break even (needs £64.7k, plans £60.6k). docs/09
-- **Competitive OSINT** (13 venues): the late-night gap is real **from 23:00** (Cottonrake Café/Loop & Scoop/Caravan all close at exactly 23:00; only Cuvée West End trades later, to 01:00). £4.80 chaud is at the neighbourhood ceiling but *below* Scottish specialists (Knoops £7.90, Unorthodox £8.50–£12); £9 croque is unoccupied territory. Live threat: **Toastie Kitchin (Byres Rd, 1 Dec 2026)**. docs/10
+- **Break-even**: £68,682–£95,058 across the R scenarios; day-only cannot break even (needs £65,278, plans £60,600). docs/09
+- **Competitive OSINT** (14 venues): the late-night gap is real **from 23:00** (Cottonrake Café/Loop & Scoop/Caravan all close at exactly 23:00; only Cuvée West End trades later, to 01:00). £4.80 chaud is at the neighbourhood ceiling but *below* Scottish specialists (Knoops £7.90, Unorthodox £8.50–£12); £9 croque is unoccupied territory. Live threat: **Toastie Kitchin (Byres Rd, 1 Dec 2026)**. docs/10
 - **Site & demand diligence**: Òran Mór confirmed as the only West End venue open to 3am (12–13 exit waves/month); UoG presence ~31–33 wks/yr; winter daylight (sunset 15:44 Dec) makes day trade bimodal; **the box has had 4+ tenants since 2004 (last: The Butter Box, Jul 2024), availability is diligence gate 0**. docs/02, docs/09
-- **Benchmarks**: labour is 42.9% of revenue in the capped scenario (sector 30–35%); the plan of record improves it with the two-role payroll (34.2% at £120k) and the signature tier. ONS SIC-56 survival 54.9% @3yr / 32.9% @5yr; cost pass-through ~60% to prices (OBR) supports launch-priced-for-VAT; a near-identical GWR premises was refused past-midnight hours in Aug 2025 → the **`R-midnight-clip` scenario: EBITDA collapses to ~£1.4k; the pre-app licensing meeting is the highest-value hour in the project**. docs/11
+- **Benchmarks**: labour is 42.9% of revenue in the capped scenario (sector 30–35%); the plan of record improves it with the two-role payroll (34.2% at £120k) and the signature tier. ONS SIC-56 survival 54.9% @3yr / 32.9% @5yr; cost pass-through ~60% to prices (OBR) supports launch-priced-for-VAT; a near-identical GWR premises was refused past-midnight hours in Aug 2025 → the **`R-midnight-clip` scenario: EBITDA falls to £1,005 (P(loss) 62%); the pre-app licensing meeting is the highest-value hour in the project**. docs/11
 - **Opportunity cost** (IBKR market data): VWRL 5-yr CAGR 8.2% → £7,200 passively earns ~£600/yr, liquid, zero labour. The kiosk earns 3–24× that across the Monte-Carlo distribution; it is a job-return question, not a capital-return question. docs/09 §7
 - **Growth engine** (docs/09 §6): B2B wedding favours + corporate tins + late-night pre-orders ≈ **+£3.6k/yr** on top of the plan of record; full-pipeline case ~£24k/yr with EA, no extra traded hours.
 

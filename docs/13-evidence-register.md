@@ -59,7 +59,7 @@
 | A-3 | Morning tranche 07:30–08:00 volume (user proposal) | V-14 shows the national ramp peaks 08:00–10:00, so 07:30 catches the early tail; Gardens 07:00 open adds a non-commuter tranche | hourly POS buckets; keep 07:30 if the 07:30–08:00 bucket averages ≥2 orders/day (its wage cost); docs/18 calibration |
 | A-4 | REPRICE demand haircut 8% | planning guess for a post-launch rise | moot under plan of record (launch priced); if ever repricing, A/B month-1 |
 | A-5 | Baklava zero-rated | cake-like classification | written accountant confirmation before relying on the £0 line |
-| A-6 | EA claimable (+£3.7k/yr) | depends on company connection | accountant's written connected-companies opinion (docs/07 Gate 3) |
+| A-6 | EA claimable (+£4,197 capped / +£1,625 plan of record) | depends on company connection | accountant's written connected-companies opinion (docs/07 Gate 3) |
 | A-7 | 03:00 grantable at this site | V-7 policy cap + 536 GWR refusal precedent cuts both ways | licensing pre-application meeting (docs/07 Gate 1); fallback ladder fixed |
 | A-8 | Queue cap 40–60 orders/hr | industry rule-of-thumb for a single hatch | observed counts at the first sold-out gig night; set the true cap; docs/18 pipeline |
 | A-9 | Rent £7,500/yr | 2017 box ask £5,220; Edinburgh comparable £10,800 | **Landlord upside (V-24/V-25)**: a specialist ex-police-box landlord with a vacant unit may price to fill; expect £5,220–7,000 and/or a maintenance-investment trade; £7,500 is the conservative ceiling, not the target. Negotiation via docs/12 |

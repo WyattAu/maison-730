@@ -118,7 +118,7 @@ Tiered on **annual pre-bonus profit** (post-waste, post-VAT, paid quarterly): **
 
 ## 7. What would move these numbers materially
 
-1. **EA claim (+£3.7k)**: hinges on the connected-companies opinion (docs/07 gate 3).
+1. **EA claim (+£4,197 in the capped scenario; +£1,625 on the plan of record)**: hinges on the connected-companies opinion (docs/07 gate 3).
 2. **VAT strategy choice (±£10k)**: the single biggest lever; decide before pricing.
 3. **Rent**: every £500/yr saved = +£500 straight to EBITDA (7% of the best case).
 4. **Wage floor discipline**: under-21 early-shift staff save the NI component; late shifts need adults for safety/licensing optics.
