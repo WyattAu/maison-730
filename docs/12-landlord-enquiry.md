@@ -1,6 +1,6 @@
 # 12: Landlord enquiry draft (Gate 0 + Gate 1 instrument)
 
-**Status: DRAFT, v3, ready to personalise and send. Addressee: the Civil Defence & Emergency Service Preservation Trust (CDESPT), NOT Glasgow City Council.** Research verdict (Dec 2026, ~85% confidence): the trust owns/manages the box on behalf of a private collector (company SC198519, charity SC029244, trustees Ward Westwater and Matthew Hodgeson, registered office Fochabers). GCC's role is limited to the gardens strip (siting), planning/LBC and licensing. Purpose of the email: Gate 0 (current tenancy status), Gate 1 (written 03:00 consent), and the trust's terms, in one round.
+**Status: DRAFT, v3.1, ready to personalise and send. Addressee: CDESPT (SC198519, trustees Ward Westwater and Matthew Hodgeson). Research verdict: the box is CURRENTLY TENANTED by Wee Knob of Butter Ltd (V-22), so this email registers interest as next-in-line rather than asking for immediate vacancy.** Research verdict (Dec 2026, ~85% confidence): the trust owns/manages the box on behalf of a private collector (company SC198519, charity SC029244, trustees Ward Westwater and Matthew Hodgeson, registered office Fochabers). GCC's role is limited to the gardens strip (siting), planning/LBC and licensing. Purpose of the email: Gate 0 (current tenancy status), Gate 1 (written 03:00 consent), and the trust's terms, in one round.
 
 *Doc control: v3.0, 2026-12-21, DRAFT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
 *v3.0: addressee changed to CDESPT after ownership research (docs/13 V-20); heritage-partnership negotiation posture; hours per the seven-day decision (docs/02)*
@@ -16,11 +16,11 @@
 
 ## The email
 
-**Subject:** Lease enquiry: the Botanic Gardens police box, 730 Great Western Road (LB32515)
+**Subject:** Registering interest: the Botanic Gardens police box, 730 Great Western Road (LB32515)
 
 Dear Mr Westwater, Mr Hodgeson and trustees of the Civil Defence & Emergency Service Preservation Trust,
 
-I am writing about the Mackenzie Trench police box your trust maintains at the Botanic Gardens gate, 730 Great Western Road, Glasgow (listed building LB32515). I would like to lease it as a small specialist kiosk, and I am writing to you first because the box's heritage character is the reason I want it.
+I am writing about the Mackenzie Trench police box your trust maintains at the Botanic Gardens gate, 730 Great Western Road, Glasgow (listed building LB32515). I understand it is currently let to The Butter Box (Wee Knob of Butter Ltd). I am writing to register my interest in leasing the box when that arrangement ends, and to understand the trust's letting terms.
 
 The planned operation, under the working name Maison 730, is a quiet, premium takeaway: single-origin hot chocolate, pressed toasted sandwiches, and a compact retail shelf of chocolate gifts. The details matter on a listed box:
 
@@ -34,13 +34,14 @@ I recognise the 03:00 finish is an unusual request: if it can be supported in pr
 
 Before discussing terms, my questions:
 
-1. Current status: is the box let at present? Public listings show a bakery trading from it in 2024; if there is a sitting arrangement, when does it end?
-2. Terms: the rent basis the trust works to, the lease or licence duration available (I am looking for a five-year term), and any break provisions.
+1. Current status: public listings show The Butter Box (Wee Knob of Butter Ltd) trading from the box since July 2024. Can you confirm the arrangement, its term, and when it is next reviewed or available?
+2. Letting terms: the rent basis the trust works to, the lease or licence duration available (I am looking for a five-year commitment), and any break provisions.
 3. Head interest: does the trust hold the interest in the box outright, or is there a superior owner (for example the gardens landowner) whose consent would also apply?
 4. Late hours: can the trust confirm in writing its consent in principle to trading to 03:00 on Friday and Saturday nights under a Late Hours Catering Licence, subject to the council's decision?
 5. Fit-out and signage: the approval process with the trust, alongside Listed Building Consent.
 6. Utilities: what power capacity reaches the box (amps), and is there water or drainage?
 7. Trust requirements: maintenance obligations on the tenant, the exterior paint scheme, insurance minimums, and the usage restrictions the trust enforces on its boxes.
+8. Waiting list: if the current arrangement runs to term, I would like to be the registered next-in-line tenant, and I would welcome the chance to meet the trustees and present the concept in person.
 
 A viewing would be the natural next step; I can be available at short notice, any day. I am happy to provide a one-page concept summary on request.
 
