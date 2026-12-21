@@ -19,13 +19,13 @@
 
 Dear Mr Macphail,
 
-The Cheese Box on Wilson Street kindly passed on your contact details. I am writing about the Botanic Gardens police box at 730 Great Western Road (LB32515) , I understand the box is currently vacant following The Butter Box's closure, and I would like to lease it as a small specialist kiosk under the working name Maison 730: premium hot chocolate, pressed toasted sandwiches, and a compact retail shelf of chocolate gifts.
+The Cheese Box on Wilson Street kindly passed on your contact details. I am writing about the Botanic Gardens police box at 730 Great Western Road (LB32515). I understand the box is currently vacant following The Butter Box's closure, and I would like to lease it as a small specialist kiosk under the working name Maison 730: premium hot chocolate, pressed toasted sandwiches, and a compact retail shelf of chocolate gifts.
 
 The details matter on a listed box:
 
 - Takeaway hatch only; no seating; a small crew across seven days.
 - All-electric; no fryer, no extraction, no gas, no alcohol, no amplified music; a trade-waste contract from day one; target of the top food-hygiene rating.
-- The box is category B listed, and sits within the gardens' listed gates and railings. The proposal is a freestanding, reversible fit-out with no fixings into the cast iron; any signage or paint scheme would go through Listed Building Consent, and I understand the Civil Defence & Emergency Service Preservation Trust enforces the exterior restrictions on these boxes , fully respected on our side.
+- The box is category B listed, and sits within the gardens' listed gates and railings. The proposal is a freestanding, reversible fit-out with no fixings into the cast iron; any signage or paint scheme would go through Listed Building Consent, and I understand the Civil Defence & Emergency Service Preservation Trust enforces the exterior restrictions on these boxes; these are fully respected on our side.
 - Hours: seven days a week from 07:30: Thursday to Sunday to 18:00, Monday to Wednesday to early afternoon while the morning trade builds, plus Friday and Saturday nights until 03:00 under a Late Hours Catering Licence applied for in my own name, with a managed-queue plan.
 - The concept serves the Gardens' 400,000+ annual visitors, adds a managed morning and evening offer at the Queen Margaret Drive gateway, and keeps a listed heritage structure in active, maintained use. My intention is a five-year commitment with maintenance investment in the box itself, not a short tenancy.
 
