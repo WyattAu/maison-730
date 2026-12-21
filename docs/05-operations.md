@@ -102,3 +102,21 @@ Commission (25–35%) on a 74%-GP menu leaves ~44% before labour, negative again
 | Insurance | annual renewal | broker review | PL/EL lapse = illegal trading; product-recall excluded | 2 written quotes before signature; allergen controls are the real cover (docs/06) | A |
 
 Slippage rule from the database: every hero ingredient keeps a second supplier (Henrique: chocolate via Henley, water via Nisbets, bread alternate via Brakes) so a missed delivery never closes the box. Short-dated stock is the classic wholesale slippage: order to the Thu-Sun pattern, never ahead of it.
+
+## Lone working at 03:00 (policy, DRAFT pending legal + insurance review)
+
+One staffer closing a glass-fronted box at 03:00 on Great Western Road is the real risk surface of the plan, not the press. The controls, cheapest first:
+
+| Control | Detail | Cost | Marker |
+|---|---|---:|---|
+| Check-in protocol | Named contact on the roster; a message at open, at 01:30 and at close; a missed check-in triggers a call, then a visit | £0 | A |
+| Personal panic alarm | Wearable, tested weekly, replaced on expiry | ~£20 | V (market price) |
+| Fixed alarm button | Under the counter, linked to the monitored service (the CCTV contract already exists) | A: quote pending | A |
+| Close-early trigger | Written authority to shut and leave on: aggression, a medical emergency, an alarm failure, or a lone-working refusal. No discussion, no reprisal | £0 | A |
+| Cash discipline | Cashless by default; the outage float stays under a fixed cap and is banked next day | £0 | V (docs/04 fee model) |
+| CCTV | Monitored, retained per policy, signage at the hatch and behind the counter | in the £420 line | V |
+| Training | One session before the first solo shift: de-escalation, alarm drill, check-in drill | £0 | A |
+
+The economics are already in the plan: the senior-crew role owns the late nights (docs/04), so the policy is a condition of the roster, not an extra hire. The insurance broker must see this policy before binding (lone working changes the terms), and the licensing pre-app script should mention it.
+
+Open upgrades: a written risk assessment signed by both staff, an alarm-service quote, and a reviewed policy replacing this draft.

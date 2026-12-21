@@ -37,7 +37,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 74 | Fire risk assessment before opening | OPEN | P1 |
-| 75 | Lone-working policy + panic alarm | OPEN | P1 |
+| 75 | Lone-working policy | DONE (draft): docs/05 - check-in, panic alarm, close-early trigger, cash and CCTV discipline; pending legal/insurance review | P1 |
 | 76 | GDPR pack (ICO, CCTV, POS notice) | OPEN | P1 |
 | 77 | Emergency continuity runbook | OPEN | P1 |
 | 78 | Trademark search + UKIPO application | OPEN | P1 |
@@ -87,7 +87,7 @@
 | 102 | pytest-xdist + slow markers | OPEN | P2 |
 | 103 | Santa-method review swarm before launch | OPEN | P1 |
 | 104 | Backlog-as-issues | OPEN | P3 |
-| 105 | NAS runbook | OPEN | P1 |
+| 105 | NAS runbook | DONE: SimpleInfrastructureStack docs/nas-runbook.md (verified commands, failure levers, explicit TODOs) | P1 |
 
 ## If only ten get done next
 
