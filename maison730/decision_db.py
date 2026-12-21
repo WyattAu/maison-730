@@ -3,8 +3,9 @@
 Each decision row carries its status (decided / pending / gated / rejected /
 exogenous), the EBITDA impact computed by the model, the EV delta where a
 probability distribution exists, the probability statement, and the
-evidence pointer. Regenerable from data/decisions.seed.json (estate.data);
-decisions.db is git-ignored.
+evidence pointer. Seeded from the executable registry (decisions.py); the
+estate.data snapshot data/decisions.seed.json is compared against it by the
+test suite. decisions.db is git-ignored.
 
 Usage:
     python -m maison730.decision_db report   # sorted by EBITDA impact
@@ -42,12 +43,21 @@ def connect(path: str | Path = DB_PATH) -> sqlite3.Connection:
     return conn
 
 
-def load_seed(conn: sqlite3.Connection, seed_path: str | Path = SEED_PATH) -> int:
-    raw = json.loads(Path(seed_path).read_text())
-    if raw.get("fmt") != "estate.data" or raw.get("kind") != KIND:
-        raise ValueError(f"not a {KIND} estate.data file: {seed_path}")
+def load_seed(conn: sqlite3.Connection, seed_path: str | Path | None = None) -> int:
+    """Seed the database. Default: the executable registry (decisions.py);
+    pass seed_path to load the stored snapshot instead (compared in tests)."""
+    if seed_path is None:
+        from . import decisions  # noqa: F401  (registration side effect)
+        from .decision_registry import rows
+
+        records = rows()
+    else:
+        raw = json.loads(Path(seed_path).read_text())
+        if raw.get("fmt") != "estate.data" or raw.get("kind") != KIND:
+            raise ValueError(f"not a {KIND} estate.data file: {seed_path}")
+        records = raw["data"]["decisions"]
     n = 0
-    for d in raw["data"]["decisions"]:
+    for d in records:
         conn.execute(
             "INSERT INTO decisions (id, title, status, ebitda_impact, ev_impact, probability, confidence, evidence, note) "
             "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) "

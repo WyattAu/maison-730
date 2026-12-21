@@ -94,7 +94,7 @@ The pre-app meeting is the biggest single lever and also the measurement that re
 
 ## 5. The decision database
 
-Every decision above (plus the pricing and machine calls) is a row in `data/decisions.seed.json`, loaded into `data/decisions.db` by `python -m maison730.decision_db init` and queried with `report` (largest absolute EBITDA impact first). Each row: id, title, status (decided / pending / gate / rejected / exogenous), EBITDA impact, EV delta where a distribution exists, the probability statement, a V/D/A confidence marker, and the evidence pointer. The register rule applies: a decision without a marker and an evidence pointer cannot be stored (schema CHECK + tests).
+Every decision above (plus the pricing and machine calls) is registered in `maison730/decisions.py` - executable, each carrying a `compute()` that re-derives its impact from the model - and loaded into `data/decisions.db` by `python -m maison730.decision_db init`. The estate.data snapshot `data/decisions.seed.json` is compared against the registry by the test suite, so the stored numbers and the model cannot disagree and queried with `report` (largest absolute EBITDA impact first). Each row: id, title, status (decided / pending / gate / rejected / exogenous), EBITDA impact, EV delta where a distribution exists, the probability statement, a V/D/A confidence marker, and the evidence pointer. The register rule applies: a decision without a marker and an evidence pointer cannot be stored (schema CHECK + tests).
 
 Current top of the report:
 

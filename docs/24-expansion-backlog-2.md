@@ -61,7 +61,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 89 | Decorator-based decision registry (DB can't disagree with code) | OPEN | P1 |
+| 89 | Decorator-based decision registry | DONE: decisions.py registers metadata + compute(); decision_db seeds from it; tests compare registry, snapshot and DB | P1 |
 | 90 | Evidence layer enforced at the data level | DONE: every decision seed row and every supplier price row carries an evidence marker | P1 |
 | 91 | Number lint (every £ figure classified) | PARTIAL: `python -m maison730.number_lint` + per-file ratchet baseline (378 orphans, 21 files). Drive to zero before it becomes a hard gate | P1 |
 | 92 | Docs manifest from doc-control headers | OPEN | P2 |
