@@ -64,7 +64,7 @@
 | 89 | Decorator-based decision registry | DONE: decisions.py registers metadata + compute(); decision_db seeds from it; tests compare registry, snapshot and DB | P1 |
 | 90 | Evidence layer enforced at the data level | DONE: every decision seed row and every supplier price row carries an evidence marker | P1 |
 | 91 | Number lint (every £ figure classified) | PARTIAL: `python -m maison730.number_lint` + per-file ratchet baseline (378 orphans, 21 files). Drive to zero before it becomes a hard gate | P1 |
-| 92 | Docs manifest from doc-control headers | OPEN | P2 |
+| 92 | Docs manifest | DONE: docs/INDEX.md generated from every doc-control line; drift test fails the suite | P2 |
 | 93 | Test-to-doc traceability | OPEN | P2 |
 | 94 | Extract the venture-suite workflow as an estate skill | OPEN | P1 |
 
@@ -84,7 +84,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 101 | `make fix` (ruff format + import order) | DONE: adopted, 32 files reformatted, vendored voice-lint excluded, reformat in .git-blame-ignore-revs | P1 |
-| 102 | pytest-xdist + slow markers | OPEN | P2 |
+| 102 | pytest-xdist + `slow` markers | DONE: marker registered, `make test-fast`; xdist available but not default (startup dominates at this size) | P2 |
 | 103 | Santa-method review swarm before launch | OPEN | P1 |
 | 104 | Backlog-as-issues | OPEN | P3 |
 | 105 | NAS runbook | DONE: SimpleInfrastructureStack docs/nas-runbook.md (verified commands, failure levers, explicit TODOs) | P1 |

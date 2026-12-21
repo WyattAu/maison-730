@@ -25,3 +25,13 @@ def test_readme_headline_is_a_subset_with_the_plan():
     labels = [label for _, label in docsgen.HEADLINE]
     assert any("PLAN OF RECORD" in l for l in labels)
     assert 0 < len(labels) < len(SCENARIOS)
+
+
+def test_manifest_covers_every_doc_and_none_is_missing():
+    from pathlib import Path
+
+    body = docsgen.manifest_block()
+    names = [p.name for p in Path("docs").glob("*.md") if p.name != "INDEX.md"]
+    for n in names:
+        assert n in body, n
+    assert "MISSING" not in body, "a doc has no Doc control line"

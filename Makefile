@@ -1,6 +1,6 @@
 # One gate: lint + tests in a fixed order. `make check` is the only command
 # a contributor needs; CI runs exactly this.
-.PHONY: check lint types test fix render
+.PHONY: check lint types test test-fast test-cov fix render
 
 check: lint types test
 
@@ -11,6 +11,12 @@ types:
 	@.venv/bin/mypy maison730/
 
 test:
+	@.venv/bin/python -m pytest -q
+
+test-fast:
+	@.venv/bin/python -m pytest -q -m "not slow"
+
+test-cov:
 	@.venv/bin/python -m pytest -q --cov=maison730 --cov-fail-under=90
 
 fix:

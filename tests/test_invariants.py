@@ -7,6 +7,8 @@ import os
 import sys
 from pathlib import Path
 
+import pytest
+
 from maison730 import cli
 
 GOLDEN = Path("tests/golden/cli.txt")
@@ -28,6 +30,7 @@ def test_no_third_party_imports():
     assert not bad, f"third-party imports: {bad} - the runtime promise is zero dependencies"
 
 
+@pytest.mark.slow
 def test_cli_output_matches_the_golden_snapshot(capsys):
     assert cli.main([]) == 0
     out = capsys.readouterr().out

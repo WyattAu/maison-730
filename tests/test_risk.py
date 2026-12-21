@@ -94,6 +94,7 @@ def test_capture_rates_plausible():
     assert caps["day capture of Hillhead Subway daily entries"] < 0.05
 
 
+@pytest.mark.slow
 def test_monte_carlo_performance_budget():
     """C8: 10k draws on the plan of record under a 3s budget (CI-safe)."""
     import time

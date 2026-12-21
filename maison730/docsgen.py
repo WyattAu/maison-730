@@ -73,6 +73,28 @@ def headline_block() -> str:
 
 BLOCKS = {"scenarios": scenarios_block, "headline": headline_block}
 
+DOC_CONTROL = re.compile(r"Doc control:\s*(?P<body>[^*]+?)\*")
+
+
+def manifest_block() -> str:
+    """The docs index, generated from each doc's own control line (docs/24 #92)."""
+    rows = []
+    for p in sorted(Path("docs").glob("*.md")):
+        if p.name == "INDEX.md":
+            continue
+        m = DOC_CONTROL.search(p.read_text())
+        if not m:
+            rows.append([p.name, "MISSING", "?", "?", "no Doc control line"])
+            continue
+        parts = [x.strip() for x in m.group("body").split(",")]
+        ver, date, status = parts[0], parts[1], parts[2]
+        rows.append([p.name, ver, date, status, ", ".join(parts[3:])])
+    return fmt_table(rows, ["Doc", "Version", "Date", "Status", "Owner / checks"])
+
+
+# Whole-file generated documents (no markers: the file is the block).
+GENERATED = {Path("docs/INDEX.md"): manifest_block}
+
 
 def _render_file(path: Path, wanted: dict[str, str]) -> tuple[str, list[str]]:
     text = path.read_text()
@@ -105,6 +127,9 @@ def check() -> list[str]:
                 drifted.append(f"{path}:{name} (missing markers)")
             elif m.group(1) != BLOCKS[name]():
                 drifted.append(f"{path}:{name}")
+    for path, fn in GENERATED.items():
+        if not path.exists() or path.read_text() != fn():
+            drifted.append(str(path))
     return drifted
 
 
@@ -114,5 +139,10 @@ def emit() -> list[str]:
         new, _ = _render_file(path, {n: BLOCKS[n]() for n in names})
         if new != path.read_text():
             path.write_text(new)
+            written.append(str(path))
+    for path, fn in GENERATED.items():
+        if not path.exists() or path.read_text() != fn():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(fn())
             written.append(str(path))
     return written
