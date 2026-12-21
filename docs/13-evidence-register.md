@@ -66,6 +66,7 @@
 | A-10 | B2B pipeline +£3.6k/yr | Grosvenor capacity + 1 wedding/month conversion guess | events-manager pitch; count bookings per quarter |
 | A-11 | Box available to lease; who holds the head interest | occupancy in CONFLICT (V-22): directories show the tenant active, the site visit found the box dark; trust ownership verified (V-20); head-interest split unconfirmed | the docs/12 email reply (trust confirms tenancy status + availability); SAA valuation roll (free, saa.gov.uk, search G12 0UE); check the Butter Box's Instagram last-post date as a closure signal |
 | A-12 | Waste buffer 1.5–2.5% | sector-normal planning figure | weekly waste log vs COGS% reconciliation, weeks 1–8; docs/18 pipeline |
+| A-13 | Lone-working kit: panic alarm ~£20; CCTV line £420/yr (already in overheads) | market price for a personal alarm; the CCTV line is the docs/04 itemisation | alarm-service quote; broker review of the policy (docs/05) |
 
 ## Governance
 
