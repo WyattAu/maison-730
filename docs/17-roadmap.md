@@ -2,7 +2,32 @@
 
 **Verdict: four phases from enquiry to first trade; ~14–16 weeks of process after the gates clear, and not one pound spent before Gate 0 answers. Every phase has dated exit criteria; a phase that misses its criteria does not roll forward, it escalates (docs/14 §5).**
 
-*Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, gates: pytest + voice-lint strict*
+*Doc control: v1.1, 2026-12-21, CURRENT, owner: Wyatt, gates: pytest + voice-lint strict*
+
+## Parallel tracks while the landlord reply is pending (21 Dec 2026 onward)
+
+The landlord reply is one track; four others start immediately and cost nothing but time. Ranked by expected value (docs/16 room map, docs/14 escalation):
+
+| Weeks | Milestone | Exit criterion | Track |
+|---|---|---|---|
+| 1–2 | Landlord reply window (sent 21 Dec; phone 28 Dec, written 4 Jan) | Written rent/role/consent terms, or chase logged | Lease |
+| 1–2 | Licensing pre-app booked and held | Officer answer to the scripted 03:00 question; ladder position recorded (docs/07 Gate 1) | Licence |
+| 1–2 | Observation walks: 2 nights, 00:30–03:15 | One Mór exit-wave and purchase counts logged against A-2 | Demand |
+| 2 | Hillhead morning count (07:45–09:15, one weekday) | 07:30-vs-08:00 decided on counted pedestrians, not ONS averages (A-3) | Demand |
+| 2–3 | Accountant opinion: connected companies, VAT strategy, baklava class | Written opinions close A-5/A-6 | Structure |
+| 3–4 | Heads of terms; LBC pre-application; prep-location decision | Rent at or under ceiling; LBC route agreed | Lease/Fit-out |
+| 3–8 | Supplier quotes for hero ingredients | COGS 26% → 24% or refuted | Unit economics |
+| 5–8 | Fit-out plan frozen; crew plan; POS configured | Costed fit-out under £7,200; dry-run ticket < 90s | Launch prep |
+| 9–12 | Fit-out, food registration (28 days before trade), training | FHRS-visit-ready | Launch prep |
+| Launch | Late spring 2027 (bright mornings, aligns with the morning rung) | 12-week revenue gate armed (docs/14 §5) | Live |
+
+**Hard sequencing rules** (each has a modelled cost of getting it wrong):
+
+1. No deposit before written 03:00 consent: below 02:00 the case falls to £1,377 (docs/04 §5).
+2. No fit-out money before the LBC pre-application opinion: a refusal strands the £7,200.
+3. No five-year lease without a licence outcome: the licence is the business.
+4. No hours expansion before the counted thresholds: the ladder (docs/02) is the referee.
+
 
 ## Phase 0: Diligence (now, target close 6–8 weeks)
 
