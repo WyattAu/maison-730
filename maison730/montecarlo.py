@@ -22,9 +22,11 @@ Fully seeded -> reproducible -> testable. Same seed, same numbers.
 
 from __future__ import annotations
 
+import math
 import random
 from dataclasses import dataclass, replace
 
+from .calibration import Estimate, lognormal_params
 from .pnl import Scenario, compute
 
 
@@ -43,6 +45,7 @@ class MCResult:
     p_over_15k: float      # P(EBITDA > £15k)
     worst: float
     best: float
+    evpi: float = 0.0      # value of perfect information, proceed/walk call
 
     def as_row(self) -> list[str]:
         def gbp(x: float) -> str:
@@ -58,14 +61,23 @@ class MCResult:
 MC_HEADER = ["Scenario", "Mean", "P5", "P50", "P95", "P(loss)", "P(>£15k)", "Worst", "Best"]
 
 
-def _sample(base: Scenario, rng: random.Random) -> Scenario:
-    u = rng.triangular(-1.0, 0.8, 0.0)          # low, high, mode
-    rev = base.revenue * (1 + 0.28 * u)
-    cogs = base.cogs_pct
-    if u < 0:
-        cogs += 0.012 * (-u)
+def _sample(base: Scenario, rng: random.Random, rev_mult: Estimate | None = None) -> Scenario:
+    if rev_mult is not None:
+        # Calibrated: Poisson-derived lognormal multiplier (docs/18).
+        mu, sigma = lognormal_params(rev_mult)
+        mult = math.exp(rng.gauss(mu, sigma)) if sigma > 0 else rev_mult.mean
+        rev = base.revenue * mult
+        cogs = base.cogs_pct
+        if mult < 1:
+            cogs += 0.012 * min(1.0, (1 - mult) * 3)  # waste on slow weeks
     else:
-        cogs -= 0.004 * u
+        u = rng.triangular(-1.0, 0.8, 0.0)          # low, high, mode
+        rev = base.revenue * (1 + 0.28 * u)
+        cogs = base.cogs_pct
+        if u < 0:
+            cogs += 0.012 * (-u)
+        else:
+            cogs -= 0.004 * u
     oh = base.fixed_overheads * rng.triangular(0.92, 1.25, 1.0)
     wage_ix = base.wage_index
     if rng.random() < 0.25:
@@ -85,11 +97,20 @@ def _sample(base: Scenario, rng: random.Random) -> Scenario:
     return replace(base, revenue=rev, cogs_pct=cogs, fixed_overheads=oh, wage_index=wage_ix)
 
 
-def simulate(base: Scenario, *, draws: int = 10_000, seed: int = 730) -> MCResult:
+def simulate(
+    base: Scenario,
+    *,
+    draws: int = 10_000,
+    seed: int = 730,
+    rev_mult: Estimate | None = None,
+) -> MCResult:
+    """Monte Carlo over a scenario. Pass rev_mult (from
+    calibration.revenue_multiplier) to replace the assumed triangular
+    demand shock with an observed-counts lognormal."""
     rng = random.Random(seed)
     ebitdas = []
     for _ in range(draws):
-        r = compute(_sample(base, rng))
+        r = compute(_sample(base, rng, rev_mult))
         ebitdas.append(r.ebitda)
     ebitdas.sort()
 
@@ -99,16 +120,19 @@ def simulate(base: Scenario, *, draws: int = 10_000, seed: int = 730) -> MCResul
 
     n_loss = sum(1 for e in ebitdas if e < 0)
     n_15 = sum(1 for e in ebitdas if e > 15_000)
+    mean = sum(ebitdas) / draws
+    from .calibration import evpi as _evpi
     return MCResult(
         scenario=base.name,
         draws=draws,
         seed=seed,
-        mean=sum(ebitdas) / draws,
+        mean=mean,
         p5=pct(0.05), p25=pct(0.25), p50=pct(0.50), p75=pct(0.75), p95=pct(0.95),
         p_loss=n_loss / draws,
         p_over_15k=n_15 / draws,
         worst=ebitdas[0],
         best=ebitdas[-1],
+        evpi=_evpi(ebitdas),
     )
 
 

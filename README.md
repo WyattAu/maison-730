@@ -59,7 +59,9 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/15-decision-analysis.md` | gated decisions D1–D5 with modelled branches + exogenous-event plays D6–D8 |
 | `docs/16-data-room-index.md` | question-by-question map for landlord, licensing, accountant, investor; reconciliation statement |
 | `docs/17-roadmap.md` | 4 dated phases, Gate 0 → first trade, with exit criteria per phase |
-| `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `cli` |
+| `docs/18-data-pipeline.md` | OSINT stack assessment, data sources, collect → estate.data → calibrated Monte Carlo → EVPI pipeline |
+| `data/observations.example.json` | the observations format (estate.data envelope) the calibration reads |
+| `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `calibration`, `cli` |
 | `tests/` | pytest suite locking every headline figure |
 
 ## Deep analysis (Dec 2026: second pass)

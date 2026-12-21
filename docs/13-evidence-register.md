@@ -46,23 +46,24 @@
 | D-6 | 7-day 19.5h model: EBITDA −£103,623, P(loss) 100%, break-even ~£322k/yr | `tests/test_pnl.py::test_daily_19h_proposition_refuted` |
 | D-7 | Demand feasibility: 220–300 orders/wk; 10.6% egress conversion; 30% queue utilisation | `feasibility.py` |
 | D-8 | 07:30-vs-08:00 start delta: +2 staff-hrs/wk ≈ £1,722/yr ≈ 2 orders/day to self-fund | derived from D-1 rates |
+| D-9 | Calibrated revenue distribution (Poisson mean/variance per daypart, moment-matched lognormal multiplier) and EVPI on the proceed/walk decision | `calibration.py`, `tests/test_calibration.py`; pipeline docs/18 |
 
 ## ASSUMED (marked; each carries its upgrade measurement)
 
 | ID | Assumption | Current basis | Upgrade measurement |
 |---|---|---|---|
 | A-1 | Unit COGS per SKU (£0.82 chaud etc.) | operator prep estimates | supplier quotes + weighed portions; weekly COGS% check vs POS for weeks 1–4 |
-| A-2 | Plan-of-record revenue £120k (= 10.6% of Òran Mór egress + 1.5% subway day capture) | feasibility headroom argument (docs/09 §4) | POS orders/day vs One Mór calendar + footfall observation walk; 12-week gate |
-| A-3 | Morning tranche 07:30–08:00 volume (user proposal) | V-14 shows the national ramp peaks 08:00–10:00, so 07:30 catches the early tail; Gardens 07:00 open adds a non-commuter tranche | hourly POS buckets; keep 07:30 if the 07:30–08:00 bucket averages ≥2 orders/day (its wage cost) |
+| A-2 | Plan-of-record revenue £120k (= 10.6% of Òran Mór egress + 1.5% subway day capture) | feasibility headroom argument (docs/09 §4) | POS orders/day vs One Mór calendar + footfall observation walk; 12-week gate; pipeline docs/18 (Poisson-calibrated Monte Carlo) |
+| A-3 | Morning tranche 07:30–08:00 volume (user proposal) | V-14 shows the national ramp peaks 08:00–10:00, so 07:30 catches the early tail; Gardens 07:00 open adds a non-commuter tranche | hourly POS buckets; keep 07:30 if the 07:30–08:00 bucket averages ≥2 orders/day (its wage cost); docs/18 calibration |
 | A-4 | REPRICE demand haircut 8% | planning guess for a post-launch rise | moot under plan of record (launch priced); if ever repricing, A/B month-1 |
 | A-5 | Baklava zero-rated | cake-like classification | written accountant confirmation before relying on the £0 line |
 | A-6 | EA claimable (+£3.7k/yr) | depends on company connection | accountant's written connected-companies opinion (docs/07 Gate 3) |
 | A-7 | 03:00 grantable at this site | V-7 policy cap + 536 GWR refusal precedent cuts both ways | licensing pre-application meeting (docs/07 Gate 1); fallback ladder fixed |
-| A-8 | Queue cap 40–60 orders/hr | industry rule-of-thumb for a single hatch | observed counts at the first sold-out gig night; set the true cap |
+| A-8 | Queue cap 40–60 orders/hr | industry rule-of-thumb for a single hatch | observed counts at the first sold-out gig night; set the true cap; docs/18 pipeline |
 | A-9 | Rent £7,500/yr | 2017 box ask £5,220; Edinburgh comparable £10,800 | **Trust-landlord upside (V-20)**: heritage trusts price for upkeep, not yield; expect £5,220–7,000 and/or a maintenance-investment trade; £7,500 is the conservative ceiling, not the target. Negotiation via docs/12 |
 | A-10 | B2B pipeline +£3.6k/yr | Grosvenor capacity + 1 wedding/month conversion guess | events-manager pitch; count bookings per quarter |
 | A-11 | Box available to lease; who holds the head interest | occupancy in CONFLICT (V-22): directories show the tenant active, the site visit found the box dark; trust ownership verified (V-20); head-interest split unconfirmed | the docs/12 email reply (trust confirms tenancy status + availability); SAA valuation roll (free, saa.gov.uk, search G12 0UE); check the Butter Box's Instagram last-post date as a closure signal |
-| A-12 | Waste buffer 1.5–2.5% | sector-normal planning figure | weekly waste log vs COGS% reconciliation, weeks 1–8 |
+| A-12 | Waste buffer 1.5–2.5% | sector-normal planning figure | weekly waste log vs COGS% reconciliation, weeks 1–8; docs/18 pipeline |
 
 ## Governance
 
