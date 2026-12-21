@@ -8,7 +8,7 @@
 
 The original plan claimed **~£27.2k/yr hands-off EBITDA (RTC 378%)**. A full CFO + compliance stress-test (docs/08) found the model omitted VAT entirely, mis-scoped the late-hours licence (Glasgow policy caps late trading at 03:00, not 03:15), and under-counted roster hours. The deep-analysis pass (docs/09–11) then replaced point estimates with distributions, verified 14 competitors, the demand calendar, and sector benchmarks.
 
-**Plan of record `R-signature-120k`: £16,721/yr EBITDA (RTC 232%), Monte-Carlo P(loss) 11%, median year £13,250**, achieved by launching the menu already priced for VAT via the Signature tier (£6.50 chaud, V60 £5.00; specialist-anchored per docs/11) and running the two-role payroll (under-21 day crew = no employer NI below the UST; senior crew on nights). No surcharge announcement, no absorb squeeze. Worth pursuing **only if four gates clear, in order**:
+**Plan of record `R-signature-120k`: £16,721/yr EBITDA (RTC 232%), Monte-Carlo P(loss) 11%, median year £13,250 (owner-staffed evenings; paid evening cover gives £4,888, dropping the evening trade £8,623, docs/04 §2b)**, achieved by launching the menu already priced for VAT via the Signature tier (£6.50 chaud, V60 £5.00; specialist-anchored per docs/11) and running the two-role payroll (under-21 day crew = no employer NI below the UST; senior crew on nights). No surcharge announcement, no absorb squeeze. Worth pursuing **only if four gates clear, in order**:
 
 0. **Availability**: the box has had 4+ tenants since 2004 (last: The Butter Box, Jul 2024). No vacant lease, no project.
 1. **Late-hours licence ≥ 02:00** (target 03:00) + written landlord consent; below 02:00 the case falls to a midnight grant (£4,117) or the refusal floor (£1,005) → pivot or walk.

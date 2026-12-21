@@ -91,7 +91,7 @@
 
 ## Critical finding from the Santa review (fix next session, P1)
 
-The plan-of-record roster does not staff the evening daypart it trades. `ROSTER_FULL` has day shifts ending by 18:00 and late shifts starting 23:15; docs/02 books evening trade (a double-digit share of revenue) inside the 18:00-23:15 gap. Either those staff-hours (about 21/wk at two staff on Fri/Sat, roughly half that at one) are missing from wages, or that revenue is unserviceable. Both readings move the plan's EBITDA materially, so the roster and the demand dayparts must be reconciled before any figure is trusted. Do not "fix" one side silently: decide the trading hours, then let the model recompute.
+The plan-of-record roster does not staff the evening daypart it trades. `ROSTER_FULL` has day shifts ending by 18:00 and late shifts starting 23:15; docs/02 books evening trade (a double-digit share of revenue) inside the 18:00-23:15 gap. Either those staff-hours (about 21/wk at two staff on Fri/Sat, roughly half that at one) are missing from wages, or that revenue is unserviceable. Quantified Dec 2026 (docs/04 §2b, all in the model): the headline £16,721 assumes the owner staffs the evening unpaid; paid staffing gives £4,888; dropping the evening trade gives £8,623. The owner decides which reading becomes the plan of record - the £16,721 is now labelled owner-staffed evenings.
 
 
 ## If only ten get done next

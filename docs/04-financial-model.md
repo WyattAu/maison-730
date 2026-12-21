@@ -36,6 +36,18 @@ Three lawful strategies, all modelled:
 | **ABSORB**: register, hold prices | margin eats output VAT net of input recovery | EBITDA drops to ~£11.6k at £115k |
 | **REPRICE**: register, +20% on VATable items | ÷5/6 restores old net receipts; model assumes 8% demand haircut | demand elasticity is a guess, observe month 1 |
 
+## 2b. The evening daypart: three readings (owner decision)
+
+The daypart table (docs/02) books Fri-Sat 17:00-23:00 evening trade at 12% of revenue, but the plan-of-record roster has no shift in that window (day ends 16:00-18:00, late starts 23:15). Three consistent readings, all in the model:
+
+| Reading | Scenario | EBITDA | What it means |
+|---|---|---:|---|
+| Owner staffs the evening | `R-signature-120k` | £16,721 | The headline stands only if the owner works ~12.5h/wk unpaid; that owner labour is not in the model. |
+| Staff the evening | `R-evening-staffed` | £4,888 | 12.5h/wk of paid senior cover: the evening's contribution does not cover its wages. |
+| Drop the evening trade | `R-no-evening` | £8,623 | Lose 12% of revenue, keep the roster: better than staffing it, worse than the headline. |
+
+The evening trades at the lowest revenue per staff-hour of the dayparts (~£23/h vs ~£70/h late). Until the owner chooses, the £16,721 figure is labelled "owner-staffed evenings". Morning rungs and the licence ladder are unaffected in direction.
+
 ## 3. Overheads: now itemised and bankable
 
 | Line | £/yr |
@@ -75,6 +87,8 @@ Rosters: FULL = 45 staff-hrs/wk (day 25 + late 15 at the 03:00 policy close + pr
 | R-cap-88k-stress                      | £70,400  | £51,744      | −£16,927  | −£37,781  | £0       | n/a       | n/a        | **−£2,964**   | **−41%**   |
 | R-midnight-clip                       | £62,200  | £45,717      | −£16,787  | −£27,863  | £0       | n/a       | −£61       | **£1,005**    | **14%**    |
 | R-cap-88k-ea-y2                       | £88,000  | £64,680      | −£17,226  | −£39,290  | £0       | +£4,389   | −£722      | **£11,832**   | **164%**   |
+| R-evening-staffed                     | £120,000 | £88,800      | −£17,770  | −£53,872  | −£11,971 | n/a       | −£298      | **£4,888**    | **68%**    |
+| R-no-evening                          | £105,600 | £78,144      | −£17,525  | −£41,061  | −£10,409 | n/a       | −£526      | **£8,623**    | **120%**   |
 <!-- END:scenarios -->
 
 **Plan of record = `R-signature-120k`:** the menu launches already priced for VAT (Signature Chaud £6.50, V60 £5.00, specialist-anchored per docs/11 §3), so VAT is absorbed inside premium pricing from day 1. No surcharge announcement, no absorb-margin squeeze. It also runs the **two-role payroll**:

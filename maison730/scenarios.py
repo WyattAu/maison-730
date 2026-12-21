@@ -7,6 +7,7 @@ Historical naming from the conversation:
 
 from .pnl import NO_BONUS, TIERED_LEAD_BONUS, Role, Scenario, compute
 from .roster import ROSTER_CAPPED, ROSTER_FULL, Daypart
+from .scenarios_evening import EVENING_SCENARIOS
 from .vat import VatParams, VatStrategy
 
 BASE_HOURLY = 15.00  # £/hr base pay, Apr-2026 roster year
@@ -229,3 +230,5 @@ def run_all() -> list:
 
 def find(name: str) -> Scenario:
     return SCENARIOS[name]
+
+SCENARIOS.update(EVENING_SCENARIOS)
