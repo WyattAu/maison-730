@@ -25,7 +25,7 @@
 | Daypart demand curves | when the box earns (hourly) | `demand_shape.py` composer; POS after launch | rosters, expansion ladder |
 | Queue theory (40-60 orders/hr single hatch) | throughput cap | benchmark | feasibility, A-8 |
 | Basket / attach rates | modifiers, combos uplift | POS after launch | revenue |
-| Price ladder vs comparables | headroom: chaud £4.80 (ceiling), croque £9 (open), signature £6.50 (specialist band) | docs/10-11 | pricing |
+| Price ladder vs comparables | headroom: chaud £4.80 (traffic-builder: below chain luxury, 0th pct), croque £9 (open), signature £6.50 (specialist band) | docs/10-11 | pricing |
 | Elasticity | response to VAT-in-prices / signature tier | month-1 A/B post-launch | VAT strategy (A-4) |
 | Wage/sales ratio (sector 30-35%) | staffing efficiency target | docs/11 §1 | rosters |
 | Waste dynamics (2.5% → 1.5% with TGTG) | COGS buffer realism | waste log | A-12 |

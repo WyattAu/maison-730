@@ -89,7 +89,7 @@ Prices are set against the comparable band, never a raw figure (`supplier_db.pri
 
 | SKU | Price | Band | n | Percentile | Reading |
 |---|---:|---|---:|---:|---|
-| Classic Chaud | £4.80 | £4.85-£8.50 | 5 | **0%** | cheaper than every comparable, including Costa's luxury £4.85: a traffic-builder or under-pricing, deliberately revisited after month 1 |
+| Classic Chaud | £4.80 | £4.85-£8.50 | 5 | **0%** | cheaper than every comparable, including Costa's luxury £4.85: a traffic-builder, deliberately revisited after month 1 (D11 gates the +£0.50 on an A/B; break-even elasticity −1.13) |
 | 70% Dark | £5.20 | £4.85-£8.50 | 5 | 40% | mid-market, above the chains only |
 | Signature Chaud | £6.50 | £4.85-£8.50 | 5 | 60% | the ritual tier, between Nero and Knoops |
 | V60 | £5.00 | £3.20-£6.50 | 3 | 33% | below Godshot's £5.50-6.50: headroom |

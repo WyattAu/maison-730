@@ -9,7 +9,7 @@
 | Question | Answer lives in | Key artefacts |
 |---|---|---|
 | Who is the tenant and what is the concept? | docs/01; docs/12 one-pager notes | Maison 730 concept; no fryer/extraction/gas/alcohol; all-electric |
-| Is the heritage structure respected? | docs/01; docs/06 §2 | LB32515 + LB32511 group listing; freestanding reversible fit-out; LBC-first process; 2011 food-fit-out precedent |
+| Is the heritage structure respected? | docs/01; docs/06 §2 | LB32515 + LB32511 group listing; freestanding reversible fit-out; LBC-first process; the 2011 kiosk record is a licensing (TPEL) application, indicative only, not an LBC grant |
 | Does the tenant understand licensing? | docs/06 §1; docs/07 Gate 1 | LHC fee/ladder; 03:00 policy; 536 GWR precedent; managed-queue plan |
 | Can they pay the rent for 5 years? | docs/04 §3–4; docs/09 | Bankable overheads; scenario table; P(loss) 11% on the plan of record (10–38% primary; 62% clip stress, 84% capped stress) |
 
