@@ -46,7 +46,7 @@
 | C7 | Single UK constant source | OPEN | Audit `u=UK` usage; keep one default path | P2 |
 | C8 | Monte Carlo benchmark | DONE | `test_monte_carlo_performance_budget` (10k draws < 3s, CI-safe) | P1 |
 | C9 | Streaming percentiles (memory O(1)) | OPEN | Optional reservoir mode for large draws | P3 |
-| C10 | Module-size budget | OPEN | CI check: max 250 lines/module | P2 |
+| C10 | Module-size budget | DONE | test_structure.py; supplier_db split into store + supplier_report | P2 |
 | C11 | Dead-code audit | DONE | no remaining references (verified by grep) | P1 |
 | C12 | Docstring-drift test | OPEN | Any number in a docstring must be reproduced by a test | P2 |
 | C13 | Rename REPRICE honestly (post-launch surcharge) | OPEN | Rename enum + docs cross-references | P2 |
@@ -74,7 +74,7 @@
 | E2 | Docs tables emitted, never typed | DONE | `docsgen.py` + `--emit-docs`; a test fails on drift | P1 |
 | E3 | One `make check` gate | DONE | `Makefile`: lint + test; `make render` on demand | P1 |
 | E4 | Formal parallel-subagent queue file | OPEN | `.opencode-queue.md` convention in the repo | P2 |
-| E5 | Pre-commit fast subset | OPEN | Hook: voice-lint only; CI stays full | P2 |
+| E5 | Pre-commit fast subset | DONE | .githooks/pre-commit (voice-lint on staged md); enable with core.hooksPath | P2 |
 | E6 | Infrastructure reshape (D2, D3 + one tunnel connector) | OPEN | Kill the stale cloudflared connector | P1 |
 | E7 | Shared CARGO_TARGET_DIR + sccache (done this session) | DONE | Keep |
 | E8 | EVPI-first measurement policy | DONE (pipeline docs/18) | Apply before every new count | P1 |

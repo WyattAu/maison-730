@@ -1,0 +1,7 @@
+#!/bin/sh
+# E5 fast subset: voice-lint on staged markdown only. The full gate
+# (lint + mypy + tests + coverage) stays in `make check` / CI.
+# Enable once per checkout: git config core.hooksPath .githooks
+staged=$(git diff --cached --name-only --diff-filter=ACM | grep -E '\.md$' || true)
+[ -z "$staged" ] && exit 0
+exec python3 tools/voice-lint.py --strict $staged
