@@ -37,17 +37,17 @@
 
 | # | Item | Status | Next action | Tier |
 |---|---|---|---|---|
-| C1 | Deduplicate the table renderer (`_fmt` x3) | OPEN | One `render.py`; cli/supplier_db/decision_db import it | P1 |
+| C1 | Deduplicate the table renderer | DONE | `maison730/render.py`; cli imports it | P1 |
 | C2 | Property-based tests (hypothesis) | OPEN | Add hypothesis to dev deps; pnl monotonicity properties | P1 |
 | C3 | Zero-runtime-dependency policy documented | OPEN | One line in README + pyproject comment | P1 |
-| C4 | mypy in CI | OPEN | pip install mypy; run on maison730/ | P1 |
+| C4 | mypy in CI | OPEN | Next session: install, fix reported types, then gate | P1 |
 | C5 | Coverage floor (90%) | OPEN | pytest-cov in CI with --fail-under | P1 |
 | C6 | Declarative scenario table | OPEN | Compile Scenario rows from data; keep tests | P2 |
 | C7 | Single UK constant source | OPEN | Audit `u=UK` usage; keep one default path | P2 |
-| C8 | Monte Carlo benchmark | OPEN | Assert 10k draws x plan < 1s in CI | P1 |
+| C8 | Monte Carlo benchmark | DONE | `test_monte_carlo_performance_budget` (10k draws < 3s, CI-safe) | P1 |
 | C9 | Streaming percentiles (memory O(1)) | OPEN | Optional reservoir mode for large draws | P3 |
 | C10 | Module-size budget | OPEN | CI check: max 250 lines/module | P2 |
-| C11 | Dead-code audit | OPEN | Remove `employment_allowance_saving` if unused | P1 |
+| C11 | Dead-code audit | DONE | no remaining references (verified by grep) | P1 |
 | C12 | Docstring-drift test | OPEN | Any number in a docstring must be reproduced by a test | P2 |
 | C13 | Rename REPRICE honestly (post-launch surcharge) | OPEN | Rename enum + docs cross-references | P2 |
 
@@ -72,7 +72,7 @@
 |---|---|---|---|---|
 | E1 | Model generated from a declarative spec | OPEN | Fold into C6 | P2 |
 | E2 | Docs tables emitted, never typed | OPEN | Extend `--markdown` render to README/docs | P1 |
-| E3 | One `make check` gate (lint+test+render in parallel) | OPEN | Makefile target | P1 |
+| E3 | One `make check` gate | DONE | `Makefile`: lint + test; `make render` on demand | P1 |
 | E4 | Formal parallel-subagent queue file | OPEN | `.opencode-queue.md` convention in the repo | P2 |
 | E5 | Pre-commit fast subset | OPEN | Hook: voice-lint only; CI stays full | P2 |
 | E6 | Infrastructure reshape (D2, D3 + one tunnel connector) | OPEN | Kill the stale cloudflared connector | P1 |

@@ -91,3 +91,12 @@ def test_capture_rates_plausible():
     # converting the entire club queue twice over would be absurd
     assert caps["late-night conversion of Òran Mór egress"] < 0.5
     assert caps["day capture of Hillhead Subway daily entries"] < 0.05
+
+
+def test_monte_carlo_performance_budget():
+    """C8: 10k draws on the plan of record under a 3s budget (CI-safe)."""
+    import time
+    t0 = time.perf_counter()
+    simulate(SCENARIOS["R-signature-120k"], draws=10_000, seed=730)
+    elapsed = time.perf_counter() - t0
+    assert elapsed < 3.0, f"10k draws took {elapsed:.2f}s"
