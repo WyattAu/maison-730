@@ -97,6 +97,19 @@ def _sample(base: Scenario, rng: random.Random, rev_mult: Estimate | None = None
     return replace(base, revenue=rev, cogs_pct=cogs, fixed_overheads=oh, wage_index=wage_ix)
 
 
+def draw_ebitdas(
+    base: Scenario,
+    *,
+    draws: int = 10_000,
+    seed: int = 730,
+    rev_mult: Estimate | None = None,
+) -> list[float]:
+    """Raw sorted EBITDA draws, for downstream valuation (IRR/MOIC/EV)."""
+    rng = random.Random(seed)
+    out = sorted(compute(_sample(base, rng, rev_mult)).ebitda for _ in range(draws))
+    return out
+
+
 def simulate(
     base: Scenario,
     *,
@@ -107,12 +120,7 @@ def simulate(
     """Monte Carlo over a scenario. Pass rev_mult (from
     calibration.revenue_multiplier) to replace the assumed triangular
     demand shock with an observed-counts lognormal."""
-    rng = random.Random(seed)
-    ebitdas = []
-    for _ in range(draws):
-        r = compute(_sample(base, rng, rev_mult))
-        ebitdas.append(r.ebitda)
-    ebitdas.sort()
+    ebitdas = draw_ebitdas(base, draws=draws, seed=seed, rev_mult=rev_mult)
 
     def pct(p: float) -> float:
         idx = min(draws - 1, max(0, round(p * (draws - 1))))
