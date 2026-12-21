@@ -3,7 +3,7 @@
     "decisions": [
       {
         "confidence": "A",
-        "ebitda_impact": 16963.284623166663,
+        "ebitda_impact": 16721.38,
         "ev_impact": null,
         "evidence": "docs/12 reply; docs/13 V-22",
         "id": "D1",
@@ -14,8 +14,8 @@
       },
       {
         "confidence": "A",
-        "ebitda_impact": 12095.054548846249,
-        "ev_impact": 2087.738351003045,
+        "ebitda_impact": 11871.82,
+        "ev_impact": 2081.53,
         "evidence": "docs/15 \u00a74; licence.py",
         "id": "D2",
         "note": "pre-app meeting is the measurement",
@@ -25,8 +25,8 @@
       },
       {
         "confidence": "D",
-        "ebitda_impact": 16963.284623166663,
-        "ev_impact": 4837.70834920832,
+        "ebitda_impact": 16721.38,
+        "ev_impact": 5171.72,
         "evidence": "docs/04 \u00a72; scenarios.py",
         "id": "D3",
         "note": "vs absorbing: +4.8k/yr at same hours",
@@ -36,7 +36,7 @@
       },
       {
         "confidence": "D",
-        "ebitda_impact": -1528.5535679999975,
+        "ebitda_impact": -1528.55,
         "ev_impact": null,
         "evidence": "docs/02; docs/09 \u00a74",
         "id": "D4",
@@ -47,7 +47,7 @@
       },
       {
         "confidence": "A",
-        "ebitda_impact": 1383.5099999999984,
+        "ebitda_impact": 1625.41,
         "ev_impact": null,
         "evidence": "docs/15 D5",
         "id": "D5",
@@ -58,7 +58,7 @@
       },
       {
         "confidence": "D",
-        "ebitda_impact": -3075.42408764583,
+        "ebitda_impact": -3098.01,
         "ev_impact": null,
         "evidence": "docs/02 ladder",
         "id": "D9",
@@ -80,8 +80,8 @@
       },
       {
         "confidence": "A",
-        "ebitda_impact": 897.1458333333371,
-        "ev_impact": 2975.6432291666665,
+        "ebitda_impact": 897.15,
+        "ev_impact": 2975.64,
         "evidence": "docs/03 elasticity",
         "id": "D11",
         "note": "+\u00a3897 at e=-0.8; +\u00a31,979 at e=-0.4",
@@ -91,7 +91,7 @@
       },
       {
         "confidence": "D",
-        "ebitda_impact": -1343.2000000000016,
+        "ebitda_impact": -1343.2,
         "ev_impact": null,
         "evidence": "docs/03 elasticity",
         "id": "D12",
@@ -102,7 +102,7 @@
       },
       {
         "confidence": "D",
-        "ebitda_impact": -19309.714285714286,
+        "ebitda_impact": -19309.71,
         "ev_impact": null,
         "evidence": "docs/22 cheese",
         "id": "D13",
@@ -122,8 +122,7 @@
         "status": "exogenous trigger",
         "title": "Aggregator (delivery apps) entry"
       }
-    ],
-    "plan_ebitda": 16963.284623166663
+    ]
   },
   "fmt": "estate.data",
   "kind": "maison730.decisions",

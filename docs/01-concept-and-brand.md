@@ -8,7 +8,7 @@
 
 - **Day (Thu–Sun, ~10:00–17:00/18:00):** single-origin sipping hot chocolate, V60 pour-over (11–5), curated gift bars, pistachio baklava, daytime croque.
 - **Late (Fri–Sat, 23:15–03:00, licence permitting):** 3-item express menu only: truffle croque, chocolat chaud, canned water. V60 off, no retail theatre, warm brass glow.
-- **No direct competitor holds the gap:** Cottonrake, George Mewes, Cuvée West End, The Caravan Shop & Cellar, Pastéis Lisboa all close by early evening. After ~22:00 the upscale stretch degrades to Domino's / Subway / GDK.
+- **No direct competitor holds the gap:** most premium independents (Cottonrake, George Mewes, Pastéis Lisboa) close by early evening, and the late holdouts top out at 23:00 (Cottonrake Café, Loop & Scoop, The Caravan Shop & Cellar); Cuvée West End is the one independent trading to 01:00 on Fri–Sat. After ~23:00 the food offer degrades to Domino's / Subway / GDK.
 
 ## The site itself is a constraint, not just an asset
 

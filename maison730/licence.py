@@ -3,7 +3,7 @@
 The late-hours licence is the project's dominant binary (docs/09-10).
 Its outcome is not yes/no but a distribution over grant levels, each with
 a different EBITDA. The distribution below is an explicit planning
-estimate (A-marked, docs/13 A-13): the upgrade is the pre-application
+estimate (A-marked, docs/13 A-7): the upgrade is the pre-application
 meeting, which replaces the prior with the officer's actual position.
 
 Evidence shaping the estimate (all cited in docs/11 §8):
@@ -28,6 +28,7 @@ from dataclasses import dataclass
 
 from .constants import UK
 from .pnl import TIERED_LEAD_BONUS, Role, Scenario, compute
+from .scenarios import SCENARIOS
 from .scenarios import BASE_HOURLY, VAT_ABSORB
 from .wages import loaded_hour
 
@@ -44,7 +45,6 @@ OUTCOME_PROBABILITIES: dict[str, float] = {
 LATE_REVENUE_SHARE = 0.44  # of plan-of-record weekly revenue (docs/02 daypart split)
 PLAN_REVENUE = 120_000.0
 PLAN_LATE_HOURS = 3.75  # 23:15 -> 03:00
-PLAN_EBITDA = 16_963.0  # R-signature-120k (test-locked)
 
 
 def scenario_for(late_hours: float) -> Scenario:
@@ -96,7 +96,9 @@ def outcome_ebitda() -> dict[str, float]:
     out: dict[str, float] = {}
     for key, hours in OUTCOME_HOURS.items():
         if hours is None:
-            out[key] = 1_377.0  # R-midnight-clip floor (test-locked) for a refusal
+            # A refusal can still trade the day/clip case: use the locked scenario,
+            # never a literal (a hard-coded floor went stale with the NI fix).
+            out[key] = compute(SCENARIOS["R-midnight-clip"]).ebitda
         else:
             out[key] = compute(scenario_for(hours)).ebitda
     return out

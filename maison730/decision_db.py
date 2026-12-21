@@ -96,6 +96,20 @@ def main(argv: list[str] | None = None) -> int:
     conn = connect()
     if cmd == "init":
         print(load_seed(conn), "decisions loaded")
+    elif cmd == "dump":
+        from . import decisions  # noqa: F401
+        from .decision_registry import rows
+
+        def r(x):
+            return None if x is None else round(x, 2)
+
+        records = [{**d, "ebitda_impact": r(d["ebitda_impact"]), "ev_impact": r(d["ev_impact"])}
+                   for d in rows()]
+        SEED_PATH.write_text(json.dumps(
+            {"fmt": "estate.data", "ver": 1, "kind": KIND,
+             "updated_at": "2026-12-21T00:00:00Z", "data": {"decisions": records}},
+            indent=2, sort_keys=True) + "\n")
+        print(f"{len(records)} decisions written to {SEED_PATH}")
     elif cmd == "report":
         for i, st, e, ev, pr, cf, ti in report(conn):
             imp = "n/a" if e is None else f"{e:+9,.0f}"

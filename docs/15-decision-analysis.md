@@ -25,9 +25,9 @@ Evidence: docs/12 enquiry + landlord reply. Decision owner: Wyatt. No deposit be
 
 | Grant | Scenario | EBITDA | Action |
 |---|---|---:|---|
-| 03:00 | `R-signature-120k` | £16,963 | Plan of record stands |
-| 02:00–03:00 | Late window trimmed (recompute on observed hourly profile) | between £16,963 and £1,377 | Proceed; 2 staff → 1 after the trimmed close; marginal maths: each late staff-hour carries ~£70/hr revenue (docs/04 §4), so the clip costs the *tail* hours first; written decision memo required with the recomputed figure |
-| < 02:00 | `R-midnight-clip` floor | £1,377 | **Pivot** (owner-operated day/evening box, no staffed late trade) **or walk** |
+| 03:00 | `R-signature-120k` | £16,721 | Plan of record stands |
+| 02:00–03:00 | Late window trimmed (recompute on observed hourly profile) | between the 03:00 and 02:00 rows in §4 | Proceed; 2 staff → 1 after the trimmed close; marginal maths: each late staff-hour carries ~£70/hr revenue (docs/04 §4), so the clip costs the *tail* hours first; written decision memo required with the recomputed figure |
+| < 02:00 | midnight grant or refusal (§4 rows) | see §4 | **Pivot** (owner-operated day/evening box, no staffed late trade) **or walk** |
 
 Pre-agreed before application: this ladder is the answer to committee negotiation, decided when unemotional (docs/04 §5).
 
@@ -35,10 +35,10 @@ Pre-agreed before application: this ladder is the answer to committee negotiatio
 
 | Option | Scenario | EBITDA | Rejected because |
 |---|---|---:|---|
-| **Launch priced-for-VAT (signature tier)** | **`R-signature-120k`** | **£16,963** | n/a: plan of record |
-| Absorb at lower price points | `R-absorb-115k` | £12,126 | dominated: same hours, less revenue, VAT squeezed out of margin |
+| **Launch priced-for-VAT (signature tier)** | **`R-signature-120k`** | **£16,721** | n/a: plan of record |
+| Absorb at lower price points | `R-absorb-115k` | £11,550 | dominated: same hours, less revenue, VAT squeezed out of margin |
 | Hold under threshold | `R-cap-88k-ea` | £13,073 | viable only with EA; labour ratio leaves the sector band (docs/11 §1) |
-| Post-launch surcharge | `R-reprice-115k` | £19,452 | highest ceiling but demands an announcement the brand cannot afford in month 2 |
+| Post-launch surcharge | `R-reprice-115k` | £18,925 | highest ceiling but demands an announcement the brand cannot afford in month 2 |
 
 ### D4: Morning window adoption (after 4-week pilot)
 
@@ -50,7 +50,7 @@ Pre-agreed before application: this ladder is the answer to committee negotiatio
 
 ### D5: Employment Allowance claim (with Gate 3 opinion)
 
-Claim if the accountant's written opinion says the entity is standalone: **+£3.7k/yr** (scenario `R-cap-88k-ea`; on the plan of record the NI is already per-role reduced, so the delta is smaller , recompute at opinion time). If connected: no claim; the register records the opinion as the enforcement point.
+Claim if the accountant's written opinion says the entity is standalone: **+£4,197/yr** (scenario `R-cap-88k-ea`; on the plan of record the NI is already per-role reduced, so the delta is smaller , recompute at opinion time). If connected: no claim; the register records the opinion as the enforcement point.
 
 ## 3. Exogenous-event decisions
 
@@ -68,19 +68,19 @@ Trigger: press failure. Options: second press from contingency (~£400 used, pre
 
 ## 4. D2 quantified: the licence as a probability distribution
 
-`maison730/licence.py` models the licence outcome as a distribution over grant levels, values each with the model (03:00 reproduces the plan of record exactly, test-locked), and computes the expected value. The probabilities are a planning estimate (A-13; upgrade = the pre-application meeting).
+`maison730/licence.py` models the licence outcome as a distribution over grant levels, values each with the model (03:00 reproduces the plan of record exactly, test-locked), and computes the expected value. The probabilities are a planning estimate (A-7; upgrade = the pre-application meeting).
 
 | Outcome | P (prior) | EBITDA |
 |---|---:|---:|
-| Refused / no late trade | 10% | £1,377 |
-| Midnight | 12% | £4,223 |
-| 01:00 | 10% | £8,540 |
-| 02:00 | 23% | £12,883 |
-| 03:00 | 45% | £16,963 |
+| Refused / no late trade | 10% | £1,005 |
+| Midnight | 12% | £4,117 |
+| 01:00 | 10% | £8,381 |
+| 02:00 | 23% | £12,672 |
+| 03:00 | 45% | £16,721 |
 
-**E[EBITDA] = £12,095, sd £5,567.** Note the midnight outcome is £4.2k, not the £1.4k floor: clipping late hours also cuts wages. The floor applies only to refusal.
+**E[EBITDA] = £11,872, sd £5,565.** Note the midnight outcome is £4.1k, not the £1.0k refusal floor: clipping late hours also cuts wages. The floor applies only to refusal.
 
-**Maximising P(03:00):** five levers, each an action in docs/07, shift the prior to P(03:00) = 62% (capped), lifting E[EBITDA] to **£14,183 (+£2,088)**:
+**Maximising P(03:00):** five levers, each an action in docs/07, shift the prior to P(03:00) = 62% (capped), lifting E[EBITDA] to **£13,953 (+£2,082)**:
 
 | Lever | ΔP (A) |
 |---|---:|
@@ -101,13 +101,13 @@ Current top of the report:
 | ID | Status | EBITDA | EV delta | Confidence |
 |---|---|---:|---:|---|
 | D13 vegetarian claim at retail cheese price | rejected unless wholesale <£20/kg | −£19,310 | n/a | D |
-| D1 lease the box | pending (availability A-11) | +£16,963 | n/a | A |
-| D3 launch priced for VAT | decided | +£16,963 | +£4,838 | D |
-| D2 licence to 03:00 | pending (pre-app) | +£12,095 | +£2,088 | A |
-| D5 Employment Allowance | gate: tax opinion | +£1,384 | n/a | A |
-| D11 chaud +£0.50 | gate: month-1 A/B | +£897 (at e=-0.8) | +£1,082 range | A |
+| D1 lease the box | pending (availability A-11) | +£16,721 | n/a | A |
+| D3 launch priced for VAT | decided | +£16,721 | +£5,172 | D |
+| D2 licence to 03:00 | pending (pre-app) | +£11,872 | +£2,082 | A |
+| D5 Employment Allowance | gate: tax opinion | +£1,625 | n/a | A |
+| D11 chaud +£0.50 | gate: month-1 A/B | +£897 (at e=-0.8) | +£2,976 | A |
 | D4 morning pilot | gate: 15 orders/day | −£1,529 at conservative demand | n/a | D |
-| D9 seven-day mornings | gate: 16 orders/day Mon–Wed | −£3,075 at conservative demand | n/a | D |
+| D9 seven-day mornings | gate: 16 orders/day Mon–Wed | −£3,098 at conservative demand | n/a | D |
 | D12 baklava price cut | rejected | −£1,343 | n/a | D |
 | D10 used press purchase | decided | n/a (CapEx) | n/a | A |
 | D14 aggregator entry | exogenous trigger | n/a | n/a | A |

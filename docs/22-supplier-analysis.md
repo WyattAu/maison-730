@@ -136,7 +136,7 @@ The new dispenser beats the used one on price, warranty and lead time. The press
 
 | Item | Price | Note |
 |---|---:|---|
-| PayPal/Zettle Reader + dock | £58 ex VAT | 1.75% per transaction; skip the £99 tablet stand |
+| PayPal/Zettle Reader + dock | £58 ex VAT | 1.7% per transaction (docs/04 fee model); skip the £99 tablet stand |
 | Too Good To Go | £46.80/yr inc VAT | price bags at **£4.39 or less** to pay the £1.09 fixed fee, not 25% |
 
 ### CapEx reality check
@@ -147,7 +147,7 @@ Signature machines sourced (press £130, dispenser £194) against the plan's £1
 
 The shortlists above live in a SQLite evidence database, regenerable from the git-tracked seed `data/suppliers.seed.json` (estate.data envelope; `data/suppliers.db` is git-ignored):
 
-- **31 suppliers, 36 quotes, 9 considerations, 11 open collection targets** at seed time.
+- **31 suppliers, 36 quotes, 13 considerations, 15 open collection targets** at seed time (counted from `data/suppliers.seed.json`).
 - Tables: `suppliers` (with A-marked quality/reliability), `quotes` (category, unit cost, MOQ, lead time, evidence marker, URL, fetched date, unique per supplier+product+URL), `considerations`, `scores` (EV per supplier per category with the sample size it rests on), `targets` (the collection queue).
 - CHECK constraints refuse unmarked evidence rows; a reload is idempotent (quotes dedupe).
 

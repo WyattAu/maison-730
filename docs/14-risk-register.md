@@ -10,7 +10,7 @@
 - **Ownership**: one accountable owner per risk; mitigations are roadmap items (docs/17), not aspirations.
 - **Cadence**: monthly founder review; formal re-scoring at each gate (docs/07) and phase transition; any red entry escalates within 48 hours with a written decision memo (docs/15).
 - **Appetite**: zero for food-safety, allergen and legal-compliance events; low for cash-out (the £2,800 reserve is untouchable buffer); moderate for controlled CapEx (contingency spends only against KPI evidence).
-- **Cross-reference**: summary table in docs/09 §8; figures D-1 to D-8 in docs/13 are the quantified impacts.
+- **Cross-reference**: summary table in docs/09 §8; figures D-1 to D-9 in docs/13 are the quantified impacts.
 
 ## 2. Matrix (inherent placement)
 
@@ -29,7 +29,7 @@
 
 | ID | Risk | L | I | Score | Residual | Owner | Mitigation (enforcement point) |
 |---|---|---:|---:|---:|---:|---|---|
-| R1 | Late-hours licence refused or clipped below 02:00 | 3 | 5 | 15 Red | 8 Amber | Wyatt | Pre-app meeting + decision ladder + written lease consent (docs/07 G1); floor case priced: `R-midnight-clip` £1,377 (docs/04) |
+| R1 | Late-hours licence refused or clipped below 02:00 | 3 | 5 | 15 Red | 8 Amber | Wyatt | Pre-app meeting + decision ladder + written lease consent (docs/07 G1); clip stress priced: `R-midnight-clip` £1,005 (docs/04) |
 | R2 | Site unavailable / competitor lock-up | 3 | 5 | 15 Red | 3 Amber | Wyatt | **Vacancy confirmed 21 Dec 2026** (Google Maps: Butter Box permanently closed; screenshot docs/evidence/). Residual = another bidder during diligence: move to heads-of-terms promptly |
 | R3 | VAT registration breach (rolling 12m > £90k unregistered) | 2 | 4 | 8 Amber | 4 Green | Wyatt + accountant | POS rolling-turnover monitor from day 1; early-warning trigger at £81k |
 | R4 | Winter demand trough (certain, Nov–Feb) | 5 | 2 | 10 Amber | 5 Green | Lead Keyholder | Seasonal roster −4h; TGTG; gifting pivot; reserve untouched May–Sep (docs/05) |
@@ -48,7 +48,7 @@
 
 ### 4.1 R1: licence refusal or clip
 
-The only risk that changes the business model rather than a line item. Inherent 15 (Red): the 536 GWR precedent (docs/11 §8) shows a near-identical street refused past-midnight in Aug 2025. Residual 8 (Amber) *after* the Gate 1 instruments: pre-app meeting, written lease consent, managed-queue plan, and a pre-agreed decision ladder (03:00 proceed; >= 02:00 proceed with trimmed late; < 02:00 pivot or walk, floor case `R-midnight-clip` £1,377). Escalation: any committee objection triggers a written decision memo within 48 hours.
+The only risk that changes the business model rather than a line item. Inherent 15 (Red): the 536 GWR precedent (docs/11 §8) shows a near-identical street refused past-midnight in Aug 2025. Residual 8 (Amber) *after* the Gate 1 instruments: pre-app meeting, written lease consent, managed-queue plan, and a pre-agreed decision ladder (03:00 proceed; >= 02:00 proceed with trimmed late; < 02:00 pivot or walk, clip stress `R-midnight-clip` £1,005). Escalation: any committee objection triggers a written decision memo within 48 hours.
 
 ### 4.2 R2: site loss
 

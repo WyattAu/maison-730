@@ -32,7 +32,7 @@ Caveat: VAT/PAYE-registered businesses only, a sub-£90k micro-kiosk is *below* 
 |---|---|---|
 | Luxury dark hot chocolate | Knoops Edinburgh £4.60–£7.90; Choco Cartel £4.95; Unorthodox brew-bar choc **£8.50–£12** | £4.25–£12 |
 | Premium grilled sandwich | Cafe Strange Brew £8.25–£9.00; Midpoint croque £6.50–£7.00 | £6.50–£9.00 |
-| Single-origin filter | Godshot £5.50–£6.50 | vs plan V60 £4.50, **underpriced** |
+| Single-origin filter | Godshot £5.50–£6.50 | vs plan V60 £5.00, **underpriced** |
 | Baklava portion | £3.50–£4.00 | plan duo £4.80 in band |
 
 Reframe vs docs/10: against *specialists* (Knoops, Unorthodox), £4.80 chaud is not the ceiling, it is the entry ticket. The £6+ "signature chaud with ritual" has direct precedent £8.50–£12 in Scotland. **There is more pricing headroom than the West End neighbourhood suggests**: provided the theatre justifies it.

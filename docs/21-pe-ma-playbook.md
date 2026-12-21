@@ -1,6 +1,6 @@
 # 21: PE/M&A Playbook (institutional process on micro-ventures)
 
-**Verdict: the same discipline that governs a fund's deal cycle applies at kiosk scale, because the failure modes are scale-free: unbounded downside, unquantified upside, unmanaged drags. This repo now runs the full cycle: origination (docs/19 surfaces), underwriting (`valuation.py`: IRR, MOIC, NPV, expected value over the Monte Carlo), diligence (docs/07 gates, docs/13 register), IC memo (README verdict + docs/15), monitoring (docs/14 triggers), exit (docs/05 triggers). The underwriting output for the plan of record: E[IRR] 142%, median 158%, P(IRR<0) 10%, P(MOIC<1) 10%.**
+**Verdict: the same discipline that governs a fund's deal cycle applies at kiosk scale, because the failure modes are scale-free: unbounded downside, unquantified upside, unmanaged drags. This repo now runs the full cycle: origination (docs/19 surfaces), underwriting (`valuation.py`: IRR, MOIC, NPV, expected value over the Monte Carlo), diligence (docs/07 gates, docs/13 register), IC memo (README verdict + docs/15), monitoring (docs/14 triggers), exit (docs/05 triggers). The underwriting output for the plan of record: E[IRR] 134%, median 151%, P(IRR<0) 12%, P(MOIC<1) 12% (current model, 2026-12-21).**
 
 *Doc control: v1.0, 2026-12-21, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
 
@@ -19,14 +19,14 @@
 
 ## 2. Returns underwriting (model output)
 
-Per deal: year 0 equity = CapEx; years 1-5 after-tax EBITDA; exit at 2.5x final EBITDA (ASSUMED, the weakest input, upgrade path: comparable sale evidence). Hurdle: 12% cost of capital.
+Per deal: year 0 equity = CapEx; years 1-5 after-tax EBITDA; exit at 2.5x final EBITDA (ASSUMED, the weakest input, upgrade path: comparable sale evidence). Hurdle: 12% cost of capital. Figures below are the current model as of 2026-12-21 (NI correction), from `expected_value` in `maison730/valuation.py` with the default 2,000 draws and seed 730.
 
 | Scenario | E[IRR] | Median | P5 | P(IRR<0) | P(MOIC<1) |
 |---|---:|---:|---:|---:|---:|
-| R-signature-120k (plan of record) | **142%** | 158% | −100% | **10%** | 10% |
-| R-reprice-115k | 169% | 185% | −100% | 9% | 9% |
-| R-cap-88k-ea | 101% | 118% | −100% | 15% | 15% |
-| R-midnight-clip (licence floor) | **−45%** | −100% | −100% | **67%** | 67% |
+| R-signature-120k (plan of record) | **134%** | 151% | −100% | **12%** | 12% |
+| R-reprice-115k | 157% | 174% | −100% | 11% | 11% |
+| R-cap-88k-ea | 96% | 113% | −100% | 16% | 16% |
+| R-midnight-clip (licence floor) | **−51%** | −100% | −100% | **70%** | 70% |
 
 Read the P5 column honestly: it is −100% because the licence-loss branch is a total equity loss. That is what drawdown control exists for: the downside is a wiped £7.2k, not a gradual bleed, unless the exit triggers fire first. Compare: VWRL, 8.2% CAGR with no total-loss branch. The venture wins on EV; only the triggers keep the tail survivable.
 

@@ -1,17 +1,16 @@
 # 12: Landlord enquiry draft (Gate 0 + Gate 1 instrument)
 
-**Status: DRAFT, v4.0, ready to personalise and send. Addressee: Macphail Property Services Ltd (Peter Macphail) , macphailproperty@gmail.com , referred by The Cheese Box (Wilson Street), one of Macphail's police-box tenants.** Research (Dec 2026): Macphail Property Services (SC538395, est. 2016, SIC 68209 letting of own/leased real estate) specialises in letting former police stations and boxes , its registered office is a former police station (Bridge of Earn) and stock imagery shows the Wilson Street box advertised for rent as "propriété Macphail" in 2019, two years before The Cheese Box took it. The heritage restrictions on Glasgow's boxes are enforced by the CDESPT (docs/13 V-20), so the trust is a second counterparty for fit-out/signage approval, not the landlord.
+**Status: SENT, v1.2, 2026-12-21 (working file v4.0). Addressee: Macphail Property Services Ltd (Peter Macphail), macphailproperty@gmail.com, referred by The Cheese Box (Wilson Street), one of Macphail's police-box tenants.** Research (Dec 2026): Macphail Property Services (SC538395, est. 2016, SIC 68209 letting of own/leased real estate) specialises in letting former police stations and boxes , its registered office is a former police station (Bridge of Earn) and stock imagery shows the Wilson Street box advertised for rent as "propriété Macphail" in 2019, two years before The Cheese Box took it. The heritage restrictions on Glasgow's boxes are enforced by the CDESPT (docs/13 V-20), so the trust is a second counterparty for fit-out/signage approval, not the landlord.
 
-*Doc control: v4.0, 2026-12-21, DRAFT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
-*v4.0: addressee changed to Macphail Property (referral from The Cheese Box); ownership research integrated (docs/13 V-24/V-25)*
-*v3.1: seven-day hours pattern; occupancy conflict framing (now resolved: vacancy confirmed, docs/13 V-22)*
+*Doc control: v1.2 sent copy, 2026-12-21, SENT; working file v4.0, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+*Working-file v4.0: addressee changed to Macphail Property (referral from The Cheese Box); ownership research integrated (docs/13 V-24/V-25)*
+*Working-file v3.1: seven-day hours pattern; occupancy conflict framing (now resolved: vacancy confirmed, docs/13 V-22)*
 
-## Before sending
+## Send record
 
-- [ ] Send to **macphailproperty@gmail.com**; if it bounces, the company is SC538395 (Companies House) with a Bridge of Earn registered office , phone route from the CH record.
-- [ ] Fill `[placeholders]`; attach nothing in the first email.
-- [ ] **Scam hygiene** (standard, not specific to Macphail): view the box in person before any money moves (you already have), get the lease in writing, and never pay a deposit to an entity other than the named company (SC538395) before verifying it against Companies House.
-- [ ] Log the send date in docs/07; chase at 7 days (phone via the number on the Cheese Box's recommendation), 14 days (written).
+- [x] **SENT 21 Dec 2026** to **macphailproperty@gmail.com** (v1.2); if it bounces, the company is SC538395 (Companies House) with a Bridge of Earn registered office, phone route from the CH record.
+- [x] **Scam hygiene** (standard, not specific to Macphail): the box was viewed in person, the lease terms go in writing, and no deposit moves to an entity other than the named company (SC538395) before Companies House verification.
+- [x] Chase clock: phone at 7 days (28 Dec), written at 14 days (4 Jan).
 
 ## The email
 
@@ -44,16 +43,19 @@ Before discussing terms, my questions:
 A viewing would be the natural next step; I can be available at short notice, any day. I am happy to provide a one-page concept summary on request, and The Cheese Box's operators can speak to the calibre of tenant we would be.
 
 Kind regards,
-[Full name]
+Wyatt
 Maison 730
-[Mobile] | [Email]
+
+## Hours note (not in the letter)
+
+The letter asks for seven days a week from 07:30. That exceeds the modelled plan, which trades Thu–Sun; the morning ladder is still to be counted (docs/13 A-3, D-8). The wider ask is deliberate, the user's choice, to keep the morning option open in the landlord conversation. The modelled rosters and returns stay Thu–Sun until morning counts justify the extra shifts.
 
 ## Why each ask is there
 
 | Ask | Gate / doc | What a bad answer does |
 |---|---|---|
 | Availability + notice periods (1) | Gate 0 | Confirms the vacancy our evidence shows; any obligations price into the start date |
-| Role: owner vs agent (2) | docs/07 Gate 0 | Defines the lease counterparty; if the trust is principal, the trust-facing draft (git history) becomes primary again |
+| Role: owner vs agent (2) | docs/07 Gate 0 | Defines the lease counterparty; the working identity is Macphail as landlord (docs/13 V-24/V-25), CDESPT as heritage trust (V-20) |
 | Fixed 5-year rent (3) | docs/04 overheads | Upward-only reviews on a kiosk margin are unbankable; refuse, negotiate, or walk |
 | Power + drainage (4) | docs/07 Gate 2 | Insufficient power kills the all-electric design |
 | **Written 03:00 consent** (5) | Gate 1 | Verbal consent is worth nothing. Refusal = `R-midnight-clip` world: pivot or walk (docs/04 §5) |

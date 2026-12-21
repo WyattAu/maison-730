@@ -4,7 +4,7 @@
 
 **The late-night gap is real, but it starts at 23:00, not 22:00, and the true rival for the 3am wave is GDK (4.7★, 100m away), not Domino's. On price: £4.80 hot chocolate is already at/above every visible Glasgow price; £9.00 croque sits in genuinely unoccupied territory between Subway's floor and Wee Paree's £16 brasserie anchor. One live threat: Toastie Kitchin opened on Byres Rd on 1 Dec 2026.**
 
-## The competitor map (13 profiled)
+## The competitor map (14 profiled)
 
 | Competitor | Hours | Comparable price anchor | Rating | Apps |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ Full data with sources: compiled by the competitive OSINT pass of Dec 2026; FHIS
 ## The gap, stated honestly
 
 - **22:00–23:00 is contested:** Cottonrake Café, Loop & Scoop and the Caravan Shop all trade premium product until exactly 23:00.
-- **23:00 onward is chains-only** (Domino's 03:00, Subway 03:00 F–Sa, GDK 02:00). From 23:00 to ~01:30+, a premium chaud+croque hatch would be **the only non-chain option in the catchment**.
+- **23:00 onward is chains-only apart from Cuvée West End** (independent, F–Sa to 01:00): Domino's 03:00, Subway 03:00 F–Sa, GDK 02:00. From 23:00 to ~01:30+, a premium chaud+croque hatch would be **the only non-chain hatch in the catchment**.
 - The maison-730 late window (23:15–03:00) therefore claims the gap **correctly timed**: but its marketing must say "after the bars shut", not "evenings".
 
 ## Pricing headroom
@@ -59,7 +59,7 @@ Local premium independents run **no third-party delivery** (Cottonrake, Cuvée, 
 
 ## Strategic adjustments adopted
 
-1. Reposition the late window narrative to **"the only non-chain option after 23:00"**: that's the provable claim.
+1. Reposition the late window narrative to **"the only non-chain hatch after 23:00"**: Cuvée West End is the one independent still open (to 01:00), so the claim is hatch-specific, not "only non-chain option".
 2. **Hold chaud at £4.80**; do not chase £6+ without theatre. Croque carries the premium story (£9 vs £16 brasserie anchor).
 3. **Weekly watch on Toastie Kitchin** (menu, hours, pricing) for the first 90 days; if they go late-night premium, move the croque launch forward and lead with the chocolate ritual.
 4. GDK, not Domino's, is the 3am competitor: differentiate on product class (warm chocolate/pastry vs kebab) and setting (listed heritage box, brass glow), not hours.

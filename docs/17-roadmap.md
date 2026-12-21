@@ -23,7 +23,7 @@ The landlord reply is one track; four others start immediately and cost nothing 
 
 **Hard sequencing rules** (each has a modelled cost of getting it wrong):
 
-1. No deposit before written 03:00 consent: below 02:00 the case falls to £1,377 (docs/04 §5).
+1. No deposit before written 03:00 consent: below 02:00 the case falls to the midnight grant at best (docs/04 §5).
 2. No fit-out money before the LBC pre-application opinion: a refusal strands the £7,200.
 3. No five-year lease without a licence outcome: the licence is the business.
 4. No hours expansion before the counted thresholds: the ladder (docs/02) is the referee.
@@ -48,11 +48,11 @@ justify:
 | Deep clean, repairs, LBC fittings | 1,000 | 1 | - |
 | Spare press (contingency swap) | 400 | 2 | press failure, or month-1 queue data showing a second service window pays |
 
-Phase 1 total: **£6,000**; phase 2 at most **£1,200**.
+Phase 1 total: **£6,400**; phase 2: **£800** for the second dispenser, plus an optional **£400** spare press from contingency. Phase 1 plus the dispenser is exactly the £7,200 docs/05 ceiling; the spare press sits outside that list, so buying it puts the fully-loaded spend £400 over the ceiling.
 
-The option is worth more than the £1,200 deferred. Buying the second dispenser and
-the spare press only after a month of counted demand means (a) the £1,200 may never
-be spent, (b) if it is, it buys against observed peaks instead of assumed ones, and
+The option is worth more than the phase-2 spend deferred. Buying the second dispenser and
+the spare press only after a month of counted demand means (a) the spend may never
+happen, (b) if it does, it buys against observed peaks instead of assumed ones, and
 (c) a press failure in month 1 costs at most one trading day (refurb swap from the
 contingency supplier) instead of being a sunk double purchase.
 
@@ -79,8 +79,8 @@ decision database is not a purchase, it is a guess.
 | Lease executed with late-trading clause | Signed; SBBS ratepayer position confirmed in writing |
 | LHC application lodged (£233) | Application advertised; 28-day consultation clock started |
 | LBC application (freestanding fit-out + signage scheme) | Application validated by GCC |
-| Insurance bound (PL £2m + EL £5m) | Certificate naming late-night use |
-| Equipment sourced (press x2, dispensers, fridges) | Purchase within the £7,200 ceiling |
+| Insurance bound (PL and EL; limits in docs/07) | Certificate naming late-night use |
+| Equipment sourced (press x2, dispensers, fridges) | Phase-1 kit + second dispenser within the £7,200 ceiling; spare press from contingency |
 
 **Phase exit**: consents lodged and insurable; lease live.
 

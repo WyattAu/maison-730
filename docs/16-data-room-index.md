@@ -4,7 +4,7 @@
 
 *Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, gates: pytest + voice-lint strict*
 
-## 1. Landlord / the box owner: CDESPT trust (letting)
+## 1. Landlord / the box owner: Macphail Property Services (letting); CDESPT is the heritage trust
 
 | Question | Answer lives in | Key artefacts |
 |---|---|---|
@@ -25,7 +25,7 @@
 
 | Question | Answer lives in | Key artefacts |
 |---|---|---|
-| VAT: registration point and strategy | docs/04 §2; docs/13 A-2/A-5 | 82% VATable share; launch-priced strategy; threshold monitor |
+| VAT: registration point and strategy | docs/04 §2; docs/13 V-6 | 82% VATable share; launch-priced strategy; threshold monitor |
 | Employment: NI, holiday, pension | docs/04 §1; `wages.py` | Two-role payroll; verified 2026/27 parameters (V-2–V-5) |
 | Employment Allowance eligibility | docs/15 D5; docs/13 A-6 | Connected-companies opinion = the enforcement point |
 | Taxable turnover projection | docs/04; docs/09 | £105k–£150k band scenarios; £81k early-warning trigger (docs/14 §5) |
@@ -34,13 +34,13 @@
 
 | Question | Answer lives in | Key artefacts |
 |---|---|---|
-| Is the opportunity real? | docs/02; docs/10 | 57.2k residents; 5 flow engines; 23:00 gap verified across 13 competitors |
-| Do the numbers reconcile? | docs/04; docs/09; `pytest` | 40-test lock; Monte Carlo P(loss) 11% on the plan of record (9–36% across all scenarios); every figure DERIVED (docs/13) |
+| Is the opportunity real? | docs/02; docs/10 | 57.2k residents; 5 flow engines; 23:00 gap mapped across 14 competitors |
+| Do the numbers reconcile? | docs/04; docs/09; `pytest` | pytest lock; Monte Carlo P(loss) 11% on the plan of record (9–36% across all scenarios); every figure DERIVED (docs/13) |
 | What kills it? | docs/14; docs/15 | R1/R2 red-inherent, retired by instruments; 8 escalation triggers |
 | What is the return vs alternatives? | docs/09 §7 | VWRL 8.2% CAGR vs £17.0k plan of record |
 | What is the roadmap? | docs/17 | Gate → fit-out → licence → first trade, dated |
 
 ## 5. Reconciliation statement
 
-- Every headline figure in docs/04, 09 and the README is a DERIVED figure (docs/13 D-1 to D-8): changing a parameter in `maison730/` without updating the locked tests fails CI, and changing a doc without the model fails the review rule in docs/13.
-- Source register: docs/13 VERIFIED table (V-1 to V-19) carries the primary link for every external fact.
+- Every headline figure in docs/04, 09 and the README is a DERIVED figure (docs/13 D-1 to D-9): changing a parameter in `maison730/` without updating the locked tests fails CI, and changing a doc without the model fails the review rule in docs/13.
+- Source register: docs/13 VERIFIED table (V-1 to V-27) carries the primary link for every external fact.

@@ -18,6 +18,7 @@ class UK2026:
     # ---- Employer Class 1 National Insurance -------------------------
     ni_rate: float = 0.15  # employer NI rate. [CONFIRMED: gov.uk rates-and-thresholds-for-employers-2026-to-2027]
     ni_secondary_weekly: float = 96.0  # secondary threshold £5,000/yr = £96/wk, frozen to 2031. [CONFIRMED]
+    ni_ust_year: float = 50_270.0  # Upper Secondary Threshold: the under-21 zero rate applies only up to here. [CONFIRMED]
     # Under-21s (and apprentices under 25): employer NI = 0%.
 
     # ---- Employment Allowance ----------------------------------------

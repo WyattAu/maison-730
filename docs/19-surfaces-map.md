@@ -34,10 +34,10 @@
 
 | Target | Company | Filing | What it shows |
 |---|---|---|---|
-| The Butter Box operator | OUI KNOB OF BUTTER LTD SC723759 | total exemption full accounts (iXBRL read) | FY25: equipment additions **£15,363** (fit-out, > our £7.2k CapEx), tangible NBV £18,860, stocks £1,500, **VAT recoverable £4,330 (VAT-registered)**, trade creditors £11,678, other loans £10,251, directors' loans £1,271, 1 avg employee, going concern clean. No P&L filed (s444(1)) |
+| The Butter Box operator | Oui Knob Of Butter Ltd SC723759 | total exemption full accounts (iXBRL read) | FY25: equipment additions **£15,363** (fit-out, > our £7.2k CapEx), tangible NBV £18,860, stocks £1,500, **VAT recoverable £4,330 (VAT-registered)**, trade creditors £11,678, other loans £10,251, directors' loans £1,271, 1 avg employee, going concern clean. No P&L filed (s444(1)) |
 | Bakery anchor | COTTONRAKE LIMITED SC452226 | FY25 total exemption full accounts (iXBRL read) | net assets **£114,502**; stocks jumped £5.1k to **£42.1k**; **intercompany debtors £267k**; cash £7.4k; bank loans/overdrafts **~£99k**; **taxation & social security creditor £77.6k**; trade creditors £30.7k; tangible assets £55.7k. A real multi-site bakery, leveraged, no P&L filed. VAT GB183355105 |
 | Cafe holdco | COTTONRAKE CAFE LTD SC763249 | accounts at CH | the 717 GWR cafe as a separate entity |
-| Trust landlord | CDESPT SC198519 | total exemption full accounts | the heritage trust's scale (charity SC029244: £2,020 income FY25) |
+| Heritage trust (not the letting landlord) | CDESPT SC198519 | total exemption full accounts | the trust's scale (charity SC029244: £2,020 income FY25); enforces exterior restrictions while Macphail lets the box (docs/13 V-20/V-25) |
 | Cheese Box operator | CHEESE BOX LTD SC806781 (inc. Apr 2024, Glasgow, SIC 56103, PSC Kieszek + Masian) | accounts to 30 Apr 2025 filed | the referral source's scale (next pull) |
 | Converter | `maison730/accounts.py` | parses filed iXBRL into estate.data JSON (tested on the two filings in `data/raw/`, output `data/competitor-accounts.json`) | makes every future pull a one-liner |
 

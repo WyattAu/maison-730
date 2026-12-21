@@ -14,7 +14,7 @@ from maison730.scenarios import SCENARIOS
 
 def test_full_late_window_reproduces_plan_of_record():
     # the distribution must be anchored to the locked plan, not a re-derivation
-    assert compute(scenario_for(3.75)).ebitda == pytest.approx(16_963, abs=5)
+    assert compute(scenario_for(3.75)).ebitda == pytest.approx(16_721, abs=5)
     assert compute(scenario_for(3.75)).ebitda == pytest.approx(compute(SCENARIOS["R-signature-120k"]).ebitda, abs=5)
 
 

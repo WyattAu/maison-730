@@ -89,6 +89,11 @@
 | 104 | Backlog-as-issues | OPEN | P3 |
 | 105 | NAS runbook | DONE: SimpleInfrastructureStack docs/nas-runbook.md (verified commands, failure levers, explicit TODOs) | P1 |
 
+## Critical finding from the Santa review (fix next session, P1)
+
+The plan-of-record roster does not staff the evening daypart it trades. `ROSTER_FULL` has day shifts ending by 18:00 and late shifts starting 23:15; docs/02 books evening trade (a double-digit share of revenue) inside the 18:00-23:15 gap. Either those staff-hours (about 21/wk at two staff on Fri/Sat, roughly half that at one) are missing from wages, or that revenue is unserviceable. Both readings move the plan's EBITDA materially, so the roster and the demand dayparts must be reconciled before any figure is trusted. Do not "fix" one side silently: decide the trading hours, then let the model recompute.
+
+
 ## If only ten get done next
 
 90 (done) -> 91 -> 89 -> 86 (done) -> 87 (done) -> 63 -> 56 -> 78 -> 75 -> 103.

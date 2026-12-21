@@ -71,7 +71,7 @@ The morning window is a **measured bet, not a plan assumption**: at 15+ orders/d
 
 ## Hours-demand inventory: why "07:30–03:00, seven days" fails quantitatively
 
-Opening 19.5 hours a day, 7 days a week, means **192.5 staff-hours/week**: day 11.5h × 1 staff + night 8h × 2 staff, × 7 days, against the plan's 45. Wages at the two-role rates: **~£179.8k/yr**, which is **120% of demand-capped revenue** (£150k/yr is the generous ask). Model output (`R-daily-19h`): **EBITDA −£103,623/yr, P(loss) = 100%, break-even ~£322k/yr ≈ 689 orders/day** , 2.3× the physical queue cap could deliver even at perfect utilisation, and roughly the entire branded turnover of a mid-size café.
+Opening 19.5 hours a day, 7 days a week, means **192.5 staff-hours/week**: day 11.5h × 1 staff + night 8h × 2 staff, × 7 days, against the plan's 45. Wages at the two-role rates: **£184,250/yr**, which is **123% of demand-capped revenue** (£150,000/yr is the generous ask). Model output (`R-daily-19h`): **EBITDA −£108,093/yr, P(loss) = 100%, break-even £328,495/yr ≈ 118 orders/day** at the blended ticket over 350 trading days (7 days × 50 weeks), 2.7× the plan of record's annual order count, and roughly the entire branded turnover of a mid-size café.
 
 Where the hours are dead (staffed-hours vs evidence of demand):
 
@@ -93,11 +93,11 @@ Student-facility demand, quantified honestly: even capturing 1% of the 49,500 ca
 
 | Rung | Added staff-hrs/wk | Added wages/yr | Break-even on the added hours | EBITDA (conservative demand) |
 |---|---:|---:|---|---:|
-| 0: Core Thu–Sun (day + late) | 45 | n/a | n/a | £16,963 |
-| 1: Mornings Thu–Sun 07:30–10:30 | +12 | +£10.4k | 15 orders/day (docs/09 §4) | £15,435 |
-| 2: **Mon–Wed mornings 07:30–13:00 = open 7 days** | +10.5 | +£9.1k | **~16 orders/day Mon–Wed** | £13,888 |
-| 3: Mon–Wed full day to ~16:00 | +16.5 | +£14.1k | ~26 further orders/day Mon–Wed | £13,803 |
-| REFUTED: 19.5h × 7 days | +147.5 | +£139k | ~689 orders/day | **−£103,623** |
+| 0: Core Thu–Sun (day + late) | 45 | n/a | n/a | £16,721 |
+| 1: Mornings Thu–Sun 07:30–10:30 | +12 | +£10.4k | 15 orders/day (docs/09 §4) | £15,193 |
+| 2: **Mon–Wed mornings 07:30–13:00 = open 7 days** | +10.5 | +£9.1k | **~16 orders/day Mon–Wed** | £13,623 |
+| 3: Mon–Wed full day to ~16:00 | +16.5 | +£14.1k | ~26 further orders/day Mon–Wed | £12,767 |
+| REFUTED: 19.5h × 7 days | +147.5 | +£143k | ~118 orders/day | **−£108,093** |
 
 Each rung is adopted only on its own POS counts (pilot protocol above, docs/13 A-3); no rung is committed before the previous one clears its threshold.
 
@@ -112,4 +112,4 @@ Each rung is adopted only on its own POS counts (pilot protocol above, docs/13 A
 
 ## Revenue density honesty
 
-£120k/yr on the 45h roster = **£53 per staff-hour** (plan of record; signature-tier tickets, two-role payroll at £40.8k = labour 34%, in band). That is achievable only if late-night conversion is strong (the 3am exit is the engine; the box closes with it) and the average ticket holds ~£8.90 late / £6.80+ day. The VAT-capped £88k scenario on the 39h roster = £45/staff-hour but runs labour at 39% of revenue (docs/11 §1), above the sector band. If the club-exit observation walk (docs/07) shows weaker conversion, cut daytime hours further, not the nights.
+£120k/yr on the 45h roster = **£53 per staff-hour** (plan of record; signature-tier tickets, two-role payroll at £41,061 = labour 34.2%, in band). That is achievable only if late-night conversion is strong (the 3am exit is the engine; the box closes with it) and the average ticket holds ~£8.90 late / £6.80+ day. The VAT-capped £88k scenario on the 39h roster = £45/staff-hour but runs labour at 42.9% of revenue (docs/11 §1), above the sector band. If the club-exit observation walk (docs/07) shows weaker conversion, cut daytime hours further, not the nights.

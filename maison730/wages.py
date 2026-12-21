@@ -8,8 +8,10 @@ Method notes:
     all; an annualised calculation would wrongly charge it).
   * Holiday pay accrues at 12.07% (rolled-up, irregular-hours workers,
     WTR reg 15B(3)(b)). Requires genuinely variable contracts.
-  * Holiday pay IS pay: pensionable and NI-able when paid.
-  * Employer NI: 15% above £96/wk; 0% for under-21s.
+  * Holiday pay IS pay: pensionable and NI-able when paid, so the NI
+    base is base + holiday.
+  * Employer NI: 15% above £96/wk; under-21s pay 0% only up to the Upper
+    Secondary Threshold (£50,270/yr), so the exemption is capped, not assumed.
   * Pension: auto-enrolment triggers above £10,000/yr; employer pays
     min 3% of qualifying earnings (£6,240-£50,270 band).
   * Employment Allowance: modelled at scenario level (standalone vs
@@ -48,10 +50,11 @@ def weekly_components(
     base_week = base_hourly * hours_per_week
     holiday_week = base_week * u.holiday_factor
 
+    ni_base_week = base_week + holiday_week  # holiday pay is NI-able when paid
     if under_21:
-        ni_week = 0.0
+        ni_week = u.ni_rate * max(0.0, ni_base_week - u.ni_ust_year / 52.0)
     else:
-        ni_week = u.ni_rate * max(0.0, base_week - u.ni_secondary_weekly)
+        ni_week = u.ni_rate * max(0.0, ni_base_week - u.ni_secondary_weekly)
 
     pensionable_year = (base_week + holiday_week) * 52.0
     if pensionable_year > u.pension_trigger_year:
@@ -82,7 +85,7 @@ def loaded_hour(
     u: UK2026 = UK,
 ) -> LoadedHour:
     """Fully-loaded cost per worked hour for a role at this weekly
-    schedule. Load factor lands ~27% of base for a 45h/wk role."""
+    schedule. Load factor lands ~30% of base for a 45h/wk role (holiday pay is NI-able)."""
     c = weekly_components(base_hourly, hours_per_week, under_21=under_21, u=u)
     total_week = c["base_week"] + c["holiday_week"] + c["ni_week"] + c["pension_week"]
     return LoadedHour(

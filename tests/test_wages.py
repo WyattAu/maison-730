@@ -9,12 +9,12 @@ def test_loaded_at_15_pounds_45h():
     # Verified method: ~27% load on base -> ~£19.16/hr (plan claimed ~£19.00;
     # small delta = holiday pay is pensionable, per TPR).
     lh = loaded_hour(15.00, 45.0)
-    assert lh.total == pytest.approx(19.16, abs=0.03)
+    assert lh.total == pytest.approx(19.44, abs=0.03)
 
 
 def test_loaded_at_14_pounds_45h():
     lh = loaded_hour(14.00, 45.0)
-    assert lh.total == pytest.approx(17.86, abs=0.03)
+    assert lh.total == pytest.approx(18.11, abs=0.03)
 
 
 def test_ni_only_above_weekly_threshold():
@@ -44,6 +44,6 @@ def test_pension_capped_at_upper_band():
     assert lh.pension < lh.holiday  # sanity: pension < holiday accrual
 
 
-def test_load_factor_about_27pct():
+def test_load_factor_about_30pct():
     lh = loaded_hour(15.00, 45.0)
-    assert 1.25 < lh.total / 15.00 < 1.29  # ~27.8% load on base
+    assert 1.28 < lh.total / 15.00 < 1.32  # ~29.6% load on base (holiday pay is NI-able)

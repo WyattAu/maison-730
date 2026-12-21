@@ -25,7 +25,7 @@ Trims the low-£/hr daytime (Thu 4h, Fri day 5h, Sat day 6h, Sun 5h, prep 4h) an
 
 ### Seasonal overlay (winter trough is certain: docs/09 §5)
 
-The 45h roster is the **summer/standard** overlay. Nov–Feb (17 weeks) run the **winter roster (−4h daytime)**: Thu 11–15, Fri day 11–16, Sat day 10:30–17, Sun 10:30–16, late nights unchanged, prep 4h → **41h**. May–Sep add +2h evening Fri/Sat (daylight to 21:00+) → **43–45h**. Hours flex is the mechanism the Monte-Carlo tornado rewards (−10% hours ≈ +£3k at capped revenue); the labour-ratio fix comes from the signature tier (docs/04 §5), not from structural hour cuts.
+The 45h roster is the **summer/standard** overlay. Nov–Feb (17 weeks) run the **winter roster (−5h daytime)**: Thu 11–15, Fri day 11–16, Sat day 10:30–17, Sun 10:30–16, late nights unchanged, prep 4h → **40h**. May–Sep add +2h evening Fri/Sat (daylight to 21:00+) → **47h**. Hours flex is the mechanism the Monte-Carlo tornado rewards (−10% hours ≈ +£3k at capped revenue); the labour-ratio fix comes from the signature tier (docs/04 §5), not from structural hour cuts.
 
 ### Toastie Kitchin watch (first 90 days mandatory)
 
