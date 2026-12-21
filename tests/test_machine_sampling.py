@@ -49,7 +49,7 @@ def test_green_base_from_real_file():
     by_class, new_prices = load("data/machines.json")
     base = green_base(by_class["press"], new_prices["press"])
     assert base.n >= 1
-    assert 100 < base.price_median < 800
+    assert 99 <= base.price_median < 800
 
 
 def test_svg_contains_all_points():

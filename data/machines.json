@@ -63,6 +63,15 @@
         "source": "ebay.co.uk search 21 Dec 2026 (mobile sample)",
         "spec": "full",
         "title": "Modena Electric Sandwich Press flat & ribbed (pre-owned)"
+      },
+      {
+        "brand_tier": 2,
+        "condition": "new",
+        "klass": "press",
+        "price": 99.5,
+        "source": "ebay.co.uk sorted-by-price 21 Dec 2026 (mobile)",
+        "spec": "full",
+        "title": "Generic commercial panini press grooved top/smooth bottom (new)"
       }
     ],
     "new_prices": {
@@ -71,7 +80,7 @@
     },
     "sample_notes": {
       "dispenser": "2 verified listings (Adexa new, Gumtree used); 18 missing",
-      "press": "5 verified listings (eBay + Lincat dealer); eBay blocks desktop automation, mobile sampling works but is slow: 15 missing"
+      "press": "6 verified listings (eBay incl. generic/niche brands + Lincat dealer); 14 missing vs target, mobile sampling continues"
     },
     "target_per_class": 20
   },
