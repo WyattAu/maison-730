@@ -60,8 +60,9 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/16-data-room-index.md` | question-by-question map for landlord, licensing, accountant, investor; reconciliation statement |
 | `docs/17-roadmap.md` | 4 dated phases, Gate 0 → first trade, with exit criteria per phase |
 | `docs/18-data-pipeline.md` | OSINT stack assessment, data sources, collect → estate.data → calibrated Monte Carlo → EVPI pipeline |
+| `docs/19-surfaces-map.md` | 9 evidence-surface classes (macro, micro, competitor finances, property, demand, labour, digital, capital, risk) with access and status |
 | `data/observations.example.json` | the observations format (estate.data envelope) the calibration reads |
-| `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `calibration`, `cli` |
+| `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `calibration`, `demand_shape`, `cli` |
 | `tests/` | pytest suite locking every headline figure |
 
 ## Deep analysis (Dec 2026: second pass)
