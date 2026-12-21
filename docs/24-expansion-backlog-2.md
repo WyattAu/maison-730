@@ -39,7 +39,7 @@
 | 74 | Fire risk assessment before opening | OPEN | P1 |
 | 75 | Lone-working policy | DONE (draft): docs/05 - check-in, panic alarm, close-early trigger, cash and CCTV discipline; pending legal/insurance review | P1 |
 | 76 | GDPR pack (ICO, CCTV, POS notice) | OPEN | P1 |
-| 77 | Emergency continuity runbook | OPEN | P1 |
+| 77 | Emergency continuity runbook | DONE (draft): docs/05 - event, detect, action, close authority, incident log | P1 |
 | 78 | Trademark search + UKIPO application | OPEN | P1 |
 | 79 | Domain and social handle lock-up | OPEN | P2 |
 | 80 | Pest control contract | OPEN | P2 |

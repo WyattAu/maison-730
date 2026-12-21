@@ -120,3 +120,19 @@ One staffer closing a glass-fronted box at 03:00 on Great Western Road is the re
 The economics are already in the plan: the senior-crew role owns the late nights (docs/04), so the policy is a condition of the roster, not an extra hire. The insurance broker must see this policy before binding (lone working changes the terms), and the licensing pre-app script should mention it.
 
 Open upgrades: a written risk assessment signed by both staff, an alarm-service quote, and a reviewed policy replacing this draft.
+
+## Continuity: what closes the box (one page, keep a printed copy on site)
+
+| Event | Detect | Immediate action | May close? |
+|---|---|---|---|
+| Power loss | lights dead | switch off the dispenser safely; check the trip and meter; call the landlord, then the electrician | **yes** |
+| Water loss | no tap water | stop hot drinks; bottled water only if hand-washing stays possible | **yes** |
+| Press failure | cold plates | fall back to kettle + whisk classic chaud; take croques off with a written notice; spare press is phase 2 (docs/17) | no, if chaud and retail work |
+| Dispenser failure | clog or no heat | classic fallback (the machines table above) | no |
+| Fridge failure | temperature alarm | ice the milk, emergency supplier order, discard anything above 8°C per FSA guidance | partial |
+| Staff no-show | 15 min before open | Lead Keyholder covers or shortens the hours; **never open a late night solo** (lone-working policy) | shorten |
+| Alarm failure | weekly test | close early on late nights | **yes** on late nights |
+| Aggression or medical emergency | incident | the close-early trigger; call 999 first when needed | **yes**, no reprisal |
+| Licence-risk condition (capacity, noise, hours slip) | observation | stop the queue, close past the granted hour | **yes** |
+
+Contacts: landlord (docs/12), electrician, insurance broker, and the senior-crew contact list live in the staff folder; keys are held by named people only. Every closure gets one line in the incident log (time, cause, action, who decided), and any closure over a day is a risk-register update.
