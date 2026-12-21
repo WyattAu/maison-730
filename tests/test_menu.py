@@ -38,3 +38,21 @@ def test_water_and_baklava_are_zero_rated():
     by_name = {s.name: s for s in MENU}
     assert by_name["Chilled Canned Water (still/sparkling)"].vat is VatClass.ZERO
     assert by_name["Pistachio Baklava Duo (2 pcs)"].vat is VatClass.ZERO
+
+
+def test_throughput_ranking_invariants():
+    """At a queue the box earns per staff-minute: retail dominates, V60
+    destroys throughput. This drives attach order and late-menu rules."""
+    from maison730.menu import THROUGHPUT_SECONDS, gp_per_minute
+
+    assert set(THROUGHPUT_SECONDS) == {s.name for s in MENU}  # every SKU timed
+
+    by_name = {s.name: gp_per_minute(s) for s in MENU}
+    assert by_name["Botanics Gift Tin (3-bar/dipped bites)"] == max(by_name.values())
+    assert by_name["Single-Origin V60 (day only)"] == min(by_name.values())
+    # the classic chaud out-earns the croque per minute (20s vs 45s)
+    assert by_name["No. 730 Chocolat Chaud (55% dark-milk)"] > by_name["Croque Monsieur"]
+    # retail/impulse: every one beats every hot food item
+    retail = [v for k, v in by_name.items() if "Baklava" in k or "Bar" in k or "Tin" in k]
+    food = [v for k, v in by_name.items() if "Croque" in k or "Brioche" in k]
+    assert min(retail) > max(food)

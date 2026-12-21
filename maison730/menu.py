@@ -82,6 +82,30 @@ LATE_MENU_SKUS: tuple[str, ...] = (
     "Chilled Canned Water (still/sparkling)",
 )
 
+# ASSUMED staff-seconds per serve (A: upgrade = time-and-motion in the pilot).
+# At a queue, an SKU competes for staff-seconds, not shelf space - the
+# throughput ranking drives attach order and late-night menu discipline.
+THROUGHPUT_SECONDS: dict[str, int] = {
+    "No. 730 Chocolat Chaud (55% dark-milk)": 20,
+    "No. 730 Signature Chaud (torched mallow + pistachio)": 35,
+    "70% Single-Origin Dark (dairy-free/oat)": 22,
+    "Single-Origin V60 (day only)": 180,
+    "Chilled Canned Water (still/sparkling)": 5,
+    "Batch-Brew Filter (morning)": 15,
+    "Freedom Bakery Almond Croissant (morning)": 8,
+    "Truffle Alpine Croque": 45,
+    "Croque Monsieur": 45,
+    "Warm Dark Choc & Pistachio Brioche Melt": 40,
+    "Pistachio Baklava Duo (2 pcs)": 10,
+    "Single-Origin Tasting Bar (80g)": 10,
+    "Botanics Gift Tin (3-bar/dipped bites)": 20,
+}
+
+
+def gp_per_minute(sku: SKU) -> float:
+    """Gross profit per staff-minute of service time."""
+    return (sku.price - sku.cogs) / (THROUGHPUT_SECONDS[sku.name] / 60)
+
 
 def sku_margin(sku: SKU) -> float:
     """Gross-margin fraction of a single SKU."""

@@ -57,3 +57,28 @@ Keep croques/baklava/tins; Dispenser #1 → chilled silky iced chocolate over cl
 ## Packaging & finish
 
 Matte parchment V-fold sleeves for croques (no drippy cheese on coats), compostable double-wall deep-green/cream cups + matte black sip lids, flaky Maldon pinch on croque & brioche (<£0.02, reads £15 luxury).
+
+## Throughput economics (at a queue, seconds are the scarce resource)
+
+Gross profit per staff-minute, computed by `menu.gp_per_minute` (prepare times ASSUMED, upgrade = time-and-motion during the pilot; test-locked ranking):
+
+| £/min | GP £ | Seconds | Item |
+|---:|---:|---:|---|
+| 32.4 | 10.80 | 20 | Botanics Gift Tin |
+| 24.6 | 4.10 | 10 | Tasting Bar |
+| 24.6 | 2.05 | 5 | Canned Water |
+| 20.4 | 3.40 | 10 | Baklava Duo |
+| 18.8 | 2.50 | 8 | Morning croissant |
+| 11.9 | 3.98 | 20 | Classic Chaud |
+| 11.6 | 4.25 | 22 | 70% Dark |
+| 9.6 | 2.40 | 15 | Batch Brew |
+| 9.4 | 7.05 | 45 | Truffle Croque |
+| 9.0 | 5.24 | 35 | Signature Chaud |
+| 8.6 | 6.45 | 45 | Croque Monsieur |
+| 7.9 | 5.25 | 40 | Brioche Melt |
+| 1.4 | 4.32 | 180 | V60 |
+
+Three operating rules follow, and they are now invariants in tests:
+1. **Retail and impulse sit at the payment point**, not on a shelf behind: every retail item out-earns every hot food item per staff-minute (min retail > max food). Attach discipline is the throughput engine, and it is also the highest-margin revenue (37-40% COGS items still earn most per minute because they are 10-second serves).
+2. **V60 stays a daytime slow item forever**: £1.4/min is a tenth of the average serve; at a queue it destroys throughput despite 86% GP. Never after dark.
+3. **At peak, classic Chaud (20s) before Signature (35s)**: the signature is an evening/day ritual, not a rush item. The late-night express menu already enforces this.
