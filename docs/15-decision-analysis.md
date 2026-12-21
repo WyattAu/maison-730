@@ -65,3 +65,29 @@ Trigger: any catchment competitor trading premium food after 23:00 (docs/10 week
 ### D8: Equipment failure on a trading night
 
 Trigger: press failure. Options: second press from contingency (~£400 used, pre-sourced) vs close the hot line and trade chocolate-only for the night. Default: swap to spare; decision memo filed only if the failure repeats (then: supplier review).
+
+## 4. D2 quantified: the licence as a probability distribution
+
+`maison730/licence.py` models the licence outcome as a distribution over grant levels, values each with the model (03:00 reproduces the plan of record exactly, test-locked), and computes the expected value. The probabilities are a planning estimate (A-13; upgrade = the pre-application meeting).
+
+| Outcome | P (prior) | EBITDA |
+|---|---:|---:|
+| Refused / no late trade | 10% | £1,377 |
+| Midnight | 12% | £4,223 |
+| 01:00 | 10% | £8,540 |
+| 02:00 | 23% | £12,883 |
+| 03:00 | 45% | £16,963 |
+
+**E[EBITDA] = £12,095, sd £5,567.** Note the midnight outcome is £4.2k, not the £1.4k floor: clipping late hours also cuts wages. The floor applies only to refusal.
+
+**Maximising P(03:00):** five levers, each an action in docs/07, shift the prior to P(03:00) = 62% (capped), lifting E[EBITDA] to **£14,183 (+£2,088)**:
+
+| Lever | ΔP (A) |
+|---|---:|
+| Pre-app meeting settles the officer position before applying | +6pts |
+| Zero-fryer / no-alcohol / no-music profile in the application | +5pts |
+| Managed-queue + litter plan agreed with the ward councillor | +4pts |
+| Heritage-stewardship framing (HES reuse guidance cited) | +2pts |
+| Apply with the Butter Box vacancy visible, not a contested tenancy | +1pt |
+
+The pre-app meeting is the biggest single lever and also the measurement that replaces every A-marked probability above with the officer's actual position.
