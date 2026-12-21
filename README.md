@@ -46,7 +46,7 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/02-market-and-dayparts.md` | demographics (~57.2k residents), 5 foot-flow engines, daypart map |
 | `docs/03-menu-and-unit-economics.md` | 11 SKUs + VAT classes (incl. Signature Chaud), blended COGS 26.2–27.2%, combos, summer pivot |
 | `docs/04-financial-model.md` | wage loading (NI/pension/holiday), VAT strategies, itemised overheads, full scenario table, decision matrix |
-| `docs/05-operations.md` | policy-compliant rosters (45h/39h + seasonal overlay), Thursday prep SOP, late-night protocol, exit triggers, equipment list |
+| `docs/05-operations.md` | policy-compliant rosters (45h/39h + seasonal overlay), Thursday prep SOP, late-night protocol, exit triggers, equipment list. Expansion rungs (morning, 7-day) staffed per docs/02 ladder |
 | `docs/06-compliance.md` | LHC licence, listed building consent, VAT, Natasha's Law PPDS trap, halal/rennet, CCTV |
 | `docs/07-diligence-checklist.md` | 4 gates (availability → licence → lease/LBC → tax) + pre-trade checklist + primary sources |
 | `docs/08-decision-record.md` | what the audit changed, what survived, refinements ranked by £/yr |
@@ -77,7 +77,7 @@ This repo now carries a full evidence layer beyond the corrected P&L:
 ## Status
 
 - [x] Plan refinement + audit (docs/08)
-- [x] Model + tests (38 tests, CI on every push)
+- [x] Model + tests (40 tests, CI on every push)
 - [x] Deep analysis: Monte Carlo, competitor OSINT, site/demand, benchmarks (docs/09–11)
 - [x] **Plan of record defined**: R-signature-120k, signature-tier launch pricing, seasonal rosters, licensing ladder, exit triggers
 - [x] **Evidence register** (docs/13): every number VERIFIED / DERIVED / ASSUMED-with-measurement; no figure enters a decision unclassified

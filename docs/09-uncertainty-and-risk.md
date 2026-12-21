@@ -17,6 +17,10 @@ Sampling: demand shock (downside-skewed triangular ±28% on revenue, correlated 
 | R-cap-88k-ea | £8,709 | −£8,167 | £9,795 | £20,109 | **14%** | 23% | −£16,901 | £25,728 |
 | R-reprice-115k | £14,557 | −£5,328 | £15,911 | £28,343 | **9%** | 54% | −£15,898 | £35,060 |
 | **R-signature-120k (plan of record, two-role payroll)** | **£12,245** | **−£6,109** | **£13,515** | **£25,241** | **11%** | **43%** | −£16,115 | £31,589 |
+| R-morning-pilot (Thu–Sun mornings) | £10,223 | −£8,714 | £11,411 | £24,698 | 16% | 26% | −£19,586 | £31,749 |
+| R-morning-7day (open 7 days) | £8,247 | −£11,298 | £9,365 | £23,996 | 22% | 19% | −£22,689 | £31,655 |
+| R-monwed-full (7 days + Mon–Wed full day) | £7,463 | −£14,142 | £8,638 | £25,579 | 27% | 15% | −£26,772 | £34,322 |
+| R-midnight-clip (licence floor) | −£1,974 | −£12,744 | −£1,357 | £6,541 | 59% | 0% | −£19,400 | £11,157 |
 | C-surgical-26pct | £2,518 | −£12,220 | £3,187 | £15,102 | **36%** | 5% | −£20,504 | £21,785 |
 
 Read this as the honest answer to "what is this business worth":
@@ -36,6 +40,10 @@ Read this as the honest answer to "what is this business worth":
 | R-cap-88k-ea | £68,682 | 22.0% |
 | R-signature-120k | £90,255 | 24.8% |
 | R-reprice-115k | £84,177 | 26.8% |
+| R-morning-pilot | £107,945 | 20.0% |
+| R-morning-7day | £122,846 | 16.4% |
+| R-monwed-full | £145,993 | 14.1% |
+| R-midnight-clip | £60,166 | 3.3% |
 
 Day-only is structurally loss-making at £60.6k: it needs £64.7k and the demand ceiling (see §5) says even that is doubtful. The capped+EA scenario has the deepest safety cushion per pound of revenue; reprice has the highest ceiling.
 
