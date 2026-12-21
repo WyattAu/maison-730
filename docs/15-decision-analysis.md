@@ -91,3 +91,25 @@ Trigger: press failure. Options: second press from contingency (~£400 used, pre
 | Apply with the Butter Box vacancy visible, not a contested tenancy | +1pt |
 
 The pre-app meeting is the biggest single lever and also the measurement that replaces every A-marked probability above with the officer's actual position.
+
+## 5. The decision database
+
+Every decision above (plus the pricing and machine calls) is a row in `data/decisions.seed.json`, loaded into `data/decisions.db` by `python -m maison730.decision_db init` and queried with `report` (largest absolute EBITDA impact first). Each row: id, title, status (decided / pending / gate / rejected / exogenous), EBITDA impact, EV delta where a distribution exists, the probability statement, a V/D/A confidence marker, and the evidence pointer. The register rule applies: a decision without a marker and an evidence pointer cannot be stored (schema CHECK + tests).
+
+Current top of the report:
+
+| ID | Status | EBITDA | EV delta | Confidence |
+|---|---|---:|---:|---|
+| D13 vegetarian claim at retail cheese price | rejected unless wholesale <£20/kg | −£19,310 | n/a | D |
+| D1 lease the box | pending (availability A-11) | +£16,963 | n/a | A |
+| D3 launch priced for VAT | decided | +£16,963 | +£4,838 | D |
+| D2 licence to 03:00 | pending (pre-app) | +£12,095 | +£2,088 | A |
+| D5 Employment Allowance | gate: tax opinion | +£1,384 | n/a | A |
+| D11 chaud +£0.50 | gate: month-1 A/B | +£897 (at e=-0.8) | +£1,082 range | A |
+| D4 morning pilot | gate: 15 orders/day | −£1,529 at conservative demand | n/a | D |
+| D9 seven-day mornings | gate: 16 orders/day Mon–Wed | −£3,075 at conservative demand | n/a | D |
+| D12 baklava price cut | rejected | −£1,343 | n/a | D |
+| D10 used press purchase | decided | n/a (CapEx) | n/a | A |
+| D14 aggregator entry | exogenous trigger | n/a | n/a | A |
+
+The two rows worth staring at: **D13 is the largest single number in the suite** (the veg claim decision is worth 19k/yr), and **D1/D2 are each worth more than the entire fit-out budget annually** but rest on A-level evidence doors (the lease reply and the pre-app meeting).

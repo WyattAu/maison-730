@@ -1,0 +1,93 @@
+"""Decision database: every decision quantified, queryable, auditable.
+
+Each decision row carries its status (decided / pending / gated / rejected /
+exogenous), the EBITDA impact computed by the model, the EV delta where a
+probability distribution exists, the probability statement, and the
+evidence pointer. Regenerable from data/decisions.seed.json (estate.data);
+decisions.db is git-ignored.
+
+Usage:
+    python -m maison730.decision_db report   # sorted by EBITDA impact
+"""
+
+from __future__ import annotations
+
+import json
+import sqlite3
+import sys
+from pathlib import Path
+
+KIND = "maison730.decisions"
+DB_PATH = Path("data/decisions.db")
+SEED_PATH = Path("data/decisions.seed.json")
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS decisions (
+    id TEXT PRIMARY KEY,
+    title TEXT NOT NULL,
+    status TEXT NOT NULL,
+    ebitda_impact REAL,
+    ev_impact REAL,
+    probability TEXT NOT NULL,
+    confidence TEXT NOT NULL CHECK (confidence IN ('V','D','A')),
+    evidence TEXT NOT NULL,
+    note TEXT
+);
+"""
+
+
+def connect(path: str | Path = DB_PATH) -> sqlite3.Connection:
+    conn = sqlite3.connect(str(path))
+    conn.executescript(SCHEMA)
+    return conn
+
+
+def load_seed(conn: sqlite3.Connection, seed_path: str | Path = SEED_PATH) -> int:
+    raw = json.loads(Path(seed_path).read_text())
+    if raw.get("fmt") != "estate.data" or raw.get("kind") != KIND:
+        raise ValueError(f"not a {KIND} estate.data file: {seed_path}")
+    n = 0
+    for d in raw["data"]["decisions"]:
+        conn.execute(
+            "INSERT INTO decisions (id, title, status, ebitda_impact, ev_impact, probability, confidence, evidence, note) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) "
+            "ON CONFLICT(id) DO UPDATE SET title=excluded.title, status=excluded.status, "
+            "ebitda_impact=excluded.ebitda_impact, ev_impact=excluded.ev_impact, "
+            "probability=excluded.probability, confidence=excluded.confidence, "
+            "evidence=excluded.evidence, note=excluded.note",
+            (d["id"], d["title"], d["status"], d.get("ebitda_impact"), d.get("ev_impact"),
+             d["probability"], d["confidence"], d["evidence"], d.get("note")),
+        )
+        n += 1
+    conn.commit()
+    return n
+
+
+def report(conn: sqlite3.Connection) -> list[tuple]:
+    """Every decision, largest EBITDA impact first (NULLs last)."""
+    return conn.execute(
+        "SELECT id, status, ebitda_impact, ev_impact, probability, confidence, title "
+        "FROM decisions ORDER BY ebitda_impact IS NULL, ABS(COALESCE(ebitda_impact, 0)) DESC"
+    ).fetchall()
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = argv if argv is not None else sys.argv[1:]
+    cmd = args[0] if args else "report"
+    conn = connect()
+    if cmd == "init":
+        print(load_seed(conn), "decisions loaded")
+    elif cmd == "report":
+        for i, st, e, ev, pr, cf, ti in report(conn):
+            imp = "n/a" if e is None else f"{e:+9,.0f}"
+            evs = "" if ev is None else f"  EV {ev:+,.0f}"
+            print(f"  {i:>3} {st:<28} EBITDA {imp}{evs}  [{cf}]  {ti[:44]}")
+            print(f"        P: {pr}")
+    else:
+        print(__doc__, file=sys.stderr)
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

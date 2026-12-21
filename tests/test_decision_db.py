@@ -1,0 +1,42 @@
+"""Decision database invariants (docs/15)."""
+
+import pytest
+
+from maison730.decision_db import connect, load_seed, report
+
+
+@pytest.fixture()
+def db(tmp_path):
+    conn = connect(tmp_path / "d.db")
+    load_seed(conn)
+    yield conn
+    conn.close()
+
+
+def test_all_decisions_load(db):
+    assert db.execute("SELECT COUNT(*) FROM decisions").fetchone()[0] == 11
+
+
+def test_every_decision_is_evidence_marked(db):
+    rows = db.execute("SELECT id, confidence, probability, evidence FROM decisions").fetchall()
+    for i, conf, prob, ev in rows:
+        assert conf in ("V", "D", "A"), i
+        assert prob, i
+        assert ev, i
+
+
+def test_report_orders_by_absolute_impact(db):
+    rows = report(db)
+    vals = [abs(r[2]) for r in rows if r[2] is not None]
+    assert vals == sorted(vals, reverse=True)
+
+
+def test_reload_is_idempotent(db):
+    before = db.execute("SELECT COUNT(*) FROM decisions").fetchone()[0]
+    load_seed(db)
+    assert db.execute("SELECT COUNT(*) FROM decisions").fetchone()[0] == before
+
+
+def test_the_rejected_claim_is_the_biggest_negative(db):
+    worst = min(r[2] for r in report(db) if r[2] is not None)
+    assert worst == pytest.approx(-19_310, abs=5)

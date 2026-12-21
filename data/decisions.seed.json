@@ -1,0 +1,132 @@
+{
+  "data": {
+    "decisions": [
+      {
+        "confidence": "A",
+        "ebitda_impact": 16963.284623166663,
+        "ev_impact": null,
+        "evidence": "docs/12 reply; docs/13 V-22",
+        "id": "D1",
+        "note": "project only exists if the box is leasable",
+        "probability": "availability unconfirmed (A-11)",
+        "status": "pending",
+        "title": "Lease the box when available"
+      },
+      {
+        "confidence": "A",
+        "ebitda_impact": 12095.054548846249,
+        "ev_impact": 2087.738351003045,
+        "evidence": "docs/15 \u00a74; licence.py",
+        "id": "D2",
+        "note": "pre-app meeting is the measurement",
+        "probability": "P(03:00)=45% prior, 62% after levers",
+        "status": "pending",
+        "title": "Late-hours licence: apply for 03:00"
+      },
+      {
+        "confidence": "D",
+        "ebitda_impact": 16963.284623166663,
+        "ev_impact": 4837.70834920832,
+        "evidence": "docs/04 \u00a72; scenarios.py",
+        "id": "D3",
+        "note": "vs absorbing: +4.8k/yr at same hours",
+        "probability": "P(loss)=11%",
+        "status": "decided",
+        "title": "Launch priced for VAT (signature tier)"
+      },
+      {
+        "confidence": "D",
+        "ebitda_impact": -1528.5535679999975,
+        "ev_impact": null,
+        "evidence": "docs/02; docs/09 \u00a74",
+        "id": "D4",
+        "note": "4-week counted pilot; revert if <10/day",
+        "probability": "upside +4.7k if >=20/day; -1.5k at conservative",
+        "status": "gate:15 orders/day",
+        "title": "Morning pilot (07:30 Thu-Sat, 08:00 Sun)"
+      },
+      {
+        "confidence": "A",
+        "ebitda_impact": 1383.5099999999984,
+        "ev_impact": null,
+        "evidence": "docs/15 D5",
+        "id": "D5",
+        "note": "zero cost to check",
+        "probability": "depends on connected-companies opinion",
+        "status": "gate:tax opinion",
+        "title": "Claim Employment Allowance (if standalone)"
+      },
+      {
+        "confidence": "D",
+        "ebitda_impact": -3075.42408764583,
+        "ev_impact": null,
+        "evidence": "docs/02 ladder",
+        "id": "D9",
+        "note": "rung 2",
+        "probability": "needs ~16/day on Mon-Wed mornings",
+        "status": "gate:16 orders/day Mon-Wed",
+        "title": "Expand to 7-day mornings"
+      },
+      {
+        "confidence": "A",
+        "ebitda_impact": null,
+        "ev_impact": null,
+        "evidence": "docs/22 machines",
+        "id": "D10",
+        "note": "green-quadrant base (n=1): buy at ~\u00a3100 median EV 0.88, condition new, brand tier 2-2",
+        "probability": "green base n=1",
+        "status": "decided",
+        "title": "Buy used twin press"
+      },
+      {
+        "confidence": "A",
+        "ebitda_impact": 897.1458333333371,
+        "ev_impact": 2975.6432291666665,
+        "evidence": "docs/03 elasticity",
+        "id": "D11",
+        "note": "+\u00a3897 at e=-0.8; +\u00a31,979 at e=-0.4",
+        "probability": "break-even e=-1.13",
+        "status": "gate:A/B month 1",
+        "title": "Raise classic chaud +\u00a30.50"
+      },
+      {
+        "confidence": "D",
+        "ebitda_impact": -1343.2000000000016,
+        "ev_impact": null,
+        "evidence": "docs/03 elasticity",
+        "id": "D12",
+        "note": "loses at every plausible elasticity; improve portion instead",
+        "probability": "break-even e=-1.86 (implausible)",
+        "status": "rejected",
+        "title": "Cut baklava price"
+      },
+      {
+        "confidence": "D",
+        "ebitda_impact": -19309.714285714286,
+        "ev_impact": null,
+        "evidence": "docs/22 cheese",
+        "id": "D13",
+        "note": "-\u00a319k/yr at \u00a359.75/kg; -\u00a31.9k at \u00a320/kg",
+        "probability": "wholesale quote pending",
+        "status": "rejected, unless wholesale <\u00a320/kg",
+        "title": "Vegetarian/halal croque claim at retail cheese price"
+      },
+      {
+        "confidence": "A",
+        "ebitda_impact": null,
+        "ev_impact": null,
+        "evidence": "docs/15 D6",
+        "id": "D14",
+        "note": "30% commission needs +43% markup",
+        "probability": "only if revenue <80% plan",
+        "status": "exogenous trigger",
+        "title": "Aggregator (delivery apps) entry"
+      }
+    ],
+    "plan_ebitda": 16963.284623166663
+  },
+  "fmt": "estate.data",
+  "kind": "maison730.decisions",
+  "updated_at": "2026-12-21T00:00:00Z",
+  "ver": 1
+}

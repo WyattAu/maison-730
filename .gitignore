@@ -7,3 +7,4 @@ build/
 dist/
 .DS_Store
 data/suppliers.db
+data/decisions.db
