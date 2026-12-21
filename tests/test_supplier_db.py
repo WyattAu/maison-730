@@ -64,10 +64,11 @@ def test_cheapest_is_per_category(db):
 
 
 def test_sample_sizes_reported(db):
-    samples = dict(db.execute(
-        "SELECT s.name, MAX(sc.sample) FROM scores sc "
-        "JOIN suppliers s ON s.id = sc.supplier_id GROUP BY s.name"
-    ).fetchall())
+    samples = dict(
+        db.execute(
+            "SELECT s.name, MAX(sc.sample) FROM scores sc JOIN suppliers s ON s.id = sc.supplier_id GROUP BY s.name"
+        ).fetchall()
+    )
     assert samples["Brakes"] >= 2  # multiple quotes aggregated across categories
 
 

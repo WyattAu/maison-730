@@ -35,11 +35,11 @@ class VatStrategy(str, Enum):
     REPRICE = "reprice"
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True, slots=True)
 class VatParams:
     strategy: VatStrategy
-    reprice_factor: float = 1.20      # REPRICE: multiplier on VATable prices (÷5/6)
-    demand_haircut: float = 0.08      # REPRICE: assumed volume loss on VATable items
+    reprice_factor: float = 1.20  # REPRICE: multiplier on VATable prices (÷5/6)
+    demand_haircut: float = 0.08  # REPRICE: assumed volume loss on VATable items
     cogs_vatable_share: float = 0.65  # share of COGS carrying reclaimable input VAT
     overhead_vatable_share: float = 0.40  # share of FIXED overheads with reclaimable input VAT
     # (rent is VAT-exempt; card fees are exempt; utilities/goods partially reclaimable)
@@ -72,6 +72,5 @@ def net_vat_cost(
         return 0.0
     rate = u.vat_rate / (1 + u.vat_rate)  # 1/6, gross-inclusive
     out = eff_revenue * vatable_revenue_share() * rate
-    inp = (cogs_amount * params.cogs_vatable_share
-           + fixed_overheads * params.overhead_vatable_share) * rate
+    inp = (cogs_amount * params.cogs_vatable_share + fixed_overheads * params.overhead_vatable_share) * rate
     return out - inp

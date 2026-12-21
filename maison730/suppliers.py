@@ -21,12 +21,12 @@ from dataclasses import dataclass, field
 class Quote:
     supplier: str
     category: str
-    unit_cost: float              # £ per unit/kg/can
-    quality: float                # 0-5, spec/sensory quality
-    reliability: float            # 0-1, fill rate / service level
-    min_order_value: float        # £ locked per order
+    unit_cost: float  # £ per unit/kg/can
+    quality: float  # 0-5, spec/sensory quality
+    reliability: float  # 0-1, fill rate / service level
+    min_order_value: float  # £ locked per order
     lead_days: int
-    evidence: str = "A"           # V | D | A (docs/13)
+    evidence: str = "A"  # V | D | A (docs/13)
     url: str = ""
 
     def validate(self) -> None:
@@ -66,17 +66,12 @@ def ev_score(
     q.validate()
     ref_cost = reference_cost or q.unit_cost
     ref_mo = reference_mo or max(q.min_order_value, 1.0)
-    price_score = ref_cost / q.unit_cost                       # 1.0 at reference
+    price_score = ref_cost / q.unit_cost  # 1.0 at reference
     qual_score = q.quality / 5.0
     rel_score = q.reliability
-    cap_score = ref_mo / max(q.min_order_value, 1.0)           # small MOQ wins
+    cap_score = ref_mo / max(q.min_order_value, 1.0)  # small MOQ wins
     w = weights
-    return (
-        w.price * price_score
-        + w.quality * qual_score
-        + w.reliability * rel_score
-        + w.capital * cap_score
-    )
+    return w.price * price_score + w.quality * qual_score + w.reliability * rel_score + w.capital * cap_score
 
 
 def rank(quotes: list[Quote], weights: Weights = DEFAULT_WEIGHTS) -> list[tuple[Quote, float]]:
@@ -85,9 +80,6 @@ def rank(quotes: list[Quote], weights: Weights = DEFAULT_WEIGHTS) -> list[tuple[
         return []
     ref_cost = min(q.unit_cost for q in quotes)
     ref_mo = min(q.min_order_value for q in quotes)
-    scored = [
-        (q, ev_score(q, reference_cost=ref_cost, reference_mo=ref_mo, weights=weights))
-        for q in quotes
-    ]
+    scored = [(q, ev_score(q, reference_cost=ref_cost, reference_mo=ref_mo, weights=weights)) for q in quotes]
     scored.sort(key=lambda t: (-t[1], t[0].supplier))
     return scored

@@ -35,9 +35,11 @@ def test_every_priced_sku_has_a_market_band():
     """A SKU without a comparable band is a pricing guess: forbidden."""
     priced = {s.name for s in MENU}
     assert set(SKU_COMPARABLE) <= priced  # no band for a non-existent SKU
-    unmapped = {n for n in priced if n not in SKU_COMPARABLE
-                and "Tasting Bar" not in n and "Gift Tin" not in n
-                and "Water" not in n}
+    unmapped = {
+        n
+        for n in priced
+        if n not in SKU_COMPARABLE and "Tasting Bar" not in n and "Gift Tin" not in n and "Water" not in n
+    }
     assert not unmapped, f"priced SKUs without market anchors: {unmapped}"
 
 
@@ -54,7 +56,7 @@ def test_price_positions_are_bounded_and_ordered(db):
 def test_known_positions(db):
     # market-anchored (not raw) pricing: these positions are the evidence
     chaud = price_position(db, "No. 730 Chocolat Chaud (55% dark-milk)", 4.80)
-    assert chaud["percentile"] == 0.0     # cheaper than every comparable
+    assert chaud["percentile"] == 0.0  # cheaper than every comparable
     sig = price_position(db, "No. 730 Signature Chaud (torched mallow + pistachio)", 6.50)
     assert 0.4 <= sig["percentile"] <= 0.8
     croque = price_position(db, "Truffle Alpine Croque", 9.00)

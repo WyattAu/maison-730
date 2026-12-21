@@ -29,6 +29,7 @@ KIND = "maison730.observations"
 @dataclass(frozen=True)
 class DaypartObs:
     """Observed orders for one daypart across samples (nights/days)."""
+
     name: str
     counts: tuple[int, ...]
     hours_per_sample: float
@@ -74,8 +75,9 @@ class ObservationSet:
                     avg_ticket=float(spec["avg_ticket"]),
                 )
             )
-        return cls(dayparts=tuple(sorted(parts, key=lambda d: d.name)),
-                   trading_weeks=int(data.get("trading_weeks", 50)))
+        return cls(
+            dayparts=tuple(sorted(parts, key=lambda d: d.name)), trading_weeks=int(data.get("trading_weeks", 50))
+        )
 
     @classmethod
     def load(cls, path: str | Path) -> "ObservationSet":
@@ -86,12 +88,18 @@ class ObservationSet:
 
     def save(self, path: str | Path, updated_at: str) -> None:
         payload = {
-            "fmt": "estate.data", "ver": 1, "kind": KIND, "updated_at": updated_at,
+            "fmt": "estate.data",
+            "ver": 1,
+            "kind": KIND,
+            "updated_at": updated_at,
             "data": {
                 "trading_weeks": self.trading_weeks,
                 "dayparts": {
-                    d.name: {"counts": list(d.counts), "hours_per_sample": d.hours_per_sample,
-                             "avg_ticket": d.avg_ticket}
+                    d.name: {
+                        "counts": list(d.counts),
+                        "hours_per_sample": d.hours_per_sample,
+                        "avg_ticket": d.avg_ticket,
+                    }
                     for d in self.dayparts
                 },
             },
@@ -122,9 +130,9 @@ def weekly_revenue(obs: ObservationSet) -> Estimate:
     for d in obs.dayparts:
         m = d.mean_per_sample * d.avg_ticket
         mean += m
-        var += d.var_of_mean * d.avg_ticket ** 2
+        var += d.var_of_mean * d.avg_ticket**2
     mean *= obs.trading_weeks
-    var *= obs.trading_weeks ** 2
+    var *= obs.trading_weeks**2
     return Estimate(mean=mean, sd=math.sqrt(var))
 
 
@@ -160,7 +168,7 @@ def information_requirements(obs: ObservationSet, target_cv: float = 0.15) -> di
         if d.n and contrib_mean > 0:
             # current cv^2 contribution vs target share: solve n such that
             # total cv^2 <= target^2, attributing the gap proportionally
-            current_var = est.sd ** 2
+            current_var = est.sd**2
             target_var = (target_cv * est.mean) ** 2
             if current_var > target_var:
                 scale = target_var / current_var
@@ -171,6 +179,7 @@ def information_requirements(obs: ObservationSet, target_cv: float = 0.15) -> di
 
 
 # ---- EVPI: what is perfect information worth to the proceed/walk call?
+
 
 def evpi(ebitdas: list[float]) -> float:
     """Expected value of perfect information for the proceed/walk decision.

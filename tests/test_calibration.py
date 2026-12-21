@@ -15,8 +15,8 @@ from maison730.calibration import (
     revenue_multiplier,
     weekly_revenue,
 )
-from maison730.scenarios import SCENARIOS
 from maison730.montecarlo import simulate
+from maison730.scenarios import SCENARIOS
 
 EXAMPLE = "data/observations.example.json"
 
@@ -62,8 +62,8 @@ def test_multiplier_mean_near_one_when_observations_match_base():
 def test_lognormal_params_reproduce_moments():
     est = Estimate(mean=1.0, sd=0.2)
     mu, sigma = lognormal_params(est)
-    m = math.exp(mu + sigma ** 2 / 2)
-    var = (math.exp(sigma ** 2) - 1) * math.exp(2 * mu + sigma ** 2)
+    m = math.exp(mu + sigma**2 / 2)
+    var = (math.exp(sigma**2) - 1) * math.exp(2 * mu + sigma**2)
     assert m == pytest.approx(1.0, rel=1e-6)
     assert math.sqrt(var) == pytest.approx(0.2, rel=1e-6)
 
@@ -82,7 +82,7 @@ def test_simulate_calibrated_is_reproducible_and_tighter():
 
 def test_evpi_properties():
     assert evpi([]) == 0.0
-    assert evpi([5.0, 10.0, 15.0]) == 0.0          # always positive: no info value
+    assert evpi([5.0, 10.0, 15.0]) == 0.0  # always positive: no info value
     mixed = [-10.0, -5.0, 20.0, 30.0]
     mean = sum(mixed) / 4
     exp_info = sum(max(x, 0) for x in mixed) / 4

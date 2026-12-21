@@ -7,7 +7,7 @@ together.
 
 import pytest
 
-from maison730.pnl import NO_BONUS, TIERED_LEAD_BONUS, Scenario, BonusScheme, compute
+from maison730.pnl import NO_BONUS, TIERED_LEAD_BONUS, BonusScheme, Scenario, compute
 from maison730.roster import ROSTER_CAPPED, ROSTER_FULL, staff_hours
 from maison730.scenarios import SCENARIOS, run_all
 from maison730.vat import VatParams, VatStrategy
@@ -21,7 +21,7 @@ def test_roster_hours():
 
 
 def test_bonus_scheme_tiers():
-    assert TIERED_LEAD_BONUS.amount(10_000) == pytest.approx(500)   # 5% band
+    assert TIERED_LEAD_BONUS.amount(10_000) == pytest.approx(500)  # 5% band
     assert TIERED_LEAD_BONUS.amount(20_000) == pytest.approx(750 + 600)
     assert TIERED_LEAD_BONUS.with_ni(20_000) == pytest.approx((750 + 600) * 1.15)
     assert NO_BONUS.amount(50_000) == 0.0
@@ -30,18 +30,18 @@ def test_bonus_scheme_tiers():
 
 def test_original_models_reproduce():
     r = compute(SCENARIOS["A-day-only"])
-    assert r.ebitda == pytest.approx(-2_787, abs=5)     # was "-£1,580" pre-VAT/overheads
+    assert r.ebitda == pytest.approx(-2_787, abs=5)  # was "-£1,580" pre-VAT/overheads
 
     r = compute(SCENARIOS["B-full-four-day"])
-    assert r.ebitda == pytest.approx(-1_343, abs=5)     # was "+£7,070"
+    assert r.ebitda == pytest.approx(-1_343, abs=5)  # was "+£7,070"
 
     r = compute(SCENARIOS["C-surgical-30pct"])
-    assert r.wages == pytest.approx(43_121, abs=5)      # 45h roster, £19.16 loaded
-    assert r.ebitda == pytest.approx(3_120, abs=5)      # was "+£14,125"
+    assert r.wages == pytest.approx(43_121, abs=5)  # 45h roster, £19.16 loaded
+    assert r.ebitda == pytest.approx(3_120, abs=5)  # was "+£14,125"
 
     r = compute(SCENARIOS["C-surgical-26pct"])
     assert r.gross_profit == pytest.approx(77_885, abs=1)
-    assert r.ebitda == pytest.approx(6_874, abs=5)      # was "+£18,335" without VAT
+    assert r.ebitda == pytest.approx(6_874, abs=5)  # was "+£18,335" without VAT
 
 
 def test_morning_pilot_is_not_free_money():
@@ -55,6 +55,7 @@ def test_morning_pilot_is_not_free_money():
 
     # Marginal break-even revenue ~£17.7k/yr = ~15 orders/day at a £6 ticket.
     from maison730.feasibility import break_even
+
     be_pilot = break_even(SCENARIOS["R-morning-pilot"])
     be_core = break_even(SCENARIOS["R-signature-120k"])
     delta_rev = be_pilot - be_core
@@ -69,7 +70,7 @@ def test_daily_19h_proposition_refuted():
     assert d.weekly_hours == pytest.approx(192.5)
     assert d.wages == pytest.approx(179_779, abs=100)
     assert d.ebitda == pytest.approx(-103_623, abs=200)
-    assert d.wages > d.revenue            # wage bill exceeds revenue outright
+    assert d.wages > d.revenue  # wage bill exceeds revenue outright
     assert d.rtc_pct < 0
 
 
@@ -83,6 +84,7 @@ def test_seven_day_expansion_ladder():
     assert mfull.ebitda == pytest.approx(13_803, abs=5)
     # Marginal break-even revenue vs plan of record (docs/13 D-ids)
     from maison730.feasibility import break_even
+
     base = break_even(SCENARIOS["R-signature-120k"])
     assert break_even(SCENARIOS["R-morning-7day"]) - base == pytest.approx(32_590, abs=60)
     assert break_even(SCENARIOS["R-monwed-full"]) - base == pytest.approx(55_738, abs=60)
@@ -114,7 +116,7 @@ def test_stress_and_year_two():
 
     y2 = compute(SCENARIOS["R-cap-88k-ea-y2"])
     y1 = compute(SCENARIOS["R-cap-88k-ea"])
-    assert y2.wages > y1.wages          # Apr-2027 NLW drag is real
+    assert y2.wages > y1.wages  # Apr-2027 NLW drag is real
     assert 1_000 < (y1.ebitda - y2.ebitda) < 2_500
 
 
@@ -136,9 +138,14 @@ def test_no_unregistered_scenario_breaks_the_threshold():
 
 def test_vat_warning_fires():
     bad = Scenario(
-        name="bad", description="x", revenue=115_000, cogs_pct=0.26,
-        base_hourly=15.0, hours=45.0,
-        vat=VatParams(strategy=VatStrategy.NONE), bonus=NO_BONUS,
+        name="bad",
+        description="x",
+        revenue=115_000,
+        cogs_pct=0.26,
+        base_hourly=15.0,
+        hours=45.0,
+        vat=VatParams(strategy=VatStrategy.NONE),
+        bonus=NO_BONUS,
     )
     r = compute(bad)
     assert r.warnings, "unregistered scenario above £90k must warn"

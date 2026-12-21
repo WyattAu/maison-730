@@ -19,7 +19,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-
 from .montecarlo import draw_ebitdas
 from .pnl import Scenario
 
@@ -27,10 +26,10 @@ from .pnl import Scenario
 @dataclass(frozen=True)
 class CashFlowModel:
     hold_years: int = 5
-    exit_multiple: float = 2.5       # A: EV/EBITDA for a micro-food business
-    discount_rate: float = 0.12      # A: cost of capital (equity, micro-venture)
-    tax_rate: float = 0.19          # UK corporation tax, small profits rate
-    ebitda_growth: float = 0.02      # A: sector-wage offset growth
+    exit_multiple: float = 2.5  # A: EV/EBITDA for a micro-food business
+    discount_rate: float = 0.12  # A: cost of capital (equity, micro-venture)
+    tax_rate: float = 0.19  # UK corporation tax, small profits rate
+    ebitda_growth: float = 0.02  # A: sector-wage offset growth
 
 
 @dataclass(frozen=True)
@@ -83,8 +82,9 @@ def value(ebitda_year1: float, capex: float, cf: CashFlowModel = CashFlowModel()
         # A permanently loss-making year has no root: the equity is a
         # total loss, IRR -100%. Keep irr() itself strict for direct callers.
         r = -1.0
-    return Valuation(irr=r, moic=moic(flows), npv=npv(flows, cf.discount_rate),
-                     exit_value=cf.exit_multiple * ebitda_year1)
+    return Valuation(
+        irr=r, moic=moic(flows), npv=npv(flows, cf.discount_rate), exit_value=cf.exit_multiple * ebitda_year1
+    )
 
 
 @dataclass(frozen=True)
@@ -100,9 +100,13 @@ class ExpectedValue:
 
     def as_row(self) -> list[str]:
         return [
-            f"{self.e_irr:.0%}", f"{self.median_irr:.0%}", f"{self.p5_irr:.0%}",
-            f"{self.p95_irr:.0%}", f"{self.p_irr_negative:.0%}",
-            f"{self.p_moic_below_1:.0%}", f"{self.p_irr_below_hurdle:.0%}",
+            f"{self.e_irr:.0%}",
+            f"{self.median_irr:.0%}",
+            f"{self.p5_irr:.0%}",
+            f"{self.p95_irr:.0%}",
+            f"{self.p_irr_negative:.0%}",
+            f"{self.p_moic_below_1:.0%}",
+            f"{self.p_irr_below_hurdle:.0%}",
         ]
 
 

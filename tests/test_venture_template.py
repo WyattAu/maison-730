@@ -16,9 +16,7 @@ def _scaffold(dest: Path, venture: str = "Test Venture") -> list[Path]:
         import new_venture
     finally:
         sys.path.pop(0)
-    return new_venture.scaffold(
-        venture, dest, owner="Wyatt", template_commit="abc1234", today="2026-12-21"
-    )
+    return new_venture.scaffold(venture, dest, owner="Wyatt", template_commit="abc1234", today="2026-12-21")
 
 
 def test_scaffold_writes_the_suite(tmp_path):
@@ -53,7 +51,8 @@ def test_generated_docs_pass_the_register_gate(tmp_path):
     _scaffold(tmp_path / "v")
     res = subprocess.run(
         [sys.executable, str(LINT), "--strict", str(tmp_path / "v" / "docs"), str(tmp_path / "v" / "README.md")],
-        capture_output=True, text=True,
+        capture_output=True,
+        text=True,
     )
     assert res.returncode == 0, res.stdout + res.stderr
 
@@ -70,13 +69,17 @@ def test_starter_gate_fails_on_unclassified_params(tmp_path):
     """The template's own test must fail while a parameter lacks a marker."""
     _scaffold(tmp_path / "v")
     params = tmp_path / "v" / "model" / "params.py"
-    params.write_text(params.read_text().replace(
-        "startup_cost: float = 0.0        # A: upgrade = supplier quotes",
-        "startup_cost: float = 0.0",
-    ))
+    params.write_text(
+        params.read_text().replace(
+            "startup_cost: float = 0.0        # A: upgrade = supplier quotes",
+            "startup_cost: float = 0.0",
+        )
+    )
     res = subprocess.run(
         [sys.executable, "-m", "pytest", "-q", "tests/test_params.py"],
-        cwd=tmp_path / "v", capture_output=True, text=True,
+        cwd=tmp_path / "v",
+        capture_output=True,
+        text=True,
     )
     assert res.returncode != 0
     assert "unclassified parameters" in res.stdout

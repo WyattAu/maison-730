@@ -30,10 +30,16 @@ MODEL_ROOT = Path(__file__).resolve().parent.parent / "maison730"
 BUNDLED: dict[str, tuple[str, list[tuple[str, str]]]] = {
     "model/decision_db.py": ("decision_db.py", []),
     "model/demand_shape.py": ("demand_shape.py", []),
-    "model/valuation.py": ("valuation.py", [
-        ("from .montecarlo import draw_ebitdas", "from model.montecarlo import draw_ebitdas  # TODO: wire your Monte Carlo"),
-        ("from .pnl import Scenario", "from model.pnl import Scenario  # TODO: wire your P&L"),
-    ]),
+    "model/valuation.py": (
+        "valuation.py",
+        [
+            (
+                "from .montecarlo import draw_ebitdas",
+                "from model.montecarlo import draw_ebitdas  # TODO: wire your Monte Carlo",
+            ),
+            ("from .pnl import Scenario", "from model.pnl import Scenario  # TODO: wire your P&L"),
+        ],
+    ),
 }
 
 TEMPLATES: dict[str, str] = {
@@ -298,8 +304,7 @@ def render(venture: str, template_commit: str, owner: str, today: str) -> dict[s
     return out
 
 
-def scaffold(venture: str, dest: Path, *, owner: str, template_commit: str,
-             today: str | None = None) -> list[Path]:
+def scaffold(venture: str, dest: Path, *, owner: str, template_commit: str, today: str | None = None) -> list[Path]:
     if dest.exists() and any(dest.iterdir()):
         raise FileExistsError(f"{dest} exists and is not empty")
     today = today or dt.date.today().isoformat()

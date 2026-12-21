@@ -36,13 +36,13 @@ WEIGHTS = {"value": 0.40, "condition": 0.30, "brand": 0.20, "spec": 0.10}
 
 @dataclass(frozen=True)
 class Listing:
-    klass: str                 # "press" | "dispenser" | ...
+    klass: str  # "press" | "dispenser" | ...
     title: str
     price: float
-    condition: str             # key of CONDITION
-    brand_tier: int            # 1-5
-    spec: str                  # key of SPEC
-    source: str = ""           # url
+    condition: str  # key of CONDITION
+    brand_tier: int  # 1-5
+    spec: str  # key of SPEC
+    source: str = ""  # url
 
     def validate(self) -> None:
         if self.condition not in CONDITION:
@@ -91,10 +91,7 @@ def green_quadrant(listings: list[Listing], new_price: float) -> list[Listing]:
     if g:
         return g
     pts = scatter_points(listings, new_price)
-    frontier = [
-        l for p, e, l in pts
-        if not any(p2 <= p and e2 >= e and (p2 < p or e2 > e) for p2, e2, _ in pts)
-    ]
+    frontier = [l for p, e, l in pts if not any(p2 <= p and e2 >= e and (p2 < p or e2 > e) for p2, e2, _ in pts)]
     return frontier
 
 
@@ -108,9 +105,11 @@ class GreenBase:
 
     def brief(self) -> str:
         cond = ", ".join(sorted(set(self.conditions)))
-        return (f"green-quadrant base (n={self.n}): buy at ~£{self.price_median:,.0f} "
-                f"median EV {self.ev_median:.2f}, condition {cond}, brand tier "
-                f"{min(self.brands, default=0)}-{max(self.brands, default=0)}")
+        return (
+            f"green-quadrant base (n={self.n}): buy at ~£{self.price_median:,.0f} "
+            f"median EV {self.ev_median:.2f}, condition {cond}, brand tier "
+            f"{min(self.brands, default=0)}-{max(self.brands, default=0)}"
+        )
 
 
 def green_base(listings: list[Listing], new_price: float) -> GreenBase:
@@ -121,8 +120,7 @@ def green_base(listings: list[Listing], new_price: float) -> GreenBase:
     evs = sorted(ev(l, new_price) for l in g)
     n = len(g)
     med = lambda xs: xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
-    return GreenBase(n, med(prices), med(evs),
-                     tuple(l.brand_tier for l in g), tuple(l.condition for l in g))
+    return GreenBase(n, med(prices), med(evs), tuple(l.brand_tier for l in g), tuple(l.condition for l in g))
 
 
 def svg_scatter(listings: list[Listing], new_price: float, title: str = "Machines: EV vs price") -> str:
@@ -138,7 +136,7 @@ def svg_scatter(listings: list[Listing], new_price: float, title: str = "Machine
     gq_w, gq_h = px(pc) - px(0), py(ec) - py(max_e)
     dots = "\n".join(
         f'<circle cx="{px(p):.1f}" cy="{py(e):.1f}" r="5">'
-        f'<title>{html.escape(l.title)} - £{p:,.0f} - EV {e:.2f} ({l.condition})</title></circle>'
+        f"<title>{html.escape(l.title)} - £{p:,.0f} - EV {e:.2f} ({l.condition})</title></circle>"
         for p, e, l in pts
     )
     ticks = "\n".join(
@@ -168,7 +166,8 @@ def load(path: str | Path) -> tuple[dict[str, list[Listing]], dict[str, float]]:
     data = raw["data"]
     by_class: dict[str, list[Listing]] = {}
     for m in data["machines"]:
-        by_class.setdefault(m["klass"], []).append(Listing(**{k: m[k] for k in (
-            "klass", "title", "price", "condition", "brand_tier", "spec", "source")}))
+        by_class.setdefault(m["klass"], []).append(
+            Listing(**{k: m[k] for k in ("klass", "title", "price", "condition", "brand_tier", "spec", "source")})
+        )
     new_prices = data["new_prices"]
     return by_class, new_prices

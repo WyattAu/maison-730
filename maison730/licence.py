@@ -41,10 +41,10 @@ OUTCOME_PROBABILITIES: dict[str, float] = {
     "03:00": 0.45,
 }
 
-LATE_REVENUE_SHARE = 0.44   # of plan-of-record weekly revenue (docs/02 daypart split)
+LATE_REVENUE_SHARE = 0.44  # of plan-of-record weekly revenue (docs/02 daypart split)
 PLAN_REVENUE = 120_000.0
-PLAN_LATE_HOURS = 3.75     # 23:15 -> 03:00
-PLAN_EBITDA = 16_963.0     # R-signature-120k (test-locked)
+PLAN_LATE_HOURS = 3.75  # 23:15 -> 03:00
+PLAN_EBITDA = 16_963.0  # R-signature-120k (test-locked)
 
 
 def scenario_for(late_hours: float) -> Scenario:
@@ -62,13 +62,21 @@ def scenario_for(late_hours: float) -> Scenario:
     return Scenario(
         name=f"licence-late-{late_hours:04.2f}",
         description=f"plan of record with {late_hours:.2f} late hours per night",
-        revenue=rev, cogs_pct=0.26, base_hourly=BASE_HOURLY,
-        vat=VAT_ABSORB, bonus=TIERED_LEAD_BONUS, roles=roles,
+        revenue=rev,
+        cogs_pct=0.26,
+        base_hourly=BASE_HOURLY,
+        vat=VAT_ABSORB,
+        bonus=TIERED_LEAD_BONUS,
+        roles=roles,
     )
 
 
 OUTCOME_HOURS: dict[str, float | None] = {
-    "refuse": None, "00:00": 0.75, "01:00": 1.75, "02:00": 2.75, "03:00": 3.75,
+    "refuse": None,
+    "00:00": 0.75,
+    "01:00": 1.75,
+    "02:00": 2.75,
+    "03:00": 3.75,
 }
 
 
@@ -81,8 +89,7 @@ class LicenceEV:
     p_positive: float
 
     def as_row(self) -> list[str]:
-        return [f"{k} p={v:.0%} £{self.ebitda_by_outcome[k]:,.0f}"
-                for k, v in self.probabilities.items()]
+        return [f"{k} p={v:.0%} £{self.ebitda_by_outcome[k]:,.0f}" for k, v in self.probabilities.items()]
 
 
 def outcome_ebitda() -> dict[str, float]:
@@ -102,9 +109,13 @@ def licence_ev(probs: dict[str, float] | None = None) -> LicenceEV:
     e = outcome_ebitda()
     mean = sum(p[k] * e[k] for k in p)
     var = sum(p[k] * (e[k] - mean) ** 2 for k in p)
-    return LicenceEV(probabilities=dict(p), ebitda_by_outcome=e,
-                     expected_ebitda=mean, var_ebitda=var,
-                     p_positive=sum(v for k, v in p.items() if e[k] > 0))
+    return LicenceEV(
+        probabilities=dict(p),
+        ebitda_by_outcome=e,
+        expected_ebitda=mean,
+        var_ebitda=var,
+        p_positive=sum(v for k, v in p.items() if e[k] > 0),
+    )
 
 
 # Levers that shift probability mass toward 03:00 (A-marked deltas; each

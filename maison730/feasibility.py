@@ -8,7 +8,7 @@ Validation: tests/break_even via bisection against pnl.compute().
 
 from __future__ import annotations
 
-from dataclasses import replace, dataclass
+from dataclasses import dataclass, replace
 
 from .constants import UK, UK2026
 from .menu import vatable_revenue_share
@@ -62,7 +62,7 @@ DAYPART_SPLIT = {"day": 0.44, "evening": 0.12, "late": 0.44}
 AVG_TICKET = {"day": 6.80, "evening": 8.50, "late": 9.50}
 NIGHTS_PER_WEEK = 2
 TRADING_DAYS_PER_WEEK = 4
-QUEUE_CAP_PER_HOUR = 50      # 40-60/hr band, mid-point
+QUEUE_CAP_PER_HOUR = 50  # 40-60/hr band, mid-point
 
 
 @dataclass(frozen=True)
@@ -71,8 +71,8 @@ class OrderDemand:
     orders_per_daypart: dict[str, float]
     orders_per_late_night: float
     orders_per_trading_day: float
-    orders_per_open_late_hour: float   # across 2 late nights, 3.75h each
-    vs_queue_cap: float                # peak-hour orders / queue cap
+    orders_per_open_late_hour: float  # across 2 late nights, 3.75h each
+    vs_queue_cap: float  # peak-hour orders / queue cap
 
     def as_row(self) -> list[str]:
         return [
@@ -111,8 +111,8 @@ def orders_for(annual_revenue: float, u: UK2026 = UK) -> OrderDemand:
 
 
 # ---- capture rates --------------------------------------------------
-ONE_MOR_EGRESS = 525        # club cap + bar spillover estimate
-SUBWAY_DAILY = 5_000        # Hillhead subway boardings/day
+ONE_MOR_EGRESS = 525  # club cap + bar spillover estimate
+SUBWAY_DAILY = 5_000  # Hillhead subway boardings/day
 
 
 def capture_rates(od: OrderDemand) -> dict[str, float]:

@@ -22,10 +22,10 @@ class VatClass(str, Enum):
 @dataclass(frozen=True)
 class SKU:
     name: str
-    price: float          # £, VAT-inclusive as displayed
-    cogs: float           # £ per unit at target portioning
+    price: float  # £, VAT-inclusive as displayed
+    cogs: float  # £ per unit at target portioning
     vat: VatClass
-    category: str         # drinks | food | retail
+    category: str  # drinks | food | retail
 
 
 MENU: tuple[SKU, ...] = (
@@ -53,11 +53,11 @@ MODIFIERS: tuple[dict, ...] = (
 
 # Revenue mix used for blended-COGS and VAT split. Shares sum to 1.0.
 REVENUE_MIX: dict[str, float] = {
-    "drinks_vat_std": 0.24,   # hot chocolate, dark, V60 (standard-rated)
-    "drinks_water": 0.06,     # canned water (zero-rated)
-    "food_hot": 0.40,         # croques + brioche melt (all standard-rated)
-    "retail_choc": 0.18,      # tasting bars + gift tins (standard-rated)
-    "baklava": 0.12,          # baklava duo (zero-rated, assumed)
+    "drinks_vat_std": 0.24,  # hot chocolate, dark, V60 (standard-rated)
+    "drinks_water": 0.06,  # canned water (zero-rated)
+    "food_hot": 0.40,  # croques + brioche melt (all standard-rated)
+    "retail_choc": 0.18,  # tasting bars + gift tins (standard-rated)
+    "baklava": 0.12,  # baklava duo (zero-rated, assumed)
 }
 
 # Real-world buffer on top of the theoretical blend: spoilage, staff
@@ -70,7 +70,11 @@ WASTE_BUFFER_TGTG = 0.015
 COMBOS: tuple[dict, ...] = (
     {"name": "The Botanics Pause (day)", "items": "hot drink + baklava duo", "price": 8.80},
     {"name": "Botanics Pause + gift bar", "items": "as above + tasting bar", "price": 10.00},
-    {"name": "After-Hours Trio (Fri/Sat late)", "items": "truffle croque + chocolat chaud + matte water", "price": 13.50},
+    {
+        "name": "After-Hours Trio (Fri/Sat late)",
+        "items": "truffle croque + chocolat chaud + matte water",
+        "price": 13.50,
+    },
 )
 
 # Late-night express menu is intentionally 2 items + water: croque
@@ -140,8 +144,4 @@ def blended_cogs(with_waste: bool = False, tgtg: bool = False) -> float:
 
 def vatable_revenue_share() -> float:
     """Share of gross revenue that is standard-rated (VATable)."""
-    return sum(
-        share
-        for key, share in REVENUE_MIX.items()
-        if key in ("drinks_vat_std", "food_hot", "retail_choc")
-    )
+    return sum(share for key, share in REVENUE_MIX.items() if key in ("drinks_vat_std", "food_hot", "retail_choc"))

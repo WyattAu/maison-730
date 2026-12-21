@@ -30,7 +30,7 @@ from .calibration import Estimate, lognormal_params
 from .pnl import Scenario, compute
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True, slots=True)
 class MCResult:
     scenario: str
     draws: int
@@ -41,20 +41,26 @@ class MCResult:
     p50: float
     p75: float
     p95: float
-    p_loss: float          # P(EBITDA < 0)
-    p_over_15k: float      # P(EBITDA > £15k)
+    p_loss: float  # P(EBITDA < 0)
+    p_over_15k: float  # P(EBITDA > £15k)
     worst: float
     best: float
-    evpi: float = 0.0      # value of perfect information, proceed/walk call
+    evpi: float = 0.0  # value of perfect information, proceed/walk call
 
     def as_row(self) -> list[str]:
         def gbp(x: float) -> str:
             return f"£{x:,.0f}"
+
         return [
             self.scenario,
-            gbp(self.mean), gbp(self.p5), gbp(self.p50), gbp(self.p95),
-            f"{self.p_loss:.0%}", f"{self.p_over_15k:.0%}",
-            gbp(self.worst), gbp(self.best),
+            gbp(self.mean),
+            gbp(self.p5),
+            gbp(self.p50),
+            gbp(self.p95),
+            f"{self.p_loss:.0%}",
+            f"{self.p_over_15k:.0%}",
+            gbp(self.worst),
+            gbp(self.best),
         ]
 
 
@@ -71,7 +77,7 @@ def _sample(base: Scenario, rng: random.Random, rev_mult: Estimate | None = None
         if mult < 1:
             cogs += 0.012 * min(1.0, (1 - mult) * 3)  # waste on slow weeks
     else:
-        u = rng.triangular(-1.0, 0.8, 0.0)          # low, high, mode
+        u = rng.triangular(-1.0, 0.8, 0.0)  # low, high, mode
         rev = base.revenue * (1 + 0.28 * u)
         cogs = base.cogs_pct
         if u < 0:
@@ -81,18 +87,26 @@ def _sample(base: Scenario, rng: random.Random, rev_mult: Estimate | None = None
     oh = base.fixed_overheads * rng.triangular(0.92, 1.25, 1.0)
     wage_ix = base.wage_index
     if rng.random() < 0.25:
-        wage_ix *= 1.08                          # emergency-cover year
-    if rng.random() < 0.08:                      # licence loss branch
+        wage_ix *= 1.08  # emergency-cover year
+    if rng.random() < 0.08:  # licence loss branch
         if base.roles:
             roles = tuple(replace(r, hours=r.hours * 0.55) for r in base.roles)
             return replace(
-                base, revenue=rev * 0.42, cogs_pct=cogs,
-                fixed_overheads=oh, wage_index=wage_ix, roles=roles,
+                base,
+                revenue=rev * 0.42,
+                cogs_pct=cogs,
+                fixed_overheads=oh,
+                wage_index=wage_ix,
+                roles=roles,
             )
         return replace(
-            base, revenue=rev * 0.42, cogs_pct=cogs,
-            fixed_overheads=oh, wage_index=wage_ix,
-            hours=(base.weekly_hours() * 0.55), roster=(),
+            base,
+            revenue=rev * 0.42,
+            cogs_pct=cogs,
+            fixed_overheads=oh,
+            wage_index=wage_ix,
+            hours=(base.weekly_hours() * 0.55),
+            roster=(),
         )
     return replace(base, revenue=rev, cogs_pct=cogs, fixed_overheads=oh, wage_index=wage_ix)
 
@@ -130,12 +144,17 @@ def simulate(
     n_15 = sum(1 for e in ebitdas if e > 15_000)
     mean = sum(ebitdas) / draws
     from .calibration import evpi as _evpi
+
     return MCResult(
         scenario=base.name,
         draws=draws,
         seed=seed,
         mean=mean,
-        p5=pct(0.05), p25=pct(0.25), p50=pct(0.50), p75=pct(0.75), p95=pct(0.95),
+        p5=pct(0.05),
+        p25=pct(0.25),
+        p50=pct(0.50),
+        p75=pct(0.75),
+        p95=pct(0.95),
         p_loss=n_loss / draws,
         p_over_15k=n_15 / draws,
         worst=ebitdas[0],
@@ -155,7 +174,8 @@ def tornado(base: Scenario, *, draws: int = 4_000, seed: int = 730) -> list[tupl
         "overheads +10%": lambda s: replace(s, fixed_overheads=s.fixed_overheads * 1.10),
         "wages +8%": lambda s: replace(s, wage_index=s.wage_index * 1.08),
         "hours -10% (rota gaps)": lambda s: replace(
-            s, hours=(s.hours if s.hours is not None else s.weekly_hours()) * 0.90),
+            s, hours=(s.hours if s.hours is not None else s.weekly_hours()) * 0.90
+        ),
     }
     for name, shift in levers.items():
         shifted = simulate(shift(base), draws=draws, seed=seed)

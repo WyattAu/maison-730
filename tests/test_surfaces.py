@@ -9,7 +9,6 @@ from __future__ import annotations
 from maison730 import cli, decision_db, supplier_db
 from maison730.render import fmt_table
 
-
 # -- render -----------------------------------------------------------------
 
 

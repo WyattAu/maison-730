@@ -22,10 +22,10 @@ DEFAULT_ELASTICITIES: tuple[float, ...] = (0.0, -0.4, -0.8, -1.0, -1.5)
 @dataclass(frozen=True)
 class RepriceCase:
     name: str
-    sku_share: float          # share of revenue from the repriced group
-    price_change: float       # fraction, e.g. +0.104
-    cogs_pct: float           # COGS as fraction of that group's revenue
-    vatable: bool = True       # standard-rated output?
+    sku_share: float  # share of revenue from the repriced group
+    price_change: float  # fraction, e.g. +0.104
+    cogs_pct: float  # COGS as fraction of that group's revenue
+    vatable: bool = True  # standard-rated output?
     card_fee: float = 0.017
 
 
@@ -65,8 +65,9 @@ def breakeven_elasticity(base_revenue: float, case: RepriceCase) -> float:
     return (lo + hi) / 2
 
 
-def sensitivity_row(base_revenue: float, case: RepriceCase,
-                    elasticities: tuple[float, ...] = DEFAULT_ELASTICITIES) -> list[str]:
+def sensitivity_row(
+    base_revenue: float, case: RepriceCase, elasticities: tuple[float, ...] = DEFAULT_ELASTICITIES
+) -> list[str]:
     cells = [f"{case.name}"]
     for e in elasticities:
         cells.append(f"£{ebitda_delta(base_revenue, case, e):+,.0f}")
@@ -76,9 +77,9 @@ def sensitivity_row(base_revenue: float, case: RepriceCase,
 
 
 # The two live repricing questions from the market bands (docs/03):
-CHAUD_UP = RepriceCase("Classic chaud +£0.50 (to band median)", sku_share=0.30,
-                      price_change=0.50 / 4.80, cogs_pct=0.18)
-BAKLAVA_DOWN = RepriceCase("Baklava -£0.80 (from 100th pct)", sku_share=0.12,
-                          price_change=-0.80 / 4.80, cogs_pct=0.29, vatable=False)
+CHAUD_UP = RepriceCase("Classic chaud +£0.50 (to band median)", sku_share=0.30, price_change=0.50 / 4.80, cogs_pct=0.18)
+BAKLAVA_DOWN = RepriceCase(
+    "Baklava -£0.80 (from 100th pct)", sku_share=0.12, price_change=-0.80 / 4.80, cogs_pct=0.29, vatable=False
+)
 
 CASES: tuple[RepriceCase, ...] = (CHAUD_UP, BAKLAVA_DOWN)

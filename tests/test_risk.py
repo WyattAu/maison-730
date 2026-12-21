@@ -1,5 +1,7 @@
 """Monte Carlo + feasibility invariants."""
 
+from dataclasses import replace
+
 import pytest
 
 from maison730.feasibility import (
@@ -20,7 +22,7 @@ def _bisect_be(s, lo=20_000.0, hi=200_000.0):
     """Root-find revenue where EBITDA crosses zero (NO_BONUS handled inside)."""
     for _ in range(60):
         mid = (lo + hi) / 2
-        prof = compute(type(s)(**{**s.__dict__, "revenue": mid})).ebitda
+        prof = compute(replace(s, revenue=mid)).ebitda
         # keep bonus scheme as in scenario; at BE bonus ~= 0 anyway
         if prof > 0:
             hi = mid
@@ -39,9 +41,9 @@ def test_break_even_matches_bisection(name):
 
 def test_break_even_sanity():
     be = break_even(SCENARIOS["R-cap-88k-ea"])
-    assert 60_000 < be < 85_000          # under the £88k plan revenue
+    assert 60_000 < be < 85_000  # under the £88k plan revenue
     mos = margin_of_safety(SCENARIOS["R-cap-88k-ea"])
-    assert 0.10 < mos < 0.35             # 10-35% cushion
+    assert 0.10 < mos < 0.35  # 10-35% cushion
 
 
 def test_mc_reproducible():
@@ -53,9 +55,9 @@ def test_mc_reproducible():
 def test_mc_structure():
     r = simulate(SCENARIOS["R-cap-88k-ea"], draws=3_000, seed=730)
     assert r.p5 < r.p50 < r.p95
-    assert 0 <= r.p_loss < 0.5           # the base case should not be a coin-flip
-    assert r.p_loss > 0                  # but the left tail must be visible
-    assert r.worst < 0 < r.best          # both tails reachable
+    assert 0 <= r.p_loss < 0.5  # the base case should not be a coin-flip
+    assert r.p_loss > 0  # but the left tail must be visible
+    assert r.worst < 0 < r.best  # both tails reachable
 
 
 def test_mc_directional_stress():
@@ -69,16 +71,15 @@ def test_tornado_sorted_by_impact():
     assert len(t) == 5
     impacts = [abs(v) for _, v in t]
     assert impacts == sorted(impacts, reverse=True)
-    assert abs(t[0][1]) > 0              # something must matter
+    assert abs(t[0][1]) > 0  # something must matter
 
 
 def test_orders_math():
     od = orders_for(88_000)
     check = sum(od.orders_per_daypart.values())
     assert od.orders_per_week == pytest.approx(check, abs=1)
-    assert od.orders_per_late_night == pytest.approx(
-        od.orders_per_daypart["late"] / 2, abs=0.5)
-    assert od.vs_queue_cap < 1.0         # must be inside physical throughput
+    assert od.orders_per_late_night == pytest.approx(od.orders_per_daypart["late"] / 2, abs=0.5)
+    assert od.vs_queue_cap < 1.0  # must be inside physical throughput
 
 
 def test_order_split_sums():
@@ -96,6 +97,7 @@ def test_capture_rates_plausible():
 def test_monte_carlo_performance_budget():
     """C8: 10k draws on the plan of record under a 3s budget (CI-safe)."""
     import time
+
     t0 = time.perf_counter()
     simulate(SCENARIOS["R-signature-120k"], draws=10_000, seed=730)
     elapsed = time.perf_counter() - t0

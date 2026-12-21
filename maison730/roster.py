@@ -15,11 +15,11 @@ ROSTER_CAPPED — the VAT-capped variant (hold revenue under £90k):
 from dataclasses import dataclass
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True, slots=True)
 class Daypart:
     name: str
-    hours: float      # hours per shift
-    staff: int        # staff on this daypart
+    hours: float  # hours per shift
+    staff: int  # staff on this daypart
 
 
 ROSTER_FULL: tuple[Daypart, ...] = (

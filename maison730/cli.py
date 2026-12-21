@@ -12,8 +12,8 @@ import argparse
 import sys
 
 from .menu import MENU, MODIFIERS, blended_cogs, vatable_revenue_share
-from .render import fmt_table
 from .pnl import compute
+from .render import fmt_table
 from .scenarios import HEADER, SCENARIOS
 from .wages import loaded_hour
 
@@ -46,8 +46,13 @@ def economics_summary(markdown: bool) -> str:
 def menu_table(markdown: bool) -> str:
     header = ["SKU", "Price", "COGS", "GP%", "VAT"]
     rows = [
-        [s.name, f"£{s.price:.2f}", f"£{s.cogs:.2f}", f"{(s.price - s.cogs) / s.price:.0%}",
-         "20%" if s.vat.value == "standard" else "0%"]
+        [
+            s.name,
+            f"£{s.price:.2f}",
+            f"£{s.cogs:.2f}",
+            f"{(s.price - s.cogs) / s.price:.0%}",
+            "20%" if s.vat.value == "standard" else "0%",
+        ]
         for s in MENU
     ]
     return fmt_table(rows, header) if markdown else fmt_table(rows, header, markdown=False)
@@ -63,6 +68,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.emit_docs:
         from .docsgen import emit
+
         written = emit() or ["(no drift)"]
         print("\n".join(f"emitted {w}" for w in written))
         return 0
@@ -85,21 +91,33 @@ def main(argv: list[str] | None = None) -> int:
     if args.section in ("risk", "all"):
         print("## Break-even & margin of safety\n")
         from .feasibility import break_even, margin_of_safety
+
         rows = []
         for name, s in SCENARIOS.items():
             try:
                 rows.append([name, f"£{break_even(s):,.0f}", f"{margin_of_safety(s):+.1%}"])
             except ValueError:
                 rows.append([name, "unlawful", "—"])
-        print(fmt_table(rows, ["Scenario", "Break-even", "Margin of safety"]) if md else "\n".join(r.replace("|", "") for r in fmt_table(rows, ["Scenario", "Break-even", "Margin of safety"]).splitlines()))
+        print(
+            fmt_table(rows, ["Scenario", "Break-even", "Margin of safety"])
+            if md
+            else "\n".join(
+                r.replace("|", "") for r in fmt_table(rows, ["Scenario", "Break-even", "Margin of safety"]).splitlines()
+            )
+        )
         print("\n## Monte Carlo (10k draws, seed 730)\n")
         from .montecarlo import MC_HEADER, simulate
-        mrows = [simulate(s).as_row() for s in SCENARIOS.values()
-                 if s.name.startswith(("R-absorb", "R-cap-88k", "R-reprice", "R-signature", "R-midnight", "C-surgical-26"))]
+
+        mrows = [
+            simulate(s).as_row()
+            for s in SCENARIOS.values()
+            if s.name.startswith(("R-absorb", "R-cap-88k", "R-reprice", "R-signature", "R-midnight", "C-surgical-26"))
+        ]
         t = fmt_table(mrows, MC_HEADER)
         print(t if md else "\n".join(l.replace("|", "") for l in t.splitlines()))
         print("\n## Orders & capture (capped £88k)\n")
         from .feasibility import capture_rates, orders_for
+
         od = orders_for(88_000)
         caps = capture_rates(od)
         lines = [

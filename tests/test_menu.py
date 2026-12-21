@@ -30,8 +30,8 @@ def test_sku_gp_spots():
     by_name = {s.name: s for s in MENU}
     chaud = by_name["No. 730 Chocolat Chaud (55% dark-milk)"]
     tin = by_name["Botanics Gift Tin (3-bar/dipped bites)"]
-    assert abs(sku_margin(chaud) - 0.829) < 0.01   # 83%
-    assert abs(sku_margin(tin) - 0.60) < 0.005     # 60%
+    assert abs(sku_margin(chaud) - 0.829) < 0.01  # 83%
+    assert abs(sku_margin(tin) - 0.60) < 0.005  # 60%
 
 
 def test_water_and_baklava_are_zero_rated():

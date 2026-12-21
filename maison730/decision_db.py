@@ -55,8 +55,17 @@ def load_seed(conn: sqlite3.Connection, seed_path: str | Path = SEED_PATH) -> in
             "ebitda_impact=excluded.ebitda_impact, ev_impact=excluded.ev_impact, "
             "probability=excluded.probability, confidence=excluded.confidence, "
             "evidence=excluded.evidence, note=excluded.note",
-            (d["id"], d["title"], d["status"], d.get("ebitda_impact"), d.get("ev_impact"),
-             d["probability"], d["confidence"], d["evidence"], d.get("note")),
+            (
+                d["id"],
+                d["title"],
+                d["status"],
+                d.get("ebitda_impact"),
+                d.get("ev_impact"),
+                d["probability"],
+                d["confidence"],
+                d["evidence"],
+                d.get("note"),
+            ),
         )
         n += 1
     conn.commit()

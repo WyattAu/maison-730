@@ -26,24 +26,57 @@ HOURS = tuple(range(24))
 
 # Weekday subway boarding shape (relative weights). Peak 08-09 and 17-18.
 SUBWAY_WEEKDAY: dict[int, float] = {
-    6: 1.0, 7: 3.0, 8: 8.0, 9: 7.0, 10: 4.0, 11: 4.0, 12: 5.0, 13: 5.0,
-    14: 5.0, 15: 6.0, 16: 8.0, 17: 9.0, 18: 7.0, 19: 4.0, 20: 3.0,
-    21: 2.5, 22: 2.0, 23: 1.5,
+    6: 1.0,
+    7: 3.0,
+    8: 8.0,
+    9: 7.0,
+    10: 4.0,
+    11: 4.0,
+    12: 5.0,
+    13: 5.0,
+    14: 5.0,
+    15: 6.0,
+    16: 8.0,
+    17: 9.0,
+    18: 7.0,
+    19: 4.0,
+    20: 3.0,
+    21: 2.5,
+    22: 2.0,
+    23: 1.5,
 }
 # Sunday: service 10:00-18:12 only (V-9), flatter leisure shape.
 SUBWAY_SUNDAY: dict[int, float] = {
-    10: 2.0, 11: 4.0, 12: 5.0, 13: 5.0, 14: 4.0, 15: 4.0, 16: 4.0, 17: 3.0, 18: 2.0,
+    10: 2.0,
+    11: 4.0,
+    12: 5.0,
+    13: 5.0,
+    14: 4.0,
+    15: 4.0,
+    16: 4.0,
+    17: 3.0,
+    18: 2.0,
 }
 
-SUBWAY_DAILY = 5_000.0     # Hillhead entries/day (1.83M/yr, V-9)
-CLUB_CAPACITY = 550.0      # One Mor cap incl. bar spillover (V-11)
+SUBWAY_DAILY = 5_000.0  # Hillhead entries/day (1.83M/yr, V-9)
+CLUB_CAPACITY = 550.0  # One Mor cap incl. bar spillover (V-11)
 GARDENS_DAILY = 400_000 / 365
 CLUB_NIGHTS = ("Thu", "Fri", "Sat")
 
 # Monthly daylight hours (sunset hour, rough; V: timeanddate) for gating
 SUNSET_BY_MONTH = {
-    1: 16.5, 2: 17.5, 3: 18.5, 4: 20.5, 5: 21.5, 6: 22.0,
-    7: 22.0, 8: 21.0, 9: 19.5, 10: 18.5, 11: 16.5, 12: 15.75,
+    1: 16.5,
+    2: 17.5,
+    3: 18.5,
+    4: 20.5,
+    5: 21.5,
+    6: 22.0,
+    7: 22.0,
+    8: 21.0,
+    9: 19.5,
+    10: 18.5,
+    11: 16.5,
+    12: 15.75,
 }
 
 
@@ -71,8 +104,8 @@ def club_hourly(day: str = "Fri", capacity: float = CLUB_CAPACITY) -> dict[int, 
     for h in slots:
         out[h] += arrivals / len(slots)
     exits = capacity * 0.75
-    out[2] += exits * 0.25   # 02:45-03:00 inside hour 2
-    out[3] += exits * 0.75   # 03:00-03:15 inside hour 3
+    out[2] += exits * 0.25  # 02:45-03:00 inside hour 2
+    out[3] += exits * 0.75  # 03:00-03:15 inside hour 3
     return out
 
 

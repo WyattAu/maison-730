@@ -40,7 +40,7 @@ def test_cash_flow_shape():
 
 def test_value_of_the_plan_of_record():
     v = value(16_963, 7_200)
-    assert v.irr > 1.0          # the return on 7.2k for ~17k/yr is extraordinary
+    assert v.irr > 1.0  # the return on 7.2k for ~17k/yr is extraordinary
     assert v.moic > 5
     assert v.npv > 0
 

@@ -122,8 +122,17 @@ def load_seed(conn: sqlite3.Connection, seed_path: str | Path = SEED_PATH) -> di
         cur = conn.execute(
             "INSERT OR IGNORE INTO quotes (supplier_id, category, product, unit, unit_cost, moq, lead_days, evidence, source_url) "
             "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
-            (sid[0], q["category"], q["product"], q.get("unit"), q["unit_cost"], q.get("moq", 0),
-             q.get("lead_days", 0), q["evidence"], q.get("source_url")),
+            (
+                sid[0],
+                q["category"],
+                q["product"],
+                q.get("unit"),
+                q["unit_cost"],
+                q.get("moq", 0),
+                q.get("lead_days", 0),
+                q["evidence"],
+                q.get("source_url"),
+            ),
         )
         stats["quotes"] += cur.rowcount
     for c in data.get("considerations", []):
@@ -154,8 +163,14 @@ def load_seed(conn: sqlite3.Connection, seed_path: str | Path = SEED_PATH) -> di
 
 def score_all(conn: sqlite3.Connection, weights=DEFAULT_WEIGHTS) -> int:
     """Recompute EV per supplier per category from the stored quotes."""
-    w = json.dumps({"price": weights.price, "quality": weights.quality,
-                    "reliability": weights.reliability, "capital": weights.capital})
+    w = json.dumps(
+        {
+            "price": weights.price,
+            "quality": weights.quality,
+            "reliability": weights.reliability,
+            "capital": weights.capital,
+        }
+    )
     conn.execute("DELETE FROM scores")
     cats = [r[0] for r in conn.execute("SELECT DISTINCT category FROM quotes")]
     written = 0
@@ -163,7 +178,8 @@ def score_all(conn: sqlite3.Connection, weights=DEFAULT_WEIGHTS) -> int:
         quotes = []
         rows = conn.execute(
             "SELECT s.id, s.name, s.quality, s.reliability, q.unit_cost, q.moq, q.lead_days "
-            "FROM suppliers s JOIN quotes q ON q.supplier_id = s.id WHERE q.category = ?", (cat,)
+            "FROM suppliers s JOIN quotes q ON q.supplier_id = s.id WHERE q.category = ?",
+            (cat,),
         ).fetchall()
         for sid, name, qual, rel, cost, moq, lead in rows:
             quotes.append((sid, Quote(name, cat, cost, qual, rel, moq, lead)))
@@ -214,9 +230,12 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  {ev:.3f}  n={n}  £{cheapest:.2f}  {name}")
     elif cmd == "pricing":
         from .menu import MENU
+
         for r in pricing_report(conn, {s.name: s.price for s in MENU if s.name in SKU_COMPARABLE}):
-            print(f"  £{r['price']:>5.2f}  p{r['percentile']*100:>3.0f}  band £{r['min']:.2f}-£{r['max']:.2f} "
-                  f"(median £{r['median']:.2f}, n={r['n']})  {r['sku']}")
+            print(
+                f"  £{r['price']:>5.2f}  p{r['percentile'] * 100:>3.0f}  band £{r['min']:.2f}-£{r['max']:.2f} "
+                f"(median £{r['median']:.2f}, n={r['n']})  {r['sku']}"
+            )
     elif cmd == "queue":
         for cat, target, action in open_targets(conn):
             print(f"  [{cat}] {target}: {action}")

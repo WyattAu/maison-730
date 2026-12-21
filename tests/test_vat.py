@@ -39,6 +39,6 @@ def test_reprice_holds_net_receipts_at_zero_haircut():
     p = VatParams(strategy=VatStrategy.REPRICE, demand_haircut=0.0)
     # ÷5/6 on the VATable share restores the pre-VAT net exactly.
     eff = effective_revenue(100_000, p)
-    vatable_portion = 100_000 * 0.82 * 1.2   # the repriced slice
+    vatable_portion = 100_000 * 0.82 * 1.2  # the repriced slice
     out_vat = vatable_portion * (0.20 / 1.20)
     assert eff - out_vat == pytest.approx(100_000, rel=1e-6)

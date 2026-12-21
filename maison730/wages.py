@@ -55,10 +55,13 @@ def weekly_components(
 
     pensionable_year = (base_week + holiday_week) * 52.0
     if pensionable_year > u.pension_trigger_year:
-        qualifying_week = max(
-            0.0,
-            min(pensionable_year, u.pension_band_upper_year) - u.pension_band_lower_year,
-        ) / 52.0
+        qualifying_week = (
+            max(
+                0.0,
+                min(pensionable_year, u.pension_band_upper_year) - u.pension_band_lower_year,
+            )
+            / 52.0
+        )
         pension_week = u.pension_employer_min * qualifying_week
     else:
         pension_week = 0.0

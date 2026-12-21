@@ -12,6 +12,7 @@ Order of operations per scenario:
 """
 
 from dataclasses import dataclass, field
+from functools import lru_cache
 
 from .constants import UK, UK2026, assert_nlw_floor
 from .roster import ROSTER_FULL, Daypart, staff_hours
@@ -19,10 +20,11 @@ from .vat import VatParams, VatStrategy, effective_revenue, net_vat_cost, regist
 from .wages import loaded_hour, weekly_components
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True, slots=True)
 class BonusScheme:
     """Tiered bonus on annual pre-bonus profit (paid quarterly).
     tiers: (profit_ceiling, rate) ascending; final tier ceiling = inf."""
+
     tiers: tuple[tuple[float, float], ...]
     ni_grossup: float = UK.ni_rate  # employer NI on cash bonus
 
@@ -49,35 +51,36 @@ TIERED_LEAD_BONUS = BonusScheme(tiers=((15_000.0, 0.05), (float("inf"), 0.12)))
 NO_BONUS = BonusScheme(tiers=((0.0, 0.0),))
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True, slots=True)
 class Role:
     """One payroll role: its own NI threshold, pension trigger, and
     under-21 NI exemption. Two roles (day crew + senior crew) cost less
     than one merged role because the £96/wk NI threshold applies per
     employment and under-21s carry a 0% employer NI rate."""
+
     name: str
     hours: float
     base_hourly: float
     under_21: bool = False
 
 
-@dataclass
+@dataclass(frozen=True, slots=True)
 class Scenario:
     name: str
     description: str
-    revenue: float                 # £, gross-inclusive display revenue
-    cogs_pct: float                # fraction of revenue
-    base_hourly: float             # £/hr base pay (single-role mode)
-    hours: float | None = None     # staff-hours/wk; or derive from roster
+    revenue: float  # £, gross-inclusive display revenue
+    cogs_pct: float  # fraction of revenue
+    base_hourly: float  # £/hr base pay (single-role mode)
+    hours: float | None = None  # staff-hours/wk; or derive from roster
     roster: tuple[Daypart, ...] = ROSTER_FULL
     roles: tuple[Role, ...] | None = None  # multi-role payroll overrides base/hours
     fixed_overheads: float = 14_300.0  # itemised in docs/04
     card_fee_pct: float = 0.017
-    contingency_pct: float = 0.10      # of fixed overheads
+    contingency_pct: float = 0.10  # of fixed overheads
     vat: VatParams = VatParams(strategy=VatStrategy.NONE)
     bonus: BonusScheme = NO_BONUS
     employment_allowance: bool = False  # standalone company claims EA
-    wage_index: float = 1.0             # year-N uplift (e.g. Apr-2027 NLW)
+    wage_index: float = 1.0  # year-N uplift (e.g. Apr-2027 NLW)
     under_21: bool = False
     weeks: int = UK.trading_weeks
     capex: float = UK.capex
@@ -106,7 +109,7 @@ def wages_split(s: Scenario, u: UK2026) -> tuple[float, float, float]:
     return wages, ni_annual, wages / (hours * s.weeks)
 
 
-@dataclass
+@dataclass(slots=True)
 class PnLResult:
     scenario: str
     revenue: float
@@ -123,7 +126,7 @@ class PnLResult:
     bonus_total: float
     ebitda: float
     rtc_pct: float
-    revenue_density: float      # £ revenue per staff-hour
+    revenue_density: float  # £ revenue per staff-hour
     vat_registration_triggered: bool
     warnings: list[str] = field(default_factory=list)
 
@@ -142,6 +145,7 @@ class PnLResult:
         ]
 
 
+@lru_cache(maxsize=512)
 def compute(s: Scenario, u: UK2026 = UK) -> PnLResult:
     if s.roles:
         for role in s.roles:

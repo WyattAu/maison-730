@@ -45,13 +45,19 @@ def percentile(values: list[float], x: float) -> float:
 def price_position(conn: sqlite3.Connection, sku: str, price: float) -> dict:
     """Market band for a SKU price: min/median/max comparables + percentile."""
     cat = SKU_COMPARABLE[sku]
-    vals = sorted(r[0] for r in conn.execute(
-        "SELECT price FROM comparables WHERE category = ?", (cat,)))
+    vals = sorted(r[0] for r in conn.execute("SELECT price FROM comparables WHERE category = ?", (cat,)))
     n = len(vals)
     median = vals[n // 2] if n % 2 else (vals[n // 2 - 1] + vals[n // 2]) / 2
-    return {"sku": sku, "category": cat, "price": price, "n": n,
-            "min": vals[0], "median": median, "max": vals[-1],
-            "percentile": percentile(vals, price)}
+    return {
+        "sku": sku,
+        "category": cat,
+        "price": price,
+        "n": n,
+        "min": vals[0],
+        "median": median,
+        "max": vals[-1],
+        "percentile": percentile(vals, price),
+    }
 
 
 def pricing_report(conn: sqlite3.Connection, menu: dict[str, float]) -> list[dict]:
