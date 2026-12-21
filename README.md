@@ -61,6 +61,8 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/17-roadmap.md` | 4 dated phases, Gate 0 → first trade, with exit criteria per phase |
 | `docs/18-data-pipeline.md` | OSINT stack assessment, data sources, collect → estate.data → calibrated Monte Carlo → EVPI pipeline |
 | `docs/19-surfaces-map.md` | 9 evidence-surface classes (macro, micro, competitor finances, property, demand, labour, digital, capital, risk) with access and status |
+| `docs/20-venture-playbook.md` | the standardised process for future ventures: 6 phases, 12 mandatory practices, scaffold usage |
+| `tools/new_venture.py` | scaffolds a new venture suite with the full rigor apparatus (docs, model, register gate) |
 | `data/observations.example.json` | the observations format (estate.data envelope) the calibration reads |
 | `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `calibration`, `demand_shape`, `cli` |
 | `tests/` | pytest suite locking every headline figure |
