@@ -87,7 +87,7 @@ The plan-of-record £16,721 is walk-up-only. Three channels lift it without touc
 | **Corporate Christmas tins** (Oct–Dec; local offices, UofG departments) | 60 tins × £16 net per season | +£0.7k/yr |
 | **Pre-orders for late nights** (Zettle payment links + WhatsApp regulars: order by 22:00, collect 23:30+) | converts walk-away risk into guaranteed tickets, flattens the 3am peak, and directly dampens the demand shock that drives the MC left tail | variance reduction: P(loss) down |
 
-**Full-pipeline case: £16,721 base + £3.6k channels + £4.2k EA (if standalone) ≈ £24.5k/yr (RTC ~341%)** without a single extra traded hour. Each channel is optional; none is load-bearing; the plan of record stands at £16,721 without them.
+**Full-pipeline case: £16,721 base + £3.6k channels + £1,625 EA on the plan of record (if standalone) ≈ £22.0k/yr** without a single extra traded hour. Each channel is optional; none is load-bearing; the plan of record stands at £16,721 without them.
 
 ## 7. Opportunity cost: the £7,200 alternative (IBKR market data)
 
