@@ -101,3 +101,17 @@ Prices are set against the comparable band, never a raw figure (`supplier_db.pri
 | Baklava Duo | £4.80 | £3.50-£4.00 | 2 | **100%** | above every anchor: is the duo portion really worth it? (revisit with first invoice) |
 
 Rule: a price change is a decision (docs/15) and requires the band refreshed first. The classic chaud's 0% position is the deliberate month-1 pricing experiment: if traffic does not respond, raise toward the band median (+£0.50 = +£0.5-1k/yr at plan volume).
+
+## Elasticity refinement: what the band positions imply (docs/13 A-4)
+
+With bands known, each repricing is scored across the elasticity range by `maison730.elasticity` (break-even elasticity computed by bisection; tests pin the monotonicity).
+
+| Case | e=0 | e=-0.4 | e=-0.8 | e=-1.0 | e=-1.5 | Break-even |
+|---|---:|---:|---:|---:|---:|---|
+| Classic chaud +£0.50 (to band median) | +£3,061 | +£1,979 | +£897 | +£356 | -£996 | **e = -1.13** |
+| Baklava -£0.80 (from 100th pct) | -£2,359 | -£1,851 | -£1,343 | -£1,089 | -£454 | e = -1.86 |
+
+Predictions and decisions:
+1. **Raise the classic chaud +£0.50 (to £5.30) unless month-1 A/B shows elasticity beyond -1.13.** Published hot-beverage elasticities cluster around -0.5 to -0.9 (inelastic), so the base case predicts +£1-2k/yr; the 0th-percentile band position says we are leaving that on the table. The A/B measurement is the upgrade for A-4.
+2. **Do not cut the baklava price.** Zero-rated and COGS-heavy, a cut needs e beyond -1.86 to pay: it loses at every plausible elasticity. If £4.80 feels high at the 100th percentile, improve perceived value (bigger portion, presentation) instead of the price.
+3. The croque (£9, 75th pct) needs no move: it is premium but far under the £16 sit-in anchor.
