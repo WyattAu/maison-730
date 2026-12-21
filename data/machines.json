@@ -1,0 +1,82 @@
+{
+  "data": {
+    "machines": [
+      {
+        "brand_tier": 3,
+        "condition": "used",
+        "klass": "press",
+        "price": 129.99,
+        "source": "https://www.ebay.co.uk/itm/257084341788",
+        "spec": "full",
+        "title": "Buffalo FC384 twin panini grill (used)"
+      },
+      {
+        "brand_tier": 4,
+        "condition": "used",
+        "klass": "press",
+        "price": 168.0,
+        "source": "https://www.ebay.co.uk/itm/226102819838",
+        "spec": "full",
+        "title": "Milanotoast twin contact grill (used)"
+      },
+      {
+        "brand_tier": 4,
+        "condition": "refurbished",
+        "klass": "press",
+        "price": 250.0,
+        "source": "https://www.ebay.co.uk/itm/317210515658",
+        "spec": "full",
+        "title": "Twin panini grill (refurbished)"
+      },
+      {
+        "brand_tier": 5,
+        "condition": "refurbished",
+        "klass": "press",
+        "price": 495.0,
+        "source": "docs/11 \u00a79 benchmark",
+        "spec": "full",
+        "title": "Lincat twin contact grill (dealer refurb)"
+      },
+      {
+        "brand_tier": 4,
+        "condition": "new",
+        "klass": "dispenser",
+        "price": 194.0,
+        "source": "https://adexa.co.uk",
+        "spec": "full",
+        "title": "Adexa CH10L 10L chocolate dispenser (new)"
+      },
+      {
+        "brand_tier": 4,
+        "condition": "used",
+        "klass": "dispenser",
+        "price": 200.0,
+        "source": "https://www.gumtree.com",
+        "spec": "full",
+        "title": "Adexa CH10L 10L dispenser (used once, Gumtree)"
+      },
+      {
+        "brand_tier": 3,
+        "condition": "used",
+        "klass": "press",
+        "price": 187.9,
+        "source": "ebay.co.uk search 21 Dec 2026 (mobile sample)",
+        "spec": "full",
+        "title": "Modena Electric Sandwich Press flat & ribbed (pre-owned)"
+      }
+    ],
+    "new_prices": {
+      "dispenser": 194.0,
+      "press": 795.0
+    },
+    "sample_notes": {
+      "dispenser": "2 verified listings (Adexa new, Gumtree used); 18 missing",
+      "press": "5 verified listings (eBay + Lincat dealer); eBay blocks desktop automation, mobile sampling works but is slow: 15 missing"
+    },
+    "target_per_class": 20
+  },
+  "fmt": "estate.data",
+  "kind": "maison730.machine-samples",
+  "updated_at": "2026-12-21T00:00:00Z",
+  "ver": 1
+}
