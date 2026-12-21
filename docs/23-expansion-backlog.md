@@ -85,7 +85,7 @@
 
 | # | Item | Status | Next action | Tier |
 |---|---|---|---|---|
-| F1 | Real options: staged fit-out (phase 2 on KPI) | OPEN | Split the equipment list into phase 1 / phase 2 | P1 |
+| F1 | Real options: staged fit-out (phase 2 on KPI) | DONE | docs/17: phase 1 £6,000 / phase 2 £1,200 with KPI triggers | P1 |
 | F2 | Daypart pricing test (late +£0.50) | QUEUED (post-launch) | Add a RepriceCase when live | P2 |
 | F3 | Grosvenor annual agreement | OPEN | Use the A9 calendar data | P2 |
 | F4 | SEIS/EIS structuring if raising | OPEN | Accountant, only if a raise is chosen | P3 |

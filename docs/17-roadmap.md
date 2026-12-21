@@ -28,6 +28,37 @@ The landlord reply is one track; four others start immediately and cost nothing 
 3. No five-year lease without a licence outcome: the licence is the business.
 4. No hours expansion before the counted thresholds: the ladder (docs/02) is the referee.
 
+## Staged fit-out: pay for information, not capacity (F1)
+
+The £7,200 equipment list (docs/05) is a ceiling, not a shopping list. Split it by
+what the first trading day genuinely needs versus what only a measured KPI can
+justify:
+
+| Item | £ | Phase | Trigger for phase 2 |
+|---|---:|---|---|
+| Twin-plate contact press | 1,400 | 1 | - |
+| Hot-chocolate dispenser x1 | 800 | 1 | - |
+| Second 10L dispenser | 800 | 2 | peak > 40 drinks/hr sustained for a week, or a dispenser outage > half a trading day |
+| Under-counter fridge + shelving | 900 | 1 | - |
+| V60 station, kettle, vial rack | 500 | 1 | - |
+| Zettle terminal | 150 | 1 | - |
+| Lighting (2700K brass) | 350 | 1 | - |
+| Cups/sleeves/vial opening stock | 600 | 1 | - |
+| Paint, signage, etched board | 700 | 1 | - |
+| Deep clean, repairs, LBC fittings | 1,000 | 1 | - |
+| Spare press (contingency swap) | 400 | 2 | press failure, or month-1 queue data showing a second service window pays |
+
+Phase 1 total: **£6,000**; phase 2 at most **£1,200**.
+
+The option is worth more than the £1,200 deferred. Buying the second dispenser and
+the spare press only after a month of counted demand means (a) the £1,200 may never
+be spent, (b) if it is, it buys against observed peaks instead of assumed ones, and
+(c) a press failure in month 1 costs at most one trading day (refurb swap from the
+contingency supplier) instead of being a sunk double purchase.
+
+Same rule as the morning ladder: a phase-2 purchase without a KPI row in the
+decision database is not a purchase, it is a guess.
+
 
 ## Phase 0: Diligence (now, target close 6–8 weeks)
 
