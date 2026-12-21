@@ -27,6 +27,8 @@
 | V-17 | VWRL (GBP, LSE): 5-yr price CAGR 8.2%, div yield 1.5% (Dec 2026) | IBKR market data, contract 108004916 |
 | V-18 | Sector benchmarks: gross margin 65–75%, labour 30–35%, net 3–8% | docs/11 §1, sourced per row |
 | V-19 | 536 GWR refused past-midnight (Aug 2025), granted 11:30pm on resubmission | GCC refs 25/01092, 25/01914 |
+| V-20 | Box ownership: maintained/let by the **Civil Defence & Emergency Service Preservation Trust** (SC198519; trustees Ward Westwater, Matthew Hodgeson; Fochabers office) on behalf of a private collector; GCC does not own the box; the 2011 kiosk TPEL applicant was an individual (Gordon Barr); the 2017 letting was a Gumtree private ad (£100/wk, £5,220/yr) | Glasgow Times 22 Jul 2011 (names "the owners, the Civil Defence and Emergency Trust"); Wikipedia police-box (citing CDESPT); Glasgow Live Jul 2017; GCC licensing cttee 15 Jun 2011; research verdict ~85% confidence, settlement path A-11 |
+| V-21 | Current tenancy (last known): Oui Knob of Butter Ltd (SC723759), trading as The Butter Box, from Jul 2024; filings name no landlord | Companies House SC723759; Glasgow Times/Live Jul 2024 |
 
 ## DERIVED (computed by `maison730`, locked by pytest)
 
@@ -53,9 +55,9 @@
 | A-6 | EA claimable (+£3.7k/yr) | depends on company connection | accountant's written connected-companies opinion (docs/07 Gate 3) |
 | A-7 | 03:00 grantable at this site | V-7 policy cap + 536 GWR refusal precedent cuts both ways | licensing pre-application meeting (docs/07 Gate 1); fallback ladder fixed |
 | A-8 | Queue cap 40–60 orders/hr | industry rule-of-thumb for a single hatch | observed counts at the first sold-out gig night; set the true cap |
-| A-9 | Rent £7,500/yr | 2017 box ask £5,220; Edinburgh comparable £10,800 | landlord negotiation with docs/12 instrument |
+| A-9 | Rent £7,500/yr | 2017 box ask £5,220; Edinburgh comparable £10,800 | **Trust-landlord upside (V-20)**: heritage trusts price for upkeep, not yield; expect £5,220–7,000 and/or a maintenance-investment trade; £7,500 is the conservative ceiling, not the target. Negotiation via docs/12 |
 | A-10 | B2B pipeline +£3.6k/yr | Grosvenor capacity + 1 wedding/month conversion guess | events-manager pitch; count bookings per quarter |
-| A-11 | Box available to lease | unknown; last known tenant The Butter Box (Jul 2024) | Gate 0 enquiry (docs/12) , the email itself is the measurement |
+| A-11 | Box available to lease; who holds the head interest | trust ownership verified (V-20); sitting tenant + head-interest split unconfirmed | SAA valuation roll (free, saa.gov.uk, search G12 0UE) + the trust's reply to docs/12 asks 1 and 3; FOI to GCC only if the trust is unresponsive |
 | A-12 | Waste buffer 1.5–2.5% | sector-normal planning figure | weekly waste log vs COGS% reconciliation, weeks 1–8 |
 
 ## Governance

@@ -4,7 +4,7 @@
 
 *Doc control: v1.0, 2026-12-20, CURRENT, owner: Wyatt, gates: pytest + voice-lint strict*
 
-## 1. Landlord / Glasgow City Council (letting)
+## 1. Landlord / the box owner: CDESPT trust (letting)
 
 | Question | Answer lives in | Key artefacts |
 |---|---|---|

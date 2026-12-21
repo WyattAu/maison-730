@@ -40,7 +40,7 @@ Three lawful strategies, all modelled:
 
 | Line | £/yr |
 |---|---:|
-| Rent (negotiate 5yr fixed / CPI-capped, service-charge capped) | £7,500 |
+| Rent (negotiate 5yr fixed / CPI-capped, service-charge capped) | £7,500 (conservative ceiling: trust landlord, 2017 ask £5,220, docs/13 A-9) |
 | Electricity (all-electric box: standing charge + usage) | £3,000 |
 | Trade waste contract (statutory duty of care) | £1,500 |
 | Insurance (public liability £2m + employers' liability, legal min £5m EL) | £500 |
