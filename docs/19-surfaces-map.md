@@ -39,6 +39,7 @@
 | Cafe holdco | COTTONRAKE CAFE LTD SC763249 | accounts at CH | the 717 GWR cafe as a separate entity |
 | Trust landlord | CDESPT SC198519 | total exemption full accounts | the heritage trust's scale (charity SC029244: £2,020 income FY25) |
 | Cheese Box operator | CHEESE BOX LTD SC806781 (inc. Apr 2024, Glasgow, SIC 56103, PSC Kieszek + Masian) | accounts to 30 Apr 2025 filed | the referral source's scale (next pull) |
+| Converter | `maison730/accounts.py` | parses filed iXBRL into estate.data JSON (tested on the two filings in `data/raw/`, output `data/competitor-accounts.json`) | makes every future pull a one-liner |
 
 **Lesson from the Butter Box accounts:** a one-employee micro operator can be VAT-registered, spend £15k on a 4ft box fit-out, and survive on supplier credit and loans. It also means the previous tenant's cost base was roughly double the plan's, which is a caution against assuming £7.2k buys the same finish.
 

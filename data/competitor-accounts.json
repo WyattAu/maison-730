@@ -1,0 +1,43 @@
+[
+  {
+    "data": {
+      "source": "cottonrake-SC452226-FY2025.ixbrl.html",
+      "summary": {
+        "avg_employees": 22.0,
+        "cash": 7425.0,
+        "creditors": 199116.0,
+        "current_assets": 316977.0,
+        "debtors": 267452.0,
+        "equity": 4.0,
+        "net_assets": 114502.0,
+        "net_current_assets": 117861.0,
+        "tangible_assets": 55691.0
+      }
+    },
+    "fmt": "estate.data",
+    "kind": "maison730.competitor-accounts",
+    "updated_at": "2026-12-21T00:00:00Z",
+    "ver": 1
+  },
+  {
+    "data": {
+      "source": "ouiknob-SC723759-FY2025.ixbrl.html",
+      "summary": {
+        "avg_employees": 1.0,
+        "cash": 44.0,
+        "creditors": 23600.0,
+        "current_assets": 7392.0,
+        "debtors": 5848.0,
+        "equity": 1.0,
+        "net_assets": 2652.0,
+        "net_current_assets": -16208.0,
+        "stocks": 1500.0,
+        "tangible_assets": 18860.0
+      }
+    },
+    "fmt": "estate.data",
+    "kind": "maison730.competitor-accounts",
+    "updated_at": "2026-12-21T00:00:00Z",
+    "ver": 1
+  }
+]
