@@ -30,7 +30,7 @@
 | ID | Risk | L | I | Score | Residual | Owner | Mitigation (enforcement point) |
 |---|---|---:|---:|---:|---:|---|---|
 | R1 | Late-hours licence refused or clipped below 02:00 | 3 | 5 | 15 Red | 8 Amber | Wyatt | Pre-app meeting + decision ladder + written lease consent (docs/07 G1); floor case priced: `R-midnight-clip` £1,377 (docs/04) |
-| R2 | Site unavailable / competitor lock-up | 3 | 5 | 15 Red | 5 Green | Wyatt | Gate 0 enquiry before any spend (docs/12); deposit only after written consent |
+| R2 | Site unavailable / competitor lock-up | 3 | 5 | 15 Red | 3 Amber | Wyatt | **Vacancy confirmed 21 Dec 2026** (Google Maps: Butter Box permanently closed; screenshot docs/evidence/). Residual = another bidder during diligence: move to heads-of-terms promptly |
 | R3 | VAT registration breach (rolling 12m > £90k unregistered) | 2 | 4 | 8 Amber | 4 Green | Wyatt + accountant | POS rolling-turnover monitor from day 1; early-warning trigger at £81k |
 | R4 | Winter demand trough (certain, Nov–Feb) | 5 | 2 | 10 Amber | 5 Green | Lead Keyholder | Seasonal roster −4h; TGTG; gifting pivot; reserve untouched May–Sep (docs/05) |
 | R5 | Morning window underperforms (<10 orders/day) | 3 | 2 | 6 Amber | 3 Green | Lead Keyholder | Counted 4-week pilot with revert rule (docs/02, A-3) |

@@ -81,8 +81,8 @@ This repo now carries a full evidence layer beyond the corrected P&L:
 - [x] Deep analysis: Monte Carlo, competitor OSINT, site/demand, benchmarks (docs/09–11)
 - [x] **Plan of record defined**: R-signature-120k, signature-tier launch pricing, seasonal rosters, licensing ladder, exit triggers
 - [x] **Evidence register** (docs/13): every number VERIFIED / DERIVED / ASSUMED-with-measurement; no figure enters a decision unclassified
-- [ ] **Gate 0: confirm 730D is actually available to lease** (The Butter Box held it Jul 2024)
-- [ ] Gates 1–3 diligence (docs/07), **nothing is spent before these clear**
+- [x] **Gate 0 answered (21 Dec 2026): the box is VACANT** , last tenant (The Butter Box) permanently closed, verified via Google Maps + site visit (docs/evidence/)
+- [ ] Gates 1–3 diligence (docs/07), **nothing is spent before these clear**; next action: send the CDESPT enquiry (docs/12)
 - [ ] Fit-out, licence application, first trade
 
 *Private repo, commercial-in-confidence. Not tax or legal advice; the gates in docs/07 exist precisely to get the opinions that are.*

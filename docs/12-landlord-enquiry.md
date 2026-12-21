@@ -20,7 +20,7 @@
 
 Dear Mr Westwater, Mr Hodgeson and trustees of the Civil Defence & Emergency Service Preservation Trust,
 
-I am writing about the Mackenzie Trench police box your trust maintains at the Botanic Gardens gate, 730 Great Western Road, Glasgow (listed building LB32515). Public listings still show The Butter Box (Wee Knob of Butter Ltd) in residence, though on a recent visit the box appeared closed. I would like to register my interest in leasing the box, whether the current arrangement is ending or when it next becomes available, and to understand the trust's letting terms.
+I am writing about the Mackenzie Trench police box your trust maintains at the Botanic Gardens gate, 730 Great Western Road, Glasgow (listed building LB32515). Public listings show the most recent tenant, The Butter Box (Wee Knob of Butter Ltd), as permanently closed, and on a recent visit the box stood dark. I would like to lease the box, bring it back into active, heritage-compliant use, and understand the trust's letting terms.
 
 The planned operation, under the working name Maison 730, is a quiet, premium takeaway: single-origin hot chocolate, pressed toasted sandwiches, and a compact retail shelf of chocolate gifts. The details matter on a listed box:
 
@@ -34,7 +34,7 @@ I recognise the 03:00 finish is an unusual request: if it can be supported in pr
 
 Before discussing terms, my questions:
 
-1. Current status: is the box currently let? Public listings show The Butter Box (Wee Knob of Butter Ltd) trading from it since July 2024, though it appeared closed on a recent visit (December 2026). Can you confirm the arrangement, its term, and when it is next reviewed or available?
+1. Current status: can you confirm that the previous arrangement with The Butter Box (Wee Knob of Butter Ltd) has ended and that the box is available to lease? If any sitting-tenant obligations or notice periods remain, what are they?
 2. Letting terms: the rent basis the trust works to, the lease or licence duration available (I am looking for a five-year commitment), and any break provisions.
 3. Head interest: does the trust hold the interest in the box outright, or is there a superior owner (for example the gardens landowner) whose consent would also apply?
 4. Late hours: can the trust confirm in writing its consent in principle to trading to 03:00 on Friday and Saturday nights under a Late Hours Catering Licence, subject to the council's decision?
