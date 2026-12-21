@@ -65,6 +65,8 @@ Headline outputs (Dec 2026 parameters, £15/hr base, 50 trading weeks):
 | `docs/21-pe-ma-playbook.md` | institutional deal cycle mapped to micro-ventures: returns underwriting (IRR/MOIC/EV), drawdown and drag controls, IC memo, portfolio rules, exit routes |
 | `tools/new_venture.py` | scaffolds a new venture suite with the full rigor apparatus (docs, model, register gate) |
 | `data/observations.example.json` | the observations format (estate.data envelope) the calibration reads |
+| `data/suppliers.seed.json` | supplier evidence seed (31 suppliers, 36 quotes, targets) for the supplier database |
+| `maison730/supplier_db.py` | SQLite supplier evidence DB: quotes, considerations, EV scores, collection queue |
 | `maison730/` | model package: `constants`, `menu`, `wages`, `vat`, `roster`, `pnl`, `scenarios`, `montecarlo`, `feasibility`, `calibration`, `demand_shape`, `valuation`, `accounts`, `cli` |
 | `tests/` | pytest suite locking every headline figure |
 

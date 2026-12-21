@@ -1,0 +1,707 @@
+{
+  "data": {
+    "considerations": [
+      {
+        "evidence": "V",
+        "note": "10kg price drops to \u00a311.52/kg; next-day UK if ordered by 2pm",
+        "supplier": "Henley Bridge",
+        "topic": "price"
+      },
+      {
+        "evidence": "V",
+        "note": "Trade account needed; UK-wide; Scottish milk rides the Brakes Scotland van",
+        "supplier": "Brakes",
+        "topic": "account"
+      },
+      {
+        "evidence": "V",
+        "note": "Freedom Bakery sourdough via Lomond: Tue-Sat delivery, \u00a315 order minimum",
+        "supplier": "Lomond Fishmongers",
+        "topic": "local"
+      },
+      {
+        "evidence": "V",
+        "note": "12oz cup + 89-Series lid proven fit; buy one size to halve storage",
+        "supplier": "Vegware",
+        "topic": "fit"
+      },
+      {
+        "evidence": "V",
+        "note": "Price bags at \u00a34.39 or less: \u00a31.09 fixed fee beats 25% revenue share",
+        "supplier": "Too Good To Go",
+        "topic": "fees"
+      },
+      {
+        "evidence": "A",
+        "note": "Entremont melter is animal-rennet: no vegetarian or halal claim on it",
+        "supplier": "Brakes",
+        "topic": "cheese"
+      },
+      {
+        "evidence": "D",
+        "note": "Retail specialty price: +\u00a33.52/croque vs the \u00a315.80/kg melter (derived from quotes)",
+        "supplier": "Rennet & Rind",
+        "topic": "cheese-veg"
+      },
+      {
+        "evidence": "A",
+        "note": "Cheapest press: a \u00a3120 saving vs refurb is a bet on a 90-second service window; keep refurb as contingency swap",
+        "supplier": "eBay (Buffalo FC384)",
+        "topic": "risk"
+      },
+      {
+        "evidence": "V",
+        "note": "New dispenser beats used on price AND warranty AND lead time",
+        "supplier": "Adexa",
+        "topic": "warranty"
+      }
+    ],
+    "quotes": [
+      {
+        "category": "choc-70",
+        "evidence": "V",
+        "lead_days": 1,
+        "moq": 29.49,
+        "product": "Callebaut 70-30-38 2.5kg",
+        "source_url": "https://hbingredients.co.uk/collections/callebaut",
+        "supplier": "Henley Bridge",
+        "unit": "kg",
+        "unit_cost": 11.8
+      },
+      {
+        "category": "choc-70",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 41.94,
+        "product": "Callebaut 70 callets 2.5kg",
+        "source_url": "https://www.brake.co.uk/dry-store/baking-mixes-ingredients/baking-ingredients/cooking-chocolate/callebaut-dark-chocolate-callets-70/p/470655",
+        "supplier": "Brakes",
+        "unit": "kg",
+        "unit_cost": 16.78
+      },
+      {
+        "category": "choc-70",
+        "evidence": "V",
+        "lead_days": 1,
+        "moq": 67.84,
+        "product": "Valrhona Guanaja 3kg",
+        "source_url": "https://www.keylink.org/product/valrhona-grand-cru-dark-chocolate-guanaja",
+        "supplier": "Keylink",
+        "unit": "kg",
+        "unit_cost": 22.61
+      },
+      {
+        "category": "choc-70",
+        "evidence": "V",
+        "lead_days": 5,
+        "moq": 118.57,
+        "product": "Belcolade Noir Supreme 5kg",
+        "source_url": "https://bluepirate.co.uk/products/belcolade-70-5-noir-supreme-dark-couverture-chocolate-buttons-5kg",
+        "supplier": "Bluepirate",
+        "unit": "kg",
+        "unit_cost": 23.71
+      },
+      {
+        "category": "choc-55",
+        "evidence": "V",
+        "lead_days": 1,
+        "moq": 25.66,
+        "product": "Callebaut 811 54.5% 2.5kg",
+        "source_url": "https://www.cfw.co.uk/Callebaut-Dark-Chocolate-Drops-2.5kg",
+        "supplier": "CFW",
+        "unit": "kg",
+        "unit_cost": 10.26
+      },
+      {
+        "category": "choc-55",
+        "evidence": "V",
+        "lead_days": 1,
+        "moq": 68.57,
+        "product": "Cacao Barry Excellence 55 5kg",
+        "source_url": "https://www.keylink.org/products/chocolate-products",
+        "supplier": "Keylink",
+        "unit": "kg",
+        "unit_cost": 13.71
+      },
+      {
+        "category": "choc-55",
+        "evidence": "V",
+        "lead_days": 1,
+        "moq": 78.43,
+        "product": "Valrhona Hukambi 53 3kg",
+        "source_url": "https://www.keylink.org/products/chocolate-products",
+        "supplier": "Keylink",
+        "unit": "kg",
+        "unit_cost": 26.14
+      },
+      {
+        "category": "milk",
+        "evidence": "V",
+        "lead_days": 1,
+        "moq": 13.44,
+        "product": "Graham's whole milk 13.6L pergal",
+        "source_url": "https://www.brake.co.uk/shop-our-brands/brakes-scotland/brakes-scotland-products/dairy",
+        "supplier": "Brakes Scotland",
+        "unit": "L",
+        "unit_cost": 0.99
+      },
+      {
+        "category": "oat",
+        "evidence": "V",
+        "lead_days": 5,
+        "moq": 11.33,
+        "product": "Oatly Barista 6x1L",
+        "source_url": "https://huntsfoodgroup.co.uk/shop/oatly-barista-edition-oat-milk/",
+        "supplier": "Hunts Food Group",
+        "unit": "L",
+        "unit_cost": 1.89
+      },
+      {
+        "category": "oat",
+        "evidence": "V",
+        "lead_days": 4,
+        "moq": 12.03,
+        "product": "Oatly Barista 6x1L",
+        "source_url": "https://www.blakemorewholesale.net/fresh-dairy-free/325422/oatly-oat-drink-barista-1ltr/",
+        "supplier": "Blakemore Wholesale",
+        "unit": "L",
+        "unit_cost": 2.01
+      },
+      {
+        "category": "oat",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 13.06,
+        "product": "Oatly Barista 6x1L",
+        "source_url": "https://www.brake.co.uk/dairy/milk/uht/milk-alternatives/oatly-oat-drink-barista-edition-long-life-1-litre/p/128306",
+        "supplier": "Brakes",
+        "unit": "L",
+        "unit_cost": 2.18
+      },
+      {
+        "category": "cheese-veg",
+        "evidence": "A",
+        "lead_days": 3,
+        "moq": 55.0,
+        "product": "Botton Summerfields Alpine (veg rennet)",
+        "source_url": "https://www.lovecheese.co.uk/product/botton-summerfields-alpine/",
+        "supplier": "Love Cheese",
+        "unit": "kg",
+        "unit_cost": 59.75
+      },
+      {
+        "category": "cheese-veg",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 11.95,
+        "product": "Mayfield veg melter 200g",
+        "source_url": "https://rennetandrind.co.uk/collections/suitable-for-vegetarians/vegetarian-cheese",
+        "supplier": "Rennet & Rind",
+        "unit": "kg",
+        "unit_cost": 59.75
+      },
+      {
+        "category": "cheese",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 27.26,
+        "product": "Entremont French Gruy\u00e8re 1.6-1.85kg",
+        "source_url": "https://www.brake.co.uk/delicatessen/speciality-cheese/french-cheese/hard-french-cheese/entremont-professionel-french-gruy-re/p/5033757",
+        "supplier": "Brakes",
+        "unit": "kg",
+        "unit_cost": 15.8
+      },
+      {
+        "category": "cheese",
+        "evidence": "V",
+        "lead_days": 1,
+        "moq": 11.29,
+        "product": "Comt\u00e9 18 months AOC 200g",
+        "source_url": "https://www.georgemewescheese.co.uk/product/comte-18-months-aoc/",
+        "supplier": "George Mewes Cheese",
+        "unit": "kg",
+        "unit_cost": 56.45
+      },
+      {
+        "category": "bread",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 15.0,
+        "product": "Freedom Bakery large sourdough",
+        "source_url": "https://www.lomondfishmongers.co.uk/index.php?product_id=85&route=product%2Fproduct",
+        "supplier": "Lomond Fishmongers",
+        "unit": "loaf",
+        "unit_cost": 4.4
+      },
+      {
+        "category": "bread",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 18.0,
+        "product": "La Boulangerie sourdough 4x600g",
+        "source_url": "https://www.brake.co.uk/bakery/bread/artisan-breads/plain/la-boulangerie-fully-baked-artisan-plain-sourdough-loaves/p/113099",
+        "supplier": "Brakes",
+        "unit": "loaf",
+        "unit_cost": 4.5
+      },
+      {
+        "category": "bread",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 48.02,
+        "product": "Bread Factory bloomer 8x800g",
+        "source_url": "https://www.brake.co.uk/bakery/bread/artisan-breads/plain/the-bread-factory-wildfarmed-sourdough-white-sliced-bloomer/p/150802",
+        "supplier": "Brakes",
+        "unit": "loaf",
+        "unit_cost": 6.0
+      },
+      {
+        "category": "cups",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 55.14,
+        "product": "12oz double-wall black + 89 lid",
+        "source_url": "https://www.vegware.com/uk-en/catalogue/double-wall-cups/12oz-double-wall-black-hot-cup-89-series/",
+        "supplier": "Vegware",
+        "unit": "serve",
+        "unit_cost": 0.17
+      },
+      {
+        "category": "cups",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 78.65,
+        "product": "12oz double-wall white (lid n/f)",
+        "source_url": "https://decentpackaging.co.uk/products/double-walled-white",
+        "supplier": "Decent Packaging",
+        "unit": "serve",
+        "unit_cost": 0.157
+      },
+      {
+        "category": "cups",
+        "evidence": "A",
+        "lead_days": 5,
+        "moq": 36.5,
+        "product": "double-wall compostable (size unconfirmed)",
+        "source_url": "https://www.ecocupstore.co.uk/products/double-wall-compostable-aqueous-cup",
+        "supplier": "Eco-Cup Store",
+        "unit": "serve",
+        "unit_cost": 0.073
+      },
+      {
+        "category": "parchment",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 21.53,
+        "product": "250x350mm brown greaseproof 1000",
+        "source_url": "https://www.catering24.co.uk/greaseproof-paper-sheets",
+        "supplier": "Catering24",
+        "unit": "sheet",
+        "unit_cost": 0.022
+      },
+      {
+        "category": "parchment",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 25.77,
+        "product": "380x275mm unbleached 500",
+        "source_url": "https://www.vegware.com/uk-en/catalogue/sheets/380_x_275mm_unbleached_greaseproof_sheet/",
+        "supplier": "Vegware",
+        "unit": "sheet",
+        "unit_cost": 0.052
+      },
+      {
+        "category": "parchment",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 38.1,
+        "product": "Vegware grill sheets 400x300 1000",
+        "source_url": "https://www.cateringcentre.co.uk/product/vegware-greaseproof-sheets-grill-400x300mm-1000-pack/",
+        "supplier": "Catering Centre",
+        "unit": "sheet",
+        "unit_cost": 0.038
+      },
+      {
+        "category": "water",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 9.64,
+        "product": "Cano Water still 330ml 24-pack",
+        "source_url": "https://www.brake.co.uk/drinks-snacks/cold-beverages/water/still/cano-water-still-ringpull-330ml/p/124597",
+        "supplier": "Brakes",
+        "unit": "can",
+        "unit_cost": 0.4
+      },
+      {
+        "category": "water",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 13.49,
+        "product": "Cano Water still/sparkling 24-pack",
+        "source_url": "https://www.nisbets.co.uk/cano-still-water-cans-330ml-pack-of-24/fu936",
+        "supplier": "Nisbets",
+        "unit": "can",
+        "unit_cost": 0.56
+      },
+      {
+        "category": "baklava",
+        "evidence": "V",
+        "lead_days": 5,
+        "moq": 114.99,
+        "product": "1kg assortment tin (retail)",
+        "source_url": "https://www.amazon.co.uk/Assortment-Hafiz-Mustafa-1864-Istanbul/dp/B0964CGRBG",
+        "supplier": "Hafiz Mustafa",
+        "unit": "kg",
+        "unit_cost": 114.99
+      },
+      {
+        "category": "tins",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 23.04,
+        "product": "PL424 pastille tin 59x47x19mm",
+        "source_url": "https://theboxuk.co.uk",
+        "supplier": "The Box UK",
+        "unit": "tin",
+        "unit_cost": 0.48
+      },
+      {
+        "category": "tins",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 15.77,
+        "product": "hinged tin 60x48x15mm",
+        "source_url": "https://ldpackaging.co.uk",
+        "supplier": "LD Packaging",
+        "unit": "tin",
+        "unit_cost": 0.79
+      },
+      {
+        "category": "press",
+        "evidence": "V",
+        "lead_days": 5,
+        "moq": 129.99,
+        "product": "twin panini grill used",
+        "source_url": "https://www.ebay.co.uk/itm/257084341788",
+        "supplier": "eBay (Buffalo FC384)",
+        "unit": "unit",
+        "unit_cost": 129.99
+      },
+      {
+        "category": "press",
+        "evidence": "V",
+        "lead_days": 5,
+        "moq": 168.0,
+        "product": "twin contact grill used",
+        "source_url": "https://www.ebay.co.uk/itm/226102819838",
+        "supplier": "eBay (Milanotoast)",
+        "unit": "unit",
+        "unit_cost": 168.0
+      },
+      {
+        "category": "press",
+        "evidence": "V",
+        "lead_days": 3,
+        "moq": 250.0,
+        "product": "twin panini grill refurbished",
+        "source_url": "https://www.ebay.co.uk/itm/317210515658",
+        "supplier": "eBay (refurb press)",
+        "unit": "unit",
+        "unit_cost": 250.0
+      },
+      {
+        "category": "dispenser",
+        "evidence": "V",
+        "lead_days": 7,
+        "moq": 194.0,
+        "product": "CH10L 10L chocolate dispenser NEW",
+        "source_url": "https://adexa.co.uk/Beverage-Equipment-32/Chocolate-Machines-270/Commercial-Hot-Chocolate-Dispenser-Drink-Warmer-10-litres-Digital-Adexa-CH10L",
+        "supplier": "Adexa",
+        "unit": "unit",
+        "unit_cost": 194.0
+      },
+      {
+        "category": "dispenser",
+        "evidence": "V",
+        "lead_days": 14,
+        "moq": 200.0,
+        "product": "Adexa CH10L used once",
+        "source_url": "https://www.gumtree.com/p/food-drink-makers/commercial-hot-chocolate-dispenser-drink-warmer-10-litres-digital-adexa-ch10l/1513405039",
+        "supplier": "Gumtree (used dispenser)",
+        "unit": "unit",
+        "unit_cost": 200.0
+      },
+      {
+        "category": "pos",
+        "evidence": "V",
+        "lead_days": 2,
+        "moq": 58.0,
+        "product": "Reader + dock",
+        "source_url": "https://www.zettle.com/gb/pricing",
+        "supplier": "PayPal / Zettle",
+        "unit": "unit",
+        "unit_cost": 58.0
+      },
+      {
+        "category": "tgtg",
+        "evidence": "V",
+        "lead_days": 0,
+        "moq": 46.8,
+        "product": "annual fee inc VAT",
+        "source_url": "https://business.toogoodtogo.com/en-gb/marketplace",
+        "supplier": "Too Good To Go",
+        "unit": "year",
+        "unit_cost": 46.8
+      }
+    ],
+    "suppliers": [
+      {
+        "name": "Henley Bridge",
+        "quality": 4.0,
+        "reliability": 0.95,
+        "url": "https://hbingredients.co.uk/collections/callebaut"
+      },
+      {
+        "name": "Brakes",
+        "quality": 4.0,
+        "reliability": 0.98,
+        "url": "https://www.brake.co.uk"
+      },
+      {
+        "name": "Keylink",
+        "quality": 4.0,
+        "reliability": 0.95,
+        "url": "https://www.keylink.org"
+      },
+      {
+        "name": "Bluepirate",
+        "quality": 4.5,
+        "reliability": 0.8,
+        "url": "https://bluepirate.co.uk"
+      },
+      {
+        "name": "CFW",
+        "quality": 3.8,
+        "reliability": 0.95,
+        "url": "https://www.cfw.co.uk"
+      },
+      {
+        "name": "Brakes Scotland",
+        "quality": 4.0,
+        "reliability": 0.98,
+        "url": "https://www.brake.co.uk/shop-our-brands/brakes-scotland"
+      },
+      {
+        "name": "Hunts Food Group",
+        "quality": 4.5,
+        "reliability": 0.85,
+        "url": "https://huntsfoodgroup.co.uk"
+      },
+      {
+        "name": "Blakemore Wholesale",
+        "quality": 4.5,
+        "reliability": 0.9,
+        "url": "https://www.blakemorewholesale.net"
+      },
+      {
+        "name": "Love Cheese",
+        "quality": 4.5,
+        "reliability": 0.9,
+        "url": "https://www.lovecheese.co.uk"
+      },
+      {
+        "name": "Rennet & Rind",
+        "quality": 4.5,
+        "reliability": 0.85,
+        "url": "https://rennetandrind.co.uk"
+      },
+      {
+        "name": "George Mewes Cheese",
+        "quality": 5.0,
+        "reliability": 0.95,
+        "url": "https://www.georgemewescheese.co.uk"
+      },
+      {
+        "name": "Lomond Fishmongers",
+        "quality": 4.8,
+        "reliability": 0.9,
+        "url": "https://www.lomondfishmongers.co.uk"
+      },
+      {
+        "name": "Vegware",
+        "quality": 4.5,
+        "reliability": 0.95,
+        "url": "https://www.vegware.com"
+      },
+      {
+        "name": "Decent Packaging",
+        "quality": 4.0,
+        "reliability": 0.9,
+        "url": "https://decentpackaging.co.uk"
+      },
+      {
+        "name": "Eco-Cup Store",
+        "quality": 3.5,
+        "reliability": 0.8,
+        "url": "https://www.ecocupstore.co.uk"
+      },
+      {
+        "name": "Catering24",
+        "quality": 4.0,
+        "reliability": 0.9,
+        "url": "https://www.catering24.co.uk"
+      },
+      {
+        "name": "Catering Centre",
+        "quality": 4.0,
+        "reliability": 0.9,
+        "url": "https://www.cateringcentre.co.uk"
+      },
+      {
+        "name": "Nisbets",
+        "quality": 4.0,
+        "reliability": 0.95,
+        "url": "https://www.nisbets.co.uk"
+      },
+      {
+        "name": "Alfa Wholesale",
+        "quality": 3.5,
+        "reliability": 0.85,
+        "url": "https://alfawholesale.com"
+      },
+      {
+        "name": "Medfood",
+        "quality": 4.0,
+        "reliability": 0.85,
+        "url": "https://medfood.co.uk"
+      },
+      {
+        "name": "Hafiz Mustafa",
+        "quality": 5.0,
+        "reliability": 0.9,
+        "url": "https://www.amazon.co.uk"
+      },
+      {
+        "name": "The Box UK",
+        "quality": 4.0,
+        "reliability": 0.9,
+        "url": "https://theboxuk.co.uk"
+      },
+      {
+        "name": "LD Packaging",
+        "quality": 4.0,
+        "reliability": 0.9,
+        "url": "https://ldpackaging.co.uk"
+      },
+      {
+        "name": "Tinware Direct",
+        "quality": 4.0,
+        "reliability": 0.9,
+        "url": "https://tinwaredirect.com"
+      },
+      {
+        "name": "eBay (Buffalo FC384)",
+        "quality": 3.0,
+        "reliability": 0.8,
+        "url": "https://www.ebay.co.uk/itm/257084341788"
+      },
+      {
+        "name": "eBay (Milanotoast)",
+        "quality": 3.5,
+        "reliability": 0.85,
+        "url": "https://www.ebay.co.uk/itm/226102819838"
+      },
+      {
+        "name": "eBay (refurb press)",
+        "quality": 4.0,
+        "reliability": 0.95,
+        "url": "https://www.ebay.co.uk/itm/317210515658"
+      },
+      {
+        "name": "Adexa",
+        "quality": 4.0,
+        "reliability": 0.95,
+        "url": "https://adexa.co.uk"
+      },
+      {
+        "name": "Gumtree (used dispenser)",
+        "quality": 4.0,
+        "reliability": 0.7,
+        "url": "https://www.gumtree.com"
+      },
+      {
+        "name": "PayPal / Zettle",
+        "quality": 4.5,
+        "reliability": 0.98,
+        "url": "https://www.zettle.com"
+      },
+      {
+        "name": "Too Good To Go",
+        "quality": 4.0,
+        "reliability": 0.95,
+        "url": "https://business.toogoodtogo.com"
+      }
+    ],
+    "targets": [
+      {
+        "action": "Request trade quote (Staple Food Group Emmental; Love Cheese trade)",
+        "category": "cheese-veg",
+        "target": "Wholesale microbial-rennet melter"
+      },
+      {
+        "action": "Enquiry via freedombakery.org contact",
+        "category": "bread",
+        "target": "Freedom Bakery direct trade"
+      },
+      {
+        "action": "Email Medfood; buy at Alfa once open",
+        "category": "baklava",
+        "target": "Medfood trade quote + Alfa first invoice"
+      },
+      {
+        "action": "Only Nisbets found; ask Brakes rep",
+        "category": "water",
+        "target": "Sparkling canned line"
+      },
+      {
+        "action": "Confirm lid SKU before considering",
+        "category": "cups",
+        "target": "Eco-Cup lid compatibility"
+      },
+      {
+        "action": "Open account, request Metro Cup price",
+        "category": "cups",
+        "target": "Bunzl account pricing"
+      },
+      {
+        "action": "Open account to unlock 10kg pricing",
+        "category": "choc-70",
+        "target": "Henley Bridge trade account"
+      },
+      {
+        "action": "Check at 1,000+ qty",
+        "category": "parchment",
+        "target": "Amazon Business pricing"
+      },
+      {
+        "action": "List 3-bar-size tins",
+        "category": "tins",
+        "target": "Tinware Direct range price"
+      },
+      {
+        "action": "Keep as contingency swap option",
+        "category": "press",
+        "target": "Refurb press watch"
+      },
+      {
+        "action": "Not yet researched",
+        "category": "pos",
+        "target": "SumUp comparison"
+      }
+    ]
+  },
+  "fmt": "estate.data",
+  "kind": "maison730.suppliers-seed",
+  "updated_at": "2026-12-21T00:00:00Z",
+  "ver": 1
+}

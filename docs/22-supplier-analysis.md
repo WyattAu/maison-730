@@ -142,3 +142,20 @@ The new dispenser beats the used one on price, warranty and lead time. The press
 ### CapEx reality check
 
 Signature machines sourced (press £130, dispenser £194) against the plan's £1,400 + £1,600 lines. With cups, tins, lighting and fit-out the realistic total is £4.5-5.5k, confirming docs/11 §9. The £7,200 ceiling stays as the prudent budget with the delta as contingency, which lifts every RTC figure (e.g. 236% at £7,200 becomes ~310% at £5,500).
+
+## The supplier database (sample-size infrastructure)
+
+The shortlists above live in a SQLite evidence database, regenerable from the git-tracked seed `data/suppliers.seed.json` (estate.data envelope; `data/suppliers.db` is git-ignored):
+
+- **31 suppliers, 36 quotes, 9 considerations, 11 open collection targets** at seed time.
+- Tables: `suppliers` (with A-marked quality/reliability), `quotes` (category, unit cost, MOQ, lead time, evidence marker, URL, fetched date, unique per supplier+product+URL), `considerations`, `scores` (EV per supplier per category with the sample size it rests on), `targets` (the collection queue).
+- CHECK constraints refuse unmarked evidence rows; a reload is idempotent (quotes dedupe).
+
+```bash
+python -m maison730.supplier_db init     # build from seed
+python -m maison730.supplier_db score    # recompute EV per category
+python -m maison730.supplier_db report   # ranking + sample size per supplier
+python -m maison730.supplier_db queue    # what is still n/f
+```
+
+**How the sample size grows** (the queue is the answer to "n=1 is too small"): each target is a named action (trade quote, account open, first invoice). New evidence enters by editing the seed (or inserting into the DB), then `score` re-ranks. The reliability dimension stays A until trial orders and month-1 delivery logs exist; the register tracks it as such.
