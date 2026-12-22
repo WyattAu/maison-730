@@ -24,3 +24,4 @@
 | 22-supplier-analysis.md       | v0.1           | 2026-12-21 | DRAFT                            | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 23-expansion-backlog.md       | v1.0           | 2026-12-21 | CURRENT                          | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 24-expansion-backlog-2.md     | v1.0           | 2026-12-21 | CURRENT                          | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 25-expansion-backlog-3.md     | v1.0           | 2026-12-22 | CURRENT                          | owner: Wyatt, machine-checked: pytest + voice-lint strict |
