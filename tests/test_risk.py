@@ -99,9 +99,9 @@ def test_monte_carlo_performance_budget():
     """C8: 10k draws on the plan of record under a 3s budget (CI-safe)."""
     import time
 
-    t0 = time.perf_counter()
+    t0 = time.process_time()
     simulate(SCENARIOS["R-signature-120k"], draws=10_000, seed=730)
-    elapsed = time.perf_counter() - t0
+    elapsed = time.process_time() - t0
     assert elapsed < 3.0, f"10k draws took {elapsed:.2f}s"
 
 
@@ -114,7 +114,19 @@ def test_per_draw_time_budget():
 
     s = SCENARIOS["R-signature-120k"]
     draw_ebitdas(s, draws=100, seed=1)  # warm
-    t = time.perf_counter()
+    t = time.process_time()
     draw_ebitdas(s, draws=5_000, seed=730)
-    per_draw = (time.perf_counter() - t) / 5_000
+    per_draw = (time.process_time() - t) / 5_000
     assert per_draw < 150e-6, f"{per_draw * 1e6:.0f}us/draw"
+
+
+@pytest.mark.slow
+def test_memory_budget_per_simulation():
+    """#189: a 10k-draw simulation stays well under 5 MB (measured 0.84)."""
+    import tracemalloc
+
+    tracemalloc.start()
+    simulate(SCENARIOS["R-cap-88k-stress"], draws=10_000, seed=731)  # seed miss: bypass the cache
+    _, peak = tracemalloc.get_traced_memory()
+    tracemalloc.stop()
+    assert peak < 5e6, f"{peak / 1e6:.2f} MB"

@@ -55,8 +55,8 @@
 |---|---|---|---|
 | 186 | Per-draw time budget | DONE: 5k draws under 150us/draw (measured ~40) | P2 |
 | 187 | Hoist per-simulate constants after profiling | OPEN | P3 |
-| 188 | array('d') for draws (memory) | OPEN | P2 |
-| 189 | tracemalloc memory budget per simulate | OPEN | P2 |
+| 188 | array('d') for draws | CLOSED, no gain: 10k draws peak at 0.84 MB; converting the return type would buy sub-MB | P2 |
+| 189 | tracemalloc memory budget | DONE: 10k draws must stay under 5 MB (measured 0.84) | P2 |
 | 190 | Monthly dev-dependency version check | OPEN | P3 |
 | 191 | Shard the suite by file for CI | OPEN | P3 |
 | 192 | emit-docs time budget (< 1s) | OPEN | P3 |
