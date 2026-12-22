@@ -68,7 +68,7 @@
 | 143 | One `status` command from git + docs/23 + docs/24 | OPEN | P2 |
 | 144 | Executable docs (python fences as doctests) | OPEN | P3 |
 | 145 | Santa rounds as a standing review queue | OPEN | P2 |
-| 146 | README repo map generated from the manifest | OPEN | P2 |
+| 146 | README repo map generated from the manifest | DONE: repomap block - doc rows from each H1, code rows curated in docsgen | P2 |
 | 147 | Doc-control grammar check | DONE: allowed vocabulary + SUPERSEDED names its successor (docs/12 status normalised) | P2 |
 
 ## F. Estate, migrations, kits

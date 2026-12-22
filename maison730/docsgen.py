@@ -71,7 +71,30 @@ def headline_block() -> str:
     return fmt_table(rows, ["Scenario", "Revenue", "EBITDA", "RTC"])
 
 
-BLOCKS = {"scenarios": scenarios_block, "headline": headline_block}
+CODE_MAP: list[tuple[str, str]] = [
+    ("`tools/new_venture.py`", "scaffolds a new venture suite with the full rigor apparatus (docs/20)"),
+    ("`maison730/`", "model package (listed below from the package itself)"),
+    ("`tests/`", "pytest suite locking every headline figure, plus the docs and evidence invariants"),
+    ("`data/`", "estate.data seeds and evidence: suppliers, decisions, machines, number-lint baseline, raw iXBRL filings"),
+]
+
+
+def repomap_block() -> str:
+    """The README repo map: doc rows from each H1, code rows curated here."""
+    rows = []
+    for p in sorted(Path("docs").glob("*.md")):
+        if p.name == "INDEX.md":
+            continue
+        title = next((l[2:].strip() for l in p.read_text().splitlines() if l.startswith("# ")), p.stem)
+        rows.append([f"`{p.as_posix()}`", title])
+    modules = ", ".join(m.stem for m in sorted(Path("maison730").glob("*.py"))
+                       if m.stem not in ("__init__", "__main__"))
+    for path, text in CODE_MAP:
+        rows.append([path, f"{text}: {modules}" if path == "`maison730/`" else text])
+    return fmt_table(rows, ["Path", "Contents"])
+
+
+BLOCKS = {"scenarios": scenarios_block, "headline": headline_block, "repomap": repomap_block}
 
 DOC_CONTROL = re.compile(r"Doc control:\s*(?P<body>[^*]+?)\*")
 
@@ -112,7 +135,7 @@ def _render_file(path: Path, wanted: dict[str, str]) -> tuple[str, list[str]]:
 
 TARGETS = {
     Path("docs/04-financial-model.md"): {"scenarios"},
-    Path("README.md"): {"headline"},
+    Path("README.md"): {"headline", "repomap"},
 }
 
 

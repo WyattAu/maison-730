@@ -16,7 +16,8 @@ def test_blocks_are_nonempty_tables():
     for name, fn in docsgen.BLOCKS.items():
         body = fn()
         assert body.startswith("| "), name
-        assert "£" in body, name
+        if name in ("scenarios", "headline"):
+            assert "£" in body, name
 
 
 def test_readme_headline_is_a_subset_with_the_plan():
