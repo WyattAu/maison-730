@@ -57,6 +57,18 @@ def orphans() -> dict[str, list[str]]:
     return found
 
 
+def gaps() -> list[str]:
+    """Every unregistered figure as file:line: figure - the campaign checklist (#194)."""
+    allowed = register_figures() | model_figures() | data_figures()
+    out = []
+    for p in doc_files():
+        for n, line in enumerate(p.read_text().splitlines(), 1):
+            for fig in NUM.findall(line):
+                if fig not in allowed:
+                    out.append(f"{p}:{n}: {fig}")
+    return out
+
+
 def baseline() -> dict[str, int]:
     if not BASELINE.exists():
         return {}
@@ -73,6 +85,11 @@ def write_baseline() -> dict[str, int]:
 
 
 def main() -> int:
+    if "gaps" in sys.argv[1:]:
+        found = gaps()
+        print("\n".join(found))
+        print(f"  {len(found)} unregistered figure(s)")
+        return 0
     if "baseline" in sys.argv[1:]:
         counts = write_baseline()
         print(f"baseline written: {sum(counts.values())} orphans across {len(counts)} files")

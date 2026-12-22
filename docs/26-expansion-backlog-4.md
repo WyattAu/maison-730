@@ -1,0 +1,94 @@
+# 26: Expansion Backlog IV (paths 156-205)
+
+**Verdict: the fourth wave, continuing docs/23 (1-55), docs/24 (56-105) and docs/25 (106-155). Status vocabulary: DONE, PARTIAL, OPEN, QUEUED, BLOCKED. Tiers: P1 = this quarter, P2 = after launch, P3 = opportunistic.**
+
+*Doc control: v1.0, 2026-12-22, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+
+## A. Analysis surfaces
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 156 | HES designation file + prior LBC applications | OPEN | P1 |
+| 157 | Street View time-lapse of the frontage | OPEN | P2 |
+| 158 | Registers of Scotland title search (head interest) | OPEN | P1 |
+| 159 | Companies House charges register for Macphail | OPEN | P2 |
+| 160 | Hillhead Community Council minutes | OPEN | P1 |
+| 161 | GCC committee paper text search for the address | OPEN | P2 |
+| 162 | SPT ridership and fare data | OPEN | P2 |
+| 163 | Reddit/X sentiment mining about the box | OPEN | P3 |
+| 164 | Scottish Assessors neighbouring entries | OPEN | P3 |
+| 165 | Review text of past box tenants | OPEN | P2 |
+
+## B. Strategies
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 166 | Botanic Gardens Christmas-lights presence | OPEN | P2 |
+| 167 | Glasgow food festival stall | OPEN | P3 |
+| 168 | QR provenance tag with a measured landing page | OPEN | P2 |
+| 169 | Loyalty programme, repeat rate as KPI | OPEN | P2 |
+| 170 | Hotel in-room hot-chocolate kits (wholesale) | OPEN | P3 |
+| 171 | Supper-club dessert collab | OPEN | P3 |
+| 172 | Print-on-demand merchandise | OPEN | P3 |
+| 173 | Corporate advent-calendar pre-sales (Oct) | OPEN | P3 |
+| 174 | Pre-order QR for Oran Mor events | OPEN | P2 |
+| 175 | Gift-message service for corporate orders | OPEN | P3 |
+
+## C. Pre-emptive prevention
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 176 | Noise management plan + decibel meter | OPEN | P1 |
+| 177 | Dispersal plan with Oran Mor security | OPEN | P1 |
+| 178 | Late-hours waste plan (rats in the gardens) | OPEN | P1 |
+| 179 | Anti-smash film consultation (LBC first) | OPEN | P2 |
+| 180 | Robbery-response drill + cashless signage | OPEN | P1 |
+| 181 | ICE card + nearest defibrillator | OPEN | P1 |
+| 182 | Fire evacuation plan with gardens assembly point | OPEN | P1 |
+| 183 | Solicitor fixed-fee lease review checklist | OPEN | P1 |
+| 184 | Contract templates (supplier, events, gift cards) | OPEN | P2 |
+| 185 | Data-retention schedule | OPEN | P2 |
+
+## D. Performance, memory, complexity, dependencies
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 186 | Per-draw time budget | DONE: 5k draws under 150us/draw (measured ~40) | P2 |
+| 187 | Hoist per-simulate constants after profiling | OPEN | P3 |
+| 188 | array('d') for draws (memory) | OPEN | P2 |
+| 189 | tracemalloc memory budget per simulate | OPEN | P2 |
+| 190 | Monthly dev-dependency version check | OPEN | P3 |
+| 191 | Shard the suite by file for CI | OPEN | P3 |
+| 192 | emit-docs time budget (< 1s) | OPEN | P3 |
+| 193 | Committed editor config (.editorconfig) | OPEN | P3 |
+
+## E. Metaprogramming / meta-level
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 194 | register-gaps command | DONE: `python -m maison730.number_lint gaps` - 407 occurrences as a file:line checklist | P1 |
+| 195 | CHANGELOG.md generated from conventional commits | OPEN | P3 |
+| 196 | Commit trailers (Refs: #NN) + status from git log | OPEN | P2 |
+| 197 | Pre-registration file per analysis | OPEN | P2 |
+| 198 | Standing subagent prompts versioned in the repo | OPEN | P2 |
+| 199 | Santa rubric replay (reviewer precision) | OPEN | P3 |
+
+## F. Estate, migrations
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 200 | uv end to end (uv sync / uv run) in docs and CI | OPEN | P2 |
+| 201 | Estate MCP servers for repo ops when Forgejo returns | BLOCKED | P3 |
+| 202 | fetch-kit for the Companies House watcher | OPEN | P3 |
+| 203 | Check standards-dist for the voice-lint canon | OPEN | P2 |
+
+## G. Gates, parallelisation
+
+| # | Path | Status | Tier |
+|---|---|---|---|
+| 204 | Self-describing gate (make help) | OPEN | P3 |
+| 205 | Nightly timer: check-full + number status to a dated report | OPEN | P2 |
+
+## If ten get done next
+
+194 -> 156 -> 158 -> 186 -> 188/189 -> 176 -> 183 -> 168 -> 205.

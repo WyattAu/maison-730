@@ -103,3 +103,18 @@ def test_monte_carlo_performance_budget():
     simulate(SCENARIOS["R-signature-120k"], draws=10_000, seed=730)
     elapsed = time.perf_counter() - t0
     assert elapsed < 3.0, f"10k draws took {elapsed:.2f}s"
+
+
+@pytest.mark.slow
+def test_per_draw_time_budget():
+    """#186: the MC is 90% of runtime - budget the unit, not just the total."""
+    import time
+
+    from maison730.montecarlo import draw_ebitdas
+
+    s = SCENARIOS["R-signature-120k"]
+    draw_ebitdas(s, draws=100, seed=1)  # warm
+    t = time.perf_counter()
+    draw_ebitdas(s, draws=5_000, seed=730)
+    per_draw = (time.perf_counter() - t) / 5_000
+    assert per_draw < 150e-6, f"{per_draw * 1e6:.0f}us/draw"
