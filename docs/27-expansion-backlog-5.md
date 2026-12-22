@@ -86,7 +86,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 254 | Forgejo Actions workflow | DONE (untested until pushed): .forgejo/workflows/ci.yml, plain git + venv + `make check` | P1 |
+| 254 | Forgejo Actions workflow | PARTIAL: .forgejo/workflows/ci.yml committed; run 1 failed on clone auth, the per-command token header is pushed (913e3ab) but run 2's log is unread while the forge API flaps | P1 |
 | 255 | CI matrix wiring: fast on push, full nightly | OPEN | P2 |
 
 ## If ten get done next
