@@ -68,10 +68,12 @@ class MCResult:
 MC_HEADER = ["Scenario", "Mean", "P5", "P50", "P95", "P(loss)", "P(>£15k)", "Worst", "Best"]
 
 
-def _sample(base: Scenario, rng: random.Random, rev_mult: Estimate | None = None) -> Scenario:
+def _sample(base: Scenario, rng: random.Random, rev_mult: Estimate | None = None,
+            mu_sigma: tuple[float, float] | None = None,
+            roles55: tuple | None = None) -> Scenario:
     if rev_mult is not None:
         # Calibrated: Poisson-derived lognormal multiplier (docs/18).
-        mu, sigma = lognormal_params(rev_mult)
+        mu, sigma = mu_sigma if mu_sigma is not None else lognormal_params(rev_mult)
         mult = math.exp(rng.gauss(mu, sigma)) if sigma > 0 else rev_mult.mean
         rev = base.revenue * mult
         cogs = base.cogs_pct
@@ -91,7 +93,7 @@ def _sample(base: Scenario, rng: random.Random, rev_mult: Estimate | None = None
         wage_ix *= 1.08  # emergency-cover year
     if rng.random() < 0.08:  # licence loss branch
         if base.roles:
-            roles = tuple(replace(r, hours=r.hours * 0.55) for r in base.roles)
+            roles = roles55 if roles55 is not None else tuple(replace(r, hours=r.hours * 0.55) for r in base.roles)
             return replace(
                 base,
                 revenue=rev * 0.42,
@@ -121,7 +123,11 @@ def draw_ebitdas(
 ) -> list[float]:
     """Raw sorted EBITDA draws, for downstream valuation (IRR/MOIC/EV)."""
     rng = random.Random(seed)
-    out = sorted(compute(_sample(base, rng, rev_mult)).ebitda for _ in range(draws))
+    # Hoisted out of the draw loop (#187): measured 0.37us saved per draw
+    # in calibrated mode, plus the licence-loss roles tuple.
+    mu_sigma = lognormal_params(rev_mult) if rev_mult is not None else None
+    roles55 = tuple(replace(r, hours=r.hours * 0.55) for r in base.roles) if base.roles else None
+    out = sorted(compute(_sample(base, rng, rev_mult, mu_sigma, roles55)).ebitda for _ in range(draws))
     return out
 
 

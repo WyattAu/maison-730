@@ -73,3 +73,12 @@ def test_status_parses_refs_trailers():
     refs = parse_refs("abc123 #194, #186\ndef456 #194")
     assert refs["194"] == ["abc123", "def456"]
     assert refs["186"] == ["abc123"]
+
+
+def test_emit_docs_time_budget():
+    """#192: the docs pipeline runs on every commit - keep it fast."""
+    import time
+
+    t0 = time.process_time()
+    docsgen.check()
+    assert time.process_time() - t0 < 0.5

@@ -54,12 +54,12 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 186 | Per-draw time budget | DONE: 5k draws under 150us/draw (measured ~40) | P2 |
-| 187 | Hoist per-simulate constants after profiling | OPEN | P3 |
+| 187 | Hoist per-simulate constants | DONE: lognormal params and the licence-loss roles tuple hoisted out of the draw loop (measured: 0.37us/draw saved in calibrated mode) | P3 |
 | 188 | array('d') for draws | CLOSED, no gain: 10k draws peak at 0.84 MB; converting the return type would buy sub-MB | P2 |
 | 189 | tracemalloc memory budget | DONE: 10k draws must stay under 5 MB (measured 0.84) | P2 |
 | 190 | Monthly dev-dependency version check | OPEN | P3 |
 | 191 | Shard the suite by file for CI | OPEN | P3 |
-| 192 | emit-docs time budget (< 1s) | OPEN | P3 |
+| 192 | emit-docs time budget | DONE: docsgen check under 0.5s (measured 3.5ms) | P3 |
 | 193 | Committed editor config (.editorconfig) | OPEN | P3 |
 
 ## E. Metaprogramming / meta-level
@@ -80,7 +80,7 @@
 | 200 | uv end to end | DONE (docs): README leads with uv sync / uv run; pip stays as the fallback | P2 |
 | 201 | Estate MCP servers for repo ops when Forgejo returns | BLOCKED | P3 |
 | 202 | fetch-kit for the Companies House watcher | OPEN | P3 |
-| 203 | Check standards-dist for the voice-lint canon | OPEN | P2 |
+| 203 | Check standards-dist for the voice-lint canon | DONE: canon is WyattAu/standards projected to standards-dist (f1b692d); the vendored copy matches it apart from its header. A submodule pin waits for the forge | P2 |
 
 ## G. Gates, parallelisation
 
