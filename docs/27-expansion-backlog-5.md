@@ -87,7 +87,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 254 | Forgejo Actions workflow | DONE: .forgejo/workflows/ci.yml; run 98432 SUCCESS after fixing clone auth (per-command token header) and the missing ensurepip (venv bootstrap) | P1 |
-| 255 | CI matrix wiring: fast on push, full nightly | OPEN | P2 |
+| 255 | CI matrix wiring | DONE: 03:30 schedule; 'full gate' step (coverage + number lint) only on scheduled runs, pushes keep the fast gate. Run 98919 green; the schedule itself first fires at 03:30 | P2 |
 
 ## If ten get done next
 
