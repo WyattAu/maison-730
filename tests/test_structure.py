@@ -11,7 +11,7 @@ def test_every_module_fits_the_budget():
     assert not over, f"over {BUDGET} lines: {over} - split the module or file an ADR"
 
 
-COMPLEXITY_CAP = 21  # ratchet: current worst is cli.main at 20, target 15
+COMPLEXITY_CAP = 15  # ratchet: worst is supplier_db.main at 14; keep splitting, never raise
 IMPORT_BUDGET_S = 0.15  # current 0.057s, generous CI headroom
 
 

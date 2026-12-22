@@ -116,6 +116,24 @@ def sku_margin(sku: SKU) -> float:
     return (sku.price - sku.cogs) / sku.price
 
 
+def _buckets() -> dict[str, list[SKU]]:
+    return {
+        "drinks_vat_std": [s for s in MENU if s.category == "drinks" and s.vat is VatClass.STANDARD],
+        "drinks_water": [s for s in MENU if s.name.startswith("Chilled")],
+        "food_hot": [s for s in MENU if s.category == "food"],
+        "retail_choc": [s for s in MENU if s.category == "retail" and s.vat is VatClass.STANDARD],
+        "baklava": [s for s in MENU if "Baklava" in s.name],
+    }
+
+
+def _bucket_cogs_ratio(skus: list[SKU]) -> float:
+    """Price-weighted COGS / price for one bucket."""
+    total_price = sum(s.price for s in skus)
+    bucket_cogs = sum(s.cogs * (s.price / total_price) for s in skus)
+    bucket_price = sum(s.price * (s.price / total_price) for s in skus)
+    return bucket_cogs / bucket_price
+
+
 def blended_cogs(with_waste: bool = False, tgtg: bool = False) -> float:
     """Blended COGS fraction across REVENUE_MIX buckets.
 
@@ -123,20 +141,8 @@ def blended_cogs(with_waste: bool = False, tgtg: bool = False) -> float:
     Range check: gift-tin/bar-heavy mixes push this up ~1.5pts; the
     model uses this mix as the planning basis (26-27% all-in).
     """
-    buckets: dict[str, list[SKU]] = {
-        "drinks_vat_std": [s for s in MENU if s.category == "drinks" and s.vat is VatClass.STANDARD],
-        "drinks_water": [s for s in MENU if s.name.startswith("Chilled")],
-        "food_hot": [s for s in MENU if s.category == "food"],
-        "retail_choc": [s for s in MENU if s.category == "retail" and s.vat is VatClass.STANDARD],
-        "baklava": [s for s in MENU if "Baklava" in s.name],
-    }
-    blend = 0.0
-    for bucket, share in REVENUE_MIX.items():
-        skus = buckets[bucket]
-        total_price = sum(s.price for s in skus)
-        bucket_cogs = sum(s.cogs * (s.price / total_price) for s in skus)
-        bucket_price = sum(s.price * (s.price / total_price) for s in skus)
-        blend += share * (bucket_cogs / bucket_price)
+    buckets = _buckets()
+    blend = sum(share * _bucket_cogs_ratio(buckets[bucket]) for bucket, share in REVENUE_MIX.items())
     if with_waste:
         blend += WASTE_BUFFER_TGTG if tgtg else WASTE_BUFFER
     return blend

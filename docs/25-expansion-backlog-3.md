@@ -50,9 +50,9 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 133 | cProfile the full CLI | OPEN | P2 |
+| 133 | cProfile the full CLI | DONE: the Monte Carlo owns 90% of the 3.4s render; `simulate` memoised, the vectorised path stays #88 | P2 |
 | 134 | Cache `licence_ev()` | CLOSED, no gain: 74 us/call warm (compute is already memoised); a cache would add a mutable-result hazard for nothing | P1 |
-| 135 | Tighten the complexity cap toward 15 | OPEN | P2 |
+| 135 | Tighten the complexity cap toward 15 | DONE: cli split by section (main 20 -> 6), blended_cogs 19 -> 4; cap now 15, worst 14 | P2 |
 | 136 | mypy on tests/ | DONE: `make types` checks both; 2 stub ignores | P2 |
 | 137 | Pin dev dependencies in a lock | DONE: requirements-dev.txt from the verified env | P2 |
 | 138 | Wheel-build smoke test | DONE: slow test builds the wheel; `make wheel` | P3 |

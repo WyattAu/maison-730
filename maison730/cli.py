@@ -1,9 +1,10 @@
 """CLI: render the scenario table (plain or markdown) and unit-economics
-summaries. This output is pasted into docs/04 and the README — the docs
+summaries. This output is pasted into docs/04 and the README - the docs
 never hand-type numbers the model computes.
 
     python -m maison730                # human-readable
     python -m maison730 --markdown     # markdown tables for docs
+    python -m maison730 --emit-docs    # rewrite the marked doc tables
 """
 
 from __future__ import annotations
@@ -18,13 +19,15 @@ from .scenarios import HEADER, SCENARIOS
 from .wages import loaded_hour
 
 
+def _plain(table: str) -> str:
+    return "\n".join(line.replace("|", "") for line in table.splitlines())
+
+
 def scenario_table(markdown: bool) -> str:
     results = [compute(s) for s in SCENARIOS.values()]
     rows = [r.as_row() for r in results]
     table = fmt_table(rows, HEADER)
-    if markdown:
-        return table
-    return "\n".join(l.replace("|", "") for l in table.splitlines())
+    return table if markdown else _plain(table)
 
 
 def economics_summary(markdown: bool) -> str:
@@ -58,13 +61,81 @@ def menu_table(markdown: bool) -> str:
     return fmt_table(rows, header) if markdown else fmt_table(rows, header, markdown=False)
 
 
+# -- sections ---------------------------------------------------------------
+
+
+def economics_section(md: bool) -> None:
+    print("## Unit economics\n")
+    print(economics_summary(md), "\n")
+
+
+def menu_section(md: bool) -> None:
+    print("## Menu\n")
+    print(menu_table(md), "\n")
+    print("Modifiers:", ", ".join(f"{m['name']} +£{m['uplift']:.2f}" for m in MODIFIERS), "\n")
+
+
+def scenarios_section(md: bool) -> None:
+    print("## Scenarios\n")
+    print(scenario_table(md))
+    print()
+    for name, s in SCENARIOS.items():
+        for w in compute(s).warnings:
+            print(f"WARNING [{name}]: {w}", file=sys.stderr)
+
+
+def risk_section(md: bool) -> None:
+    print("## Break-even & margin of safety\n")
+    from .feasibility import break_even, margin_of_safety
+
+    header = ["Scenario", "Break-even", "Margin of safety"]
+    rows = []
+    for name, s in SCENARIOS.items():
+        try:
+            rows.append([name, f"£{break_even(s):,.0f}", f"{margin_of_safety(s):+.1%}"])
+        except ValueError:
+            rows.append([name, "unlawful", "—"])
+    print(fmt_table(rows, header) if md else _plain(fmt_table(rows, header)))
+
+    print("\n## Monte Carlo (10k draws, seed 730)\n")
+    from .montecarlo import MC_HEADER, simulate
+
+    mrows = [
+        simulate(s).as_row()
+        for s in SCENARIOS.values()
+        if s.name.startswith(("R-absorb", "R-cap-88k", "R-reprice", "R-signature", "R-midnight", "C-surgical-26"))
+    ]
+    table = fmt_table(mrows, MC_HEADER)
+    print(table if md else _plain(table))
+
+    print("\n## Orders & capture (capped £88k)\n")
+    from .feasibility import capture_rates, orders_for
+
+    od = orders_for(88_000)
+    caps = capture_rates(od)
+    lines = [
+        f"orders/week: {od.orders_per_week:,} (day {od.orders_per_daypart['day']:.0f} / evening {od.orders_per_daypart['evening']:.0f} / late {od.orders_per_daypart['late']:.0f})",
+        f"per late night: {od.orders_per_late_night:.0f} orders = {od.orders_per_open_late_hour:.1f}/hr ({od.vs_queue_cap:.0%} of single-queue cap)",
+    ]
+    lines += [f"{k}: {v:.1%}" for k, v in caps.items()]
+    print("\n".join(lines))
+    print()
+
+
+SECTIONS = {
+    "economics": economics_section,
+    "menu": menu_section,
+    "scenarios": scenarios_section,
+    "risk": risk_section,
+}
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="maison730")
     ap.add_argument("--markdown", action="store_true", help="emit markdown tables")
     ap.add_argument("--emit-docs", action="store_true", help="rewrite marked doc tables from the model")
-    ap.add_argument("--section", choices=["scenarios", "economics", "menu", "risk", "all"], default="all")
+    ap.add_argument("--section", choices=[*SECTIONS, "all"], default="all")
     args = ap.parse_args(argv)
-    md = args.markdown
 
     if args.emit_docs:
         from .docsgen import emit
@@ -73,60 +144,9 @@ def main(argv: list[str] | None = None) -> int:
         print("\n".join(f"emitted {w}" for w in written))
         return 0
 
-    if args.section in ("economics", "all"):
-        print("## Unit economics\n")
-        print(economics_summary(md), "\n")
-    if args.section in ("menu", "all"):
-        print("## Menu\n")
-        print(menu_table(md), "\n")
-        print("Modifiers:", ", ".join(f"{m['name']} +£{m['uplift']:.2f}" for m in MODIFIERS), "\n")
-    if args.section in ("scenarios", "all"):
-        print("## Scenarios\n")
-        print(scenario_table(md))
-        print()
-        for name, s in SCENARIOS.items():
-            r = compute(s)
-            for w in r.warnings:
-                print(f"WARNING [{name}]: {w}", file=sys.stderr)
-    if args.section in ("risk", "all"):
-        print("## Break-even & margin of safety\n")
-        from .feasibility import break_even, margin_of_safety
-
-        rows = []
-        for name, s in SCENARIOS.items():
-            try:
-                rows.append([name, f"£{break_even(s):,.0f}", f"{margin_of_safety(s):+.1%}"])
-            except ValueError:
-                rows.append([name, "unlawful", "—"])
-        print(
-            fmt_table(rows, ["Scenario", "Break-even", "Margin of safety"])
-            if md
-            else "\n".join(
-                r.replace("|", "") for r in fmt_table(rows, ["Scenario", "Break-even", "Margin of safety"]).splitlines()
-            )
-        )
-        print("\n## Monte Carlo (10k draws, seed 730)\n")
-        from .montecarlo import MC_HEADER, simulate
-
-        mrows = [
-            simulate(s).as_row()
-            for s in SCENARIOS.values()
-            if s.name.startswith(("R-absorb", "R-cap-88k", "R-reprice", "R-signature", "R-midnight", "C-surgical-26"))
-        ]
-        t = fmt_table(mrows, MC_HEADER)
-        print(t if md else "\n".join(l.replace("|", "") for l in t.splitlines()))
-        print("\n## Orders & capture (capped £88k)\n")
-        from .feasibility import capture_rates, orders_for
-
-        od = orders_for(88_000)
-        caps = capture_rates(od)
-        lines = [
-            f"orders/week: {od.orders_per_week:,} (day {od.orders_per_daypart['day']:.0f} / evening {od.orders_per_daypart['evening']:.0f} / late {od.orders_per_daypart['late']:.0f})",
-            f"per late night: {od.orders_per_late_night:.0f} orders = {od.orders_per_open_late_hour:.1f}/hr ({od.vs_queue_cap:.0%} of single-queue cap)",
-        ]
-        lines += [f"{k}: {v:.1%}" for k, v in caps.items()]
-        print("\n".join(lines))
-        print()
+    chosen = SECTIONS.values() if args.section == "all" else [SECTIONS[args.section]]
+    for section in chosen:
+        section(args.markdown)
     return 0
 
 

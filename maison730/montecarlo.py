@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import math
 import random
+from functools import lru_cache
 from dataclasses import dataclass, replace
 
 from .calibration import Estimate, lognormal_params
@@ -124,6 +125,7 @@ def draw_ebitdas(
     return out
 
 
+@lru_cache(maxsize=64)
 def simulate(
     base: Scenario,
     *,
