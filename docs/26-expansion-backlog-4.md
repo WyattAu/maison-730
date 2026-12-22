@@ -67,7 +67,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 194 | register-gaps command | DONE: `python -m maison730.number_lint gaps` - 407 occurrences as a file:line checklist | P1 |
-| 195 | CHANGELOG.md generated from conventional commits | OPEN | P3 |
+| 195 | CHANGELOG.md generated | DONE: tools/changelog.py, `make changelog` | P3 |
 | 196 | Commit trailers (Refs: #NN) + status from git log | OPEN | P2 |
 | 197 | Pre-registration file per analysis | OPEN | P2 |
 | 198 | Standing subagent prompts versioned in the repo | OPEN | P2 |
@@ -86,8 +86,8 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 204 | Self-describing gate (make help) | OPEN | P3 |
-| 205 | Nightly timer: check-full + number status to a dated report | OPEN | P2 |
+| 204 | Self-describing gate | DONE: `make` prints help from the target descriptions | P3 |
+| 205 | Nightly timer | DONE: tools/nightly.sh + systemd user units (install: systemctl --user enable --now maison730-nightly.timer); one dated report, 30 kept | P2 |
 
 ## If ten get done next
 

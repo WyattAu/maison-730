@@ -1,39 +1,46 @@
-# One gate: lint + tests in a fixed order. `make check` is the only command
-# a contributor needs; CI runs exactly this.
-.PHONY: check check-full lint types test test-fast test-cov fix numbers golden wheel render
+# One gate: lint + types + tests in a fixed order. `make check` is the only
+# command a contributor needs; CI runs exactly this. `make` alone prints help.
+.DEFAULT_GOAL := help
+.PHONY: help check check-full lint types test test-fast test-cov fix numbers golden wheel render changelog
 
-check: lint types test
+help:  ## Show this help
+	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'
 
-check-full: check test-cov numbers
+check: lint types test  ## The gate: voice-lint, mypy (code+tests), full test suite
 
-lint:
+check-full: check test-cov numbers  ## check + coverage floor + number-lint report
+
+lint:  ## Strict voice-lint over README and docs/
 	@python3 tools/voice-lint.py --strict README.md docs/
 
-types:
+types:  ## mypy on the package and the tests
 	@.venv/bin/mypy maison730/
 	@.venv/bin/mypy tests/
 
-test:
+test:  ## Full pytest suite
 	@.venv/bin/python -m pytest -q
 
-test-fast:
+test-fast:  ## Skip the slow tests (goldens, budgets)
 	@.venv/bin/python -m pytest -q -m "not slow"
 
-test-cov:
+test-cov:  ## Suite with the 90% coverage floor
 	@.venv/bin/python -m pytest -q --cov=maison730 --cov-fail-under=90
 
-fix:
+fix:  ## Auto-fix imports and format (ruff)
 	@.venv/bin/ruff check --fix --select I maison730 tests tools
 	@.venv/bin/ruff format maison730 tests tools
 
-numbers:
+numbers:  ## Number-lint: orphan figures per file against the ratchet
 	@.venv/bin/python -m maison730.number_lint
 
-golden:
-	@REGEN=1 .venv/bin/python -m pytest -q tests/test_invariants.py &>/dev/null; echo "golden regenerated: tests/golden/cli.txt"
+golden:  ## Regenerate the golden snapshots (review the diff)
+	@REGEN=1 .venv/bin/python -m pytest -q tests/test_invariants.py &>/dev/null; echo "golden regenerated: tests/golden/"
 
-wheel:
+wheel:  ## Build the distribution wheel into dist/
 	@.venv/bin/pip wheel . -w dist --no-deps -q && ls dist/maison730-*.whl
 
-render:
+render:  ## Render the markdown tables for pasting
 	@.venv/bin/python -m maison730 --markdown > /tmp/maison730-render.md && echo "rendered to /tmp/maison730-render.md"
+
+changelog:  ## Regenerate CHANGELOG.md from conventional commits
+	@.venv/bin/python tools/changelog.py > CHANGELOG.md && head -5 CHANGELOG.md
