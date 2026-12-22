@@ -58,3 +58,22 @@ Authentic **AOP Comté and Gruyère use animal rennet**: do **not** label a clas
 - **Music (PPL PRS):** playing any recorded music to the street needs TheMusicLicence (PPL PRS Ltd); a small-window tariff is cheap, skip the playlist or budget ~£400/yr.
 - **Queue management:** late-night queue must stay off the pavement flow, obstruction complaints are the classic trigger for licence review; cone/rope kit in the SOP.
 - **SBBS rates relief:** £0 rates only if the tenant is the ratepayer and the box has a valuation-roll entry (RV ≤ £12,000), confirm both in the lease (docs/07).
+
+## HACCP flow and the SFBB pack (DRAFT, before registration)
+
+Written before the 28-day registration, reviewed with the EHO at the first visit. Process flow:
+
+`receiving -> storage (ambient / chilled <=5C) -> preparation (assembly, slicing) -> cook/press to order -> hold & serve -> clean & disinfect -> waste`
+
+The critical control points and how each is monitored:
+
+| CCP | Hazard | Limit | Monitor | Corrective |
+|---|---|---|---|---|
+| 1 chilled storage | pathogen growth | <=5C fridge, <=-18C freezer | fridge thermometer + twice-daily log (sensor per docs/26 #126) | move or discard stock, call engineer |
+| 2 hot service | under-heated milk / cold press | milk >=63C in the dispenser, press to order, probe 75C when in doubt | probe thermometer, weekly ice-point calibration | reheat or discard, never serve |
+| 3 cleaning | cross-contamination | two-stage clean + contact time, separate cloths per zone | cleaning schedule sign-off | re-clean, stop service |
+| 4 allergen communication | wrong allergen info | PPDS: everything packed pre-order is labelled; the matrix is current | supplier-lock register (`maison730/allergens.py`) | withdraw the item, log, notify |
+
+The SFBB pack holds: this flow, the cleaning schedule, pest-control records, training records, the supplier list with allergen sheets, temperature logs, the waste contract and the water-supply evidence. Registration goes to the council's food team 28 days before trading; Scotland is inspected under FHIS (Pass / Improvement Required).
+
+The allergen register is enforced in the model: `maison730/allergens.py` requires a row for every hero ingredient and a future expiry on every claimed sheet, so a purchase cannot silently outrun its paperwork.

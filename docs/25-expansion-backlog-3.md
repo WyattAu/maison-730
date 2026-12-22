@@ -36,8 +36,8 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 124 | HACCP flow + SFBB pack before registration | OPEN | P1 |
-| 125 | Allergen supplier-lock (sheets with expiry, gate purchases) | OPEN | P1 |
+| 124 | HACCP flow + SFBB pack | DONE (draft): docs/06 - flow, 4 CCPs with limits and correctives, SFBB contents, 28-day registration | P1 |
+| 125 | Allergen supplier-lock | DONE: maison730/allergens.py + data seed - a row per hero ingredient, future expiry on every claimed sheet, a missing row fails the suite | P1 |
 | 126 | Temperature-logging fridge sensor | OPEN | P2 |
 | 127 | Level-2 hygiene training per hire | OPEN | P1 |
 | 128 | E. coli 0157 press controls | OPEN | P1 |

@@ -1,0 +1,18 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "maison730.allergen_sheets",
+  "updated_at": "2026-12-22T00:00:00Z",
+  "data": {
+    "sheets": [
+      {"ingredient": "couverture dark 70%", "supplier": "Henley Bridge", "allergens": ["milk", "soybeans"], "on_file": false, "expires": null},
+      {"ingredient": "couverture milk 55%", "supplier": "Henley Bridge", "allergens": ["milk", "soybeans"], "on_file": false, "expires": null},
+      {"ingredient": "whole milk", "supplier": "Graham's / Brakes", "allergens": ["milk"], "on_file": false, "expires": null},
+      {"ingredient": "sourdough loaf", "supplier": "Freedom Bakery", "allergens": ["cereals containing gluten"], "on_file": false, "expires": null},
+      {"ingredient": "melting cheese", "supplier": "TBC", "allergens": ["milk"], "on_file": false, "expires": null},
+      {"ingredient": "pistachios", "supplier": "TBC", "allergens": ["tree nuts"], "on_file": false, "expires": null},
+      {"ingredient": "baklava pastry", "supplier": "Hafiz Mustafa", "allergens": ["cereals containing gluten", "tree nuts", "milk"], "on_file": false, "expires": null},
+      {"ingredient": "bottled water", "supplier": "Nisbets", "allergens": [], "on_file": false, "expires": null}
+    ]
+  }
+}
