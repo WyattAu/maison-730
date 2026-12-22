@@ -82,3 +82,15 @@ def test_emit_docs_time_budget():
     t0 = time.process_time()
     docsgen.check()
     assert time.process_time() - t0 < 0.5
+
+
+def test_trailer_gaps_lists_unreferenced_done_rows(tmp_path, monkeypatch):
+    from maison730 import status
+
+    doc = tmp_path / "b.md"
+    doc.write_text("| 1 | x | DONE | P1 |\n| 2 | y | OPEN | P1 |\n")
+    monkeypatch.setattr(status, "TRAILER_SCOPE", (doc,))
+    monkeypatch.setattr(status, "backlog_refs", lambda: {"1": ["abc"]})
+    assert status.trailer_gaps() == []
+    monkeypatch.setattr(status, "backlog_refs", lambda: {})
+    assert len(status.trailer_gaps()) == 1

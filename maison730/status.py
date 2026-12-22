@@ -58,6 +58,30 @@ def backlog_refs() -> dict[str, list[str]]:
     return parse_refs(_run("git", "log", "--format=%h %(trailers:key=Refs,valueonly)"))
 
 
+# Trailer-era backlogs only: rows marked DONE here must be referenced by a
+# commit trailer (`Refs: #NN`). Docs/23-26 predate the convention.
+TRAILER_SCOPE = (Path("docs/27-expansion-backlog-5.md"),)
+
+
+def done_rows(path: Path) -> list[tuple[str, str]]:
+    out = []
+    for line in path.read_text().splitlines():
+        cells = line.split("|")
+        if len(cells) > 3 and re.fullmatch(r"[A-Z]?\d+", cells[1].strip()):
+            out.append((cells[1].strip(), cells[3].strip()))
+    return out
+
+
+def trailer_gaps() -> list[str]:
+    refs = backlog_refs()
+    gaps = []
+    for path in TRAILER_SCOPE:
+        for item, status in done_rows(path):
+            if status.startswith(("DONE", "CLOSED")) and item not in refs:
+                gaps.append(f"#{item}: marked {status.split(':')[0]} in {path.name} but no commit carries 'Refs: #{item}'")
+    return gaps
+
+
 def test_count() -> int | str:
     out = _run(sys.executable, "-m", "pytest", "--collect-only")
     m = re.search(r"(\d+) tests? collected", out)
@@ -81,6 +105,10 @@ def collect() -> dict[str, object]:
 
 
 def main() -> int:
+    if "--check-trailers" in sys.argv[1:]:
+        gaps = trailer_gaps()
+        print("\n".join(gaps) if gaps else "trailer check: every DONE row is referenced")
+        return 1 if gaps else 0
     s = collect()
     print(f"maison-730 @ {s['git']}")
     print(f"  suite: {s['tests']} tests")

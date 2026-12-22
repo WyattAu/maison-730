@@ -8,6 +8,7 @@ state="${XDG_STATE_HOME:-$HOME/.local/share}/maison730"
 mkdir -p "$state"
 cd "$repo" || exit 1
 if make check-full > "$state/check-full.log" 2>&1; then rc=0; else rc=$?; fi
+if .venv/bin/python -m maison730.status --check-trailers >> "$state/check-full.log" 2>&1; then :; else rc=1; fi
 {
     echo "# nightly $(date -Iseconds)"
     echo
