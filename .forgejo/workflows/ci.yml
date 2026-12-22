@@ -1,5 +1,7 @@
 # The gate on push (#254). Plain git and shell only: the act_runner's
 # actions layer can fail at container setup, so no actions/checkout.
+# Auth is a per-command header from the runner token (never a global
+# extraheader: a duplicated Authorization header breaks the clone).
 name: gate
 on:
   push:
@@ -10,8 +12,11 @@ jobs:
     runs-on: docker-host
     steps:
       - name: checkout
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git clone --depth 1 "https://forgejo.wyattau.com/${GITHUB_REPOSITORY}.git" .
+          git -c http.extraHeader="Authorization: token ${TOKEN}" \
+            clone --depth 1 "${GITHUB_SERVER_URL:-https://forgejo.wyattau.com}/${GITHUB_REPOSITORY}.git" .
       - name: gate
         run: |
           python3 -m venv .venv
