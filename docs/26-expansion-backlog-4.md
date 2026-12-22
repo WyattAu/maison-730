@@ -70,8 +70,8 @@
 | 195 | CHANGELOG.md generated | DONE: tools/changelog.py, `make changelog` | P3 |
 | 196 | Commit trailers | DONE: `Refs: #NN` convention (.gitmessage), parsed by status; counts referenced items | P2 |
 | 197 | Pre-registration | DONE: docs/pre-registrations/TEMPLATE.md + `make prereg NAME=slug` | P2 |
-| 198 | Standing subagent prompts versioned in the repo | OPEN | P2 |
-| 199 | Santa rubric replay (reviewer precision) | OPEN | P3 |
+| 198 | Standing subagent prompts | DONE: agents/ - santa-reviewer.md, doc-sweep.md and the rules that make them work | P2 |
+| 199 | Santa rubric replay | DONE: docs/reviews/2026-12-22-santa-rounds.md - round 1 classified, precision 15/16 | P3 |
 
 ## F. Estate, migrations
 
