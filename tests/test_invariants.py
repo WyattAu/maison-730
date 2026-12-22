@@ -53,3 +53,16 @@ def test_risk_section_matches_golden(capsys):
     assert out == RISK_GOLDEN.read_text(), (
         "risk section drifted; regenerate with REGEN=1 (make golden) and review the diff"
     )
+
+
+@pytest.mark.slow
+def test_wheel_builds(tmp_path):
+    """#138: packaging rots silently unless something builds it."""
+    import subprocess
+
+    res = subprocess.run(
+        [sys.executable, "-m", "pip", "wheel", ".", "-w", str(tmp_path), "--no-deps", "-q"],
+        capture_output=True, text=True,
+    )
+    assert res.returncode == 0, res.stderr
+    assert list(tmp_path.glob("maison730-*.whl"))

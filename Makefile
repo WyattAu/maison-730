@@ -1,6 +1,6 @@
 # One gate: lint + tests in a fixed order. `make check` is the only command
 # a contributor needs; CI runs exactly this.
-.PHONY: check lint types test test-fast test-cov fix render
+.PHONY: check lint types test test-fast test-cov fix numbers golden wheel render
 
 check: lint types test
 
@@ -29,6 +29,9 @@ numbers:
 
 golden:
 	@REGEN=1 .venv/bin/python -m pytest -q tests/test_invariants.py &>/dev/null; echo "golden regenerated: tests/golden/cli.txt"
+
+wheel:
+	@.venv/bin/pip wheel . -w dist --no-deps -q && ls dist/maison730-*.whl
 
 render:
 	@.venv/bin/python -m maison730 --markdown > /tmp/maison730-render.md && echo "rendered to /tmp/maison730-render.md"
