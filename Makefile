@@ -1,8 +1,10 @@
 # One gate: lint + tests in a fixed order. `make check` is the only command
 # a contributor needs; CI runs exactly this.
-.PHONY: check lint types test test-fast test-cov fix numbers golden wheel render
+.PHONY: check check-full lint types test test-fast test-cov fix numbers golden wheel render
 
 check: lint types test
+
+check-full: check test-cov numbers
 
 lint:
 	@python3 tools/voice-lint.py --strict README.md docs/

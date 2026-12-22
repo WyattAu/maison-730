@@ -87,7 +87,7 @@
 |---|---|---|---|
 | 153 | sys-check probe for the Forgejo Installation page | DONE: plus a repo-data probe (/api/v1/repos/search must be 200). It fires right now (HTTP 500 on the public forge) | P1 |
 | 154 | Prometheus rules as code for the NAS | OPEN | P1 |
-| 155 | One gate, two speeds (`make check` / `make check-full`) | OPEN | P2 |
+| 155 | One gate, two speeds | DONE: `make check` (lint, types, tests) and `make check-full` (+ coverage floor + number lint) | P2 |
 
 ## If ten get done next
 
