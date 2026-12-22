@@ -78,7 +78,7 @@
 | 148 | Scaffold published as a Forgejo template repo | BLOCKED (forge down) | P2 |
 | 149 | voice-lint as a pinned submodule | OPEN | P2 |
 | 150 | Docs as an mdBook site | BLOCKED (forge down) | P3 |
-| 151 | Adopt uv with a lockfile | OPEN | P2 |
+| 151 | Adopt uv with a lockfile | DONE: uv.lock (21 packages); requirements-dev.txt stays as the exact env snapshot | P2 |
 | 152 | Kit candidacy for render/decision_registry/number_lint/docsgen | OPEN | P3 |
 
 ## G. Gates, parallelisation, infrastructure
