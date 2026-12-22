@@ -7,6 +7,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    - cron: '30 3 * * *'  # nightly full gate (#255)
 jobs:
   check:
     runs-on: docker-host
@@ -26,3 +28,6 @@ jobs:
           .venv/bin/pip install -q --upgrade pip
           .venv/bin/pip install -q -e '.[dev]'
           make check
+      - name: full gate (nightly only)
+        if: ${{ github.event_name == 'schedule' }}
+        run: make check-full
