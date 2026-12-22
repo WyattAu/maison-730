@@ -26,7 +26,7 @@ from pathlib import Path
 KIND = "maison730.observations"
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class DaypartObs:
     """Observed orders for one daypart across samples (nights/days)."""
 
@@ -53,12 +53,8 @@ class DaypartObs:
         # variance of the SAMPLE MEAN from n observations: var / n
         return self.var_per_sample / self.n if self.n else 0.0
 
-    @property
-    def mean_per_hour(self) -> float:
-        return self.mean_per_sample / self.hours_per_sample if self.hours_per_sample else 0.0
 
-
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class ObservationSet:
     dayparts: tuple[DaypartObs, ...]
     trading_weeks: int = 50
@@ -107,7 +103,7 @@ class ObservationSet:
         Path(path).write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class Estimate:
     mean: float
     sd: float

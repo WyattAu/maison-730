@@ -19,7 +19,7 @@ from dataclasses import dataclass
 DEFAULT_ELASTICITIES: tuple[float, ...] = (0.0, -0.4, -0.8, -1.0, -1.5)
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class RepriceCase:
     name: str
     sku_share: float  # share of revenue from the repriced group

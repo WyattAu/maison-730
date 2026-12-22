@@ -7,7 +7,7 @@ Flags: [CONFIRMED] = verified against primary source Dec 2026.
 from dataclasses import dataclass
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class UK2026:
     # ---- Wages -------------------------------------------------------
     nlw_apr2026: float = 12.71  # NLW 21+, from 1 Apr 2026 (+4.1%). [CONFIRMED: gov.uk LPC recommendation, £12.71]

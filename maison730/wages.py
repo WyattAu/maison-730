@@ -24,7 +24,7 @@ from dataclasses import dataclass
 from .constants import UK, UK2026
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class LoadedHour:
     base: float
     holiday: float

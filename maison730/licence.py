@@ -80,7 +80,7 @@ OUTCOME_HOURS: dict[str, float | None] = {
 }
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class LicenceEV:
     probabilities: dict[str, float]
     ebitda_by_outcome: dict[str, float]

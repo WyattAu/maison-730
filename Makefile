@@ -1,7 +1,7 @@
 # One gate: lint + types + tests in a fixed order. `make check` is the only
 # command a contributor needs; CI runs exactly this. `make` alone prints help.
 .DEFAULT_GOAL := help
-.PHONY: help check check-full lint types test test-shard deps test-fast test-cov fix numbers trailers golden wheel render changelog prereg
+.PHONY: help check check-full lint types test test-shard deps test-fast test-cov fix deadcode numbers trailers golden wheel render changelog prereg
 
 help:  ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'
@@ -38,6 +38,9 @@ fix:  ## Auto-fix imports and format (ruff)
 
 trailers:  ## Check that every DONE backlog row is referenced by a commit
 	@.venv/bin/python -m maison730.status --check-trailers
+
+deadcode:  ## Vulture at 80% confidence (data constants are documented, not dead)
+	@.venv/bin/vulture maison730/ --min-confidence 80
 
 numbers:  ## Number-lint: orphan figures per file against the ratchet
 	@.venv/bin/python -m maison730.number_lint

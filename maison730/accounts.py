@@ -53,7 +53,7 @@ SUMMARY_CONCEPTS = {
 }
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class Fact:
     concept: str
     context: str

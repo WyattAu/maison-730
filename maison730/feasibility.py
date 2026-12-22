@@ -65,7 +65,7 @@ TRADING_DAYS_PER_WEEK = 4
 QUEUE_CAP_PER_HOUR = 50  # 40-60/hr band, mid-point
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class OrderDemand:
     orders_per_week: int
     orders_per_daypart: dict[str, float]

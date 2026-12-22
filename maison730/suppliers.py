@@ -17,7 +17,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class Quote:
     supplier: str
     category: str
@@ -40,7 +40,7 @@ class Quote:
             raise ValueError(f"{self.supplier}: unclassified evidence")
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class Weights:
     price: float = 0.50
     quality: float = 0.30

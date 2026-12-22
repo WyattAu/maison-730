@@ -34,7 +34,7 @@ SPEC = {"full": 1.0, "partial": 0.7, "unknown": 0.4}
 WEIGHTS = {"value": 0.40, "condition": 0.30, "brand": 0.20, "spec": 0.10}
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class Listing:
     klass: str  # "press" | "dispenser" | ...
     title: str
@@ -95,7 +95,7 @@ def green_quadrant(listings: list[Listing], new_price: float) -> list[Listing]:
     return frontier
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class GreenBase:
     n: int
     price_median: float

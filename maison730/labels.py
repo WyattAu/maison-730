@@ -26,7 +26,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class LabelImpact:
     label: str
     reach: float  # A

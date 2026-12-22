@@ -1,18 +1,20 @@
-name: ci
-on: [push]
-
+# The gate on push (#254). Plain git and shell only: the act_runner's
+# actions layer can fail at container setup, so no actions/checkout.
+name: gate
+on:
+  push:
+    branches: [main]
+  pull_request:
 jobs:
-  test:
-    runs-on: docker
-    container: python:3.12-slim
+  check:
+    runs-on: docker-host
     steps:
       - name: checkout
-        uses: actions/checkout@v4
-      - name: install
-        run: pip install -e '.[dev]'
-      - name: test
-        run: pytest
-      - name: model renders
-        run: python -m maison730 --markdown
-      - name: voice-lint (PRESENT/DOC-STYLE, strict)
-        run: python3 tools/voice-lint.py --strict README.md docs/
+        run: |
+          git clone --depth 1 "https://forgejo.wyattau.com/${GITHUB_REPOSITORY}.git" .
+      - name: gate
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -q --upgrade pip
+          .venv/bin/pip install -q -e '.[dev]'
+          make check

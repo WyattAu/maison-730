@@ -54,12 +54,12 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 236 | Fast path for the wage inner loop | OPEN | P3 |
-| 237 | Slots lint (every dataclass declares slots) | OPEN | P2 |
-| 238 | Freeze-by-default lint with an allowlist | OPEN | P2 |
+| 237 | Slots lint | DONE: AST test; 18 dataclasses given slots=True | P2 |
+| 238 | Freeze-by-default lint | DONE: mutable dataclasses need a reasoned allowlist entry | P2 |
 | 239 | Python matrix in CI (3.11 floor + 3.14) | OPEN | P2 |
 | 240 | Peak-RSS cap on the CLI | OPEN | P3 |
 | 241 | Dev-dependency licence audit | OPEN | P3 |
-| 242 | Vulture dead-code pass | OPEN | P2 |
+| 242 | Vulture dead-code pass | DONE: `make deadcode` at 80% (clean); the one real find (calibration mean_per_hour) removed | P2 |
 | 243 | Incremental ruff rule expansion | OPEN | P3 |
 
 ## E. Metaprogramming / meta-level
@@ -77,7 +77,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 250 | Document the repo-lease push gate in the repo ops notes | OPEN | P1 |
+| 250 | Document the repo-lease push gate | DONE: OPS.md - remotes, the 240-minute lease, push-verified.sh, runner constraint | P1 |
 | 251 | Mirror to GitHub (the public mirror) | OPEN | P2 |
 | 252 | Use push-verified.sh for automated pushes | OPEN | P3 |
 | 253 | Move the deployed monitoring config back into version control | DONE: the source was found at SIS stacks/monitoring; the ForgeDataDiskUsage rule is now in that tracked file, so host and repo agree | P1 |
@@ -86,7 +86,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 254 | Forgejo Actions workflow in the repo | OPEN | P1 |
+| 254 | Forgejo Actions workflow | DONE (untested until pushed): .forgejo/workflows/ci.yml, plain git + venv + `make check` | P1 |
 | 255 | CI matrix wiring: fast on push, full nightly | OPEN | P2 |
 
 ## If ten get done next

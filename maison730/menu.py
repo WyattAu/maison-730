@@ -19,7 +19,7 @@ class VatClass(str, Enum):
     ZERO = "zero"
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class SKU:
     name: str
     price: float  # £, VAT-inclusive as displayed

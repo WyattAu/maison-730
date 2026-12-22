@@ -23,7 +23,7 @@ from .montecarlo import draw_ebitdas
 from .pnl import Scenario
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class CashFlowModel:
     hold_years: int = 5
     exit_multiple: float = 2.5  # A: EV/EBITDA for a micro-food business
@@ -32,7 +32,7 @@ class CashFlowModel:
     ebitda_growth: float = 0.02  # A: sector-wage offset growth
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class Valuation:
     irr: float
     moic: float
@@ -87,7 +87,7 @@ def value(ebitda_year1: float, capex: float, cf: CashFlowModel = CashFlowModel()
     )
 
 
-@dataclass(frozen=True)
+@dataclass(slots=True, frozen=True)
 class ExpectedValue:
     e_irr: float
     median_irr: float
