@@ -66,8 +66,8 @@
 | 141 | Auto-ADR from decision commits | OPEN | P2 |
 | 142 | Decision changelog (snapshot diff per commit) | DONE: `python -m maison730.decision_db changelog` from git history, rounding-only noise filtered, temp-repo test | P2 |
 | 143 | One `status` command | DONE: `python -m maison730.status` - git state, backlog counts from all three docs, suite size, forge health | P2 |
-| 144 | Executable docs (python fences as doctests) | OPEN | P3 |
-| 145 | Santa rounds as a standing review queue | OPEN | P2 |
+| 144 | Executable docs | DONE (honest version): the docs have no python fences, so the gate checks every `python -m <module>` they promise actually resolves | P3 |
+| 145 | Santa rounds as a standing review queue | DONE: the log below | P2 |
 | 146 | README repo map generated from the manifest | DONE: repomap block - doc rows from each H1, code rows curated in docsgen | P2 |
 | 147 | Doc-control grammar check | DONE: allowed vocabulary + SUPERSEDED names its successor (docs/12 status normalised) | P2 |
 
@@ -79,7 +79,7 @@
 | 149 | voice-lint as a pinned submodule | OPEN | P2 |
 | 150 | Docs as an mdBook site | BLOCKED (forge down) | P3 |
 | 151 | Adopt uv with a lockfile | DONE: uv.lock (21 packages); requirements-dev.txt stays as the exact env snapshot | P2 |
-| 152 | Kit candidacy for render/decision_registry/number_lint/docsgen | OPEN | P3 |
+| 152 | Kit candidacy for render/decision_registry/number_lint/docsgen | CLOSED for now: one consumer each. EP-3 extracts at three - the trigger is another venture scaffolding (#148) or another repo vendoring docsgen | P3 |
 
 ## G. Gates, parallelisation, infrastructure
 
@@ -92,3 +92,11 @@
 ## If ten get done next
 
 153 -> 134 -> 139 -> 142 -> 124 -> 125 -> 106 -> 115 -> 148 -> 152.
+
+## Santa review log (#145)
+
+| Round | Reviewer B | Reviewer C | Disposition |
+|---|---|---|---|
+| 1 (21 Dec) | FAIL | FAIL | NI base corrected, stale licence literal removed, doc sweeps (commit 6a223dc) |
+| 2 (22 Dec) | FAIL | FAIL | Secondary figures, FHIS naming, late-night staffing text, landlord identity, counts (9c33e68, b19439b, a9a01e8) |
+| Escalated | - | - | Evening daypart quantified as three readings (docs/04 §2b); number-lint campaign continues under #91 |
