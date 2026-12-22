@@ -68,8 +68,8 @@
 |---|---|---|---|
 | 194 | register-gaps command | DONE: `python -m maison730.number_lint gaps` - 407 occurrences as a file:line checklist | P1 |
 | 195 | CHANGELOG.md generated | DONE: tools/changelog.py, `make changelog` | P3 |
-| 196 | Commit trailers (Refs: #NN) + status from git log | OPEN | P2 |
-| 197 | Pre-registration file per analysis | OPEN | P2 |
+| 196 | Commit trailers | DONE: `Refs: #NN` convention (.gitmessage), parsed by status; counts referenced items | P2 |
+| 197 | Pre-registration | DONE: docs/pre-registrations/TEMPLATE.md + `make prereg NAME=slug` | P2 |
 | 198 | Standing subagent prompts versioned in the repo | OPEN | P2 |
 | 199 | Santa rubric replay (reviewer precision) | OPEN | P3 |
 
@@ -77,7 +77,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 200 | uv end to end (uv sync / uv run) in docs and CI | OPEN | P2 |
+| 200 | uv end to end | DONE (docs): README leads with uv sync / uv run; pip stays as the fallback | P2 |
 | 201 | Estate MCP servers for repo ops when Forgejo returns | BLOCKED | P3 |
 | 202 | fetch-kit for the Companies House watcher | OPEN | P3 |
 | 203 | Check standards-dist for the voice-lint canon | OPEN | P2 |

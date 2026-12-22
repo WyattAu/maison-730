@@ -65,3 +65,11 @@ def test_status_is_derived_not_typed():
     counts = backlog_counts(_Path("docs/25-expansion-backlog-3.md"))
     assert sum(counts.values()) >= 40  # every numbered row has a counted status
     assert "dirty" in git_state()
+
+
+def test_status_parses_refs_trailers():
+    from maison730.status import parse_refs
+
+    refs = parse_refs("abc123 #194, #186\ndef456 #194")
+    assert refs["194"] == ["abc123", "def456"]
+    assert refs["186"] == ["abc123"]

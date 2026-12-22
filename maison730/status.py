@@ -44,6 +44,20 @@ def backlog_counts(path: Path) -> dict[str, int]:
     return counts
 
 
+def parse_refs(log_text: str) -> dict[str, list[str]]:
+    """Backlog item -> commits that reference it via a `Refs: #NN` trailer."""
+    refs: dict[str, list[str]] = {}
+    for line in log_text.splitlines():
+        sha, _, values = line.partition(" ")
+        for token in values.replace("#", " ").replace(",", " ").split():
+            refs.setdefault(token, []).append(sha)
+    return refs
+
+
+def backlog_refs() -> dict[str, list[str]]:
+    return parse_refs(_run("git", "log", "--format=%h %(trailers:key=Refs,valueonly)"))
+
+
 def test_count() -> int | str:
     out = _run(sys.executable, "-m", "pytest", "--collect-only")
     m = re.search(r"(\d+) tests? collected", out)
@@ -62,6 +76,7 @@ def collect() -> dict[str, object]:
         "backlogs": {p.name: backlog_counts(p) for p in BACKLOGS},
         "tests": test_count(),
         "forge": forge_state(),
+        "refs": len(backlog_refs()),
     }
 
 
@@ -76,6 +91,7 @@ def main() -> int:
         parts = " ".join(f"{k.lower()} {v}" for k, v in sorted(counts.items()))
         print(f"  {name}: {parts}")
     print(f"  forge: {s['forge']}")
+    print(f"  backlog items referenced by commit trailers: {s['refs']}")
     return 0
 
 

@@ -20,8 +20,8 @@ The original plan claimed **~£27.2k/yr hands-off EBITDA (RTC 378%)**. A full CF
 Every table in `docs/` is emitted from the `maison730` Python package, and the prose figures are tracked by number-lint: a ratchet that lets unregistered £ figures shrink but never grow. Tests fail when either drifts.
 
 ```bash
-pip install -e '.[dev]'        # or: uv pip install -e '.[dev]'
-pytest                         # full suite: model, DBs, docs, surfaces
+uv sync                        # or: pip install -e '.[dev]'
+uv run pytest                  # or: pytest - the full suite
 python -m maison730 --markdown # render tables on demand (sections: scenarios, risk, ...)
 python -m maison730 --emit-docs  # rewrite the marked tables in README and docs/
 ```

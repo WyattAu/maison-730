@@ -1,7 +1,7 @@
 # One gate: lint + types + tests in a fixed order. `make check` is the only
 # command a contributor needs; CI runs exactly this. `make` alone prints help.
 .DEFAULT_GOAL := help
-.PHONY: help check check-full lint types test test-fast test-cov fix numbers golden wheel render changelog
+.PHONY: help check check-full lint types test test-fast test-cov fix numbers golden wheel render changelog prereg
 
 help:  ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'
@@ -41,6 +41,10 @@ wheel:  ## Build the distribution wheel into dist/
 
 render:  ## Render the markdown tables for pasting
 	@.venv/bin/python -m maison730 --markdown > /tmp/maison730-render.md && echo "rendered to /tmp/maison730-render.md"
+
+prereg:  ## Start a pre-registration: make prereg NAME=slug
+	@test -n "$(NAME)" || { echo "usage: make prereg NAME=slug"; exit 2; }
+	@f="docs/pre-registrations/$(shell date +%F)-$(NAME).md"; cp docs/pre-registrations/TEMPLATE.md "$$f"; echo "$$f"
 
 changelog:  ## Regenerate CHANGELOG.md from conventional commits
 	@.venv/bin/python tools/changelog.py > CHANGELOG.md && head -5 CHANGELOG.md
