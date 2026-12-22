@@ -56,7 +56,7 @@
 | 136 | mypy on tests/ | OPEN | P2 |
 | 137 | Pin dev dependencies in a lock | OPEN | P2 |
 | 138 | Wheel-build smoke test | OPEN | P3 |
-| 139 | Markdown link checker | OPEN | P1 |
+| 139 | Markdown link checker | DONE: tests/test_doc_links.py (internal links must resolve; all currently do) | P1 |
 | 140 | Golden snapshot for the risk section | OPEN | P2 |
 
 ## E. Metaprogramming / meta-level
@@ -64,7 +64,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 141 | Auto-ADR from decision commits | OPEN | P2 |
-| 142 | Decision changelog (snapshot diff per commit) | OPEN | P2 |
+| 142 | Decision changelog (snapshot diff per commit) | DONE: `python -m maison730.decision_db changelog` from git history, rounding-only noise filtered, temp-repo test | P2 |
 | 143 | One `status` command from git + docs/23 + docs/24 | OPEN | P2 |
 | 144 | Executable docs (python fences as doctests) | OPEN | P3 |
 | 145 | Santa rounds as a standing review queue | OPEN | P2 |

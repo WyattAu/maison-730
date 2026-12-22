@@ -40,3 +40,31 @@ def test_reload_is_idempotent(db):
 def test_the_rejected_claim_is_the_biggest_negative(db):
     worst = min(r[2] for r in report(db) if r[2] is not None)
     assert worst == pytest.approx(-19_310, abs=5)
+
+
+def test_changelog_reports_real_changes_across_git_history(tmp_path):
+    import json
+    import subprocess
+
+    from maison730.decision_db import KIND, changelog
+
+    def git(*args):
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *args],
+                       cwd=tmp_path, check=True, capture_output=True)
+
+    git("init", "-q")
+    seed = tmp_path / "seed.json"
+
+    def write(ebitda):
+        seed.write_text(json.dumps({
+            "fmt": "estate.data", "ver": 1, "kind": KIND, "updated_at": "x",
+            "data": {"decisions": [{"id": "D1", "ebitda_impact": ebitda,
+                                    "ev_impact": None, "status": "pending"}]},
+        }))
+        git("add", "seed.json")
+        git("commit", "-q", "-m", str(ebitda))
+
+    write(100.0)
+    write(120.0)
+    lines = changelog(seed, cwd=tmp_path)
+    assert any("100.0 -> 120.0" in line for line in lines)

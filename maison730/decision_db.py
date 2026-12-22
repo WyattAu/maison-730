@@ -14,7 +14,9 @@ Usage:
 from __future__ import annotations
 
 import json
+import os
 import sqlite3
+import subprocess
 import sys
 from pathlib import Path
 
@@ -82,6 +84,35 @@ def load_seed(conn: sqlite3.Connection, seed_path: str | Path | None = None) -> 
     return n
 
 
+def changelog(seed_path: str | Path = SEED_PATH, cwd: str | Path = ".") -> list[str]:
+    """Every change to a stored decision across the snapshot's git history.
+
+    One line per (commit, decision, field): the audit trail of the plan's
+    decisions, derived from git instead of remembered.
+    """
+    path = os.path.relpath(seed_path, cwd)  # git wants a repo-relative path
+    revs = subprocess.run(["git", "log", "--format=%h", "--", path], cwd=cwd,
+                          capture_output=True, text=True, check=True).stdout.split()
+    lines: list[str] = []
+    prev: dict[str, dict] = {}
+    for rev in reversed(revs):
+        raw = subprocess.run(["git", "show", f"{rev}:{path}"], cwd=cwd,
+                             capture_output=True, text=True, check=True).stdout
+        cur = {d["id"]: d for d in json.loads(raw)["data"]["decisions"]}
+        for i in sorted(cur):
+            for k in ("ebitda_impact", "ev_impact", "status"):
+                if i not in prev:
+                    continue
+                a, b = prev[i].get(k), cur[i].get(k)
+                if a == b:
+                    continue
+                if isinstance(a, (int, float)) and isinstance(b, (int, float)) and abs(a - b) < 0.01:
+                    continue  # rounding only
+                lines.append(f"{rev} {i} {k}: {a} -> {b}")
+        prev = cur
+    return lines
+
+
 def report(conn: sqlite3.Connection) -> list[tuple]:
     """Every decision, largest EBITDA impact first (NULLs last)."""
     return conn.execute(
@@ -110,6 +141,9 @@ def main(argv: list[str] | None = None) -> int:
              "updated_at": "2026-12-21T00:00:00Z", "data": {"decisions": records}},
             indent=2, sort_keys=True) + "\n")
         print(f"{len(records)} decisions written to {SEED_PATH}")
+    elif cmd == "changelog":
+        for line in changelog():
+            print(line)
     elif cmd == "report":
         for i, st, e, ev, pr, cf, ti in report(conn):
             imp = "n/a" if e is None else f"{e:+9,.0f}"
