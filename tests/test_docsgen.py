@@ -55,3 +55,13 @@ def test_doc_control_grammar():
         assert head in ALLOWED_STATUS, f"{p}: status {status!r} not in {ALLOWED_STATUS}"
         if head == "SUPERSEDED":
             assert "docs/" in status, f"{p}: SUPERSEDED must name its successor"
+
+
+def test_status_is_derived_not_typed():
+    from pathlib import Path as _Path
+
+    from maison730.status import backlog_counts, git_state
+
+    counts = backlog_counts(_Path("docs/25-expansion-backlog-3.md"))
+    assert sum(counts.values()) >= 40  # every numbered row has a counted status
+    assert "dirty" in git_state()
