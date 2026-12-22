@@ -35,3 +35,22 @@ def test_manifest_covers_every_doc_and_none_is_missing():
     for n in names:
         assert n in body, n
     assert "MISSING" not in body, "a doc has no Doc control line"
+
+
+ALLOWED_STATUS = ("CURRENT", "DRAFT", "SENT", "SUPERSEDED")
+
+
+def test_doc_control_grammar():
+    """Allowed status vocabulary; a SUPERSEDED doc must name its successor."""
+    from pathlib import Path
+
+    for p in Path("docs").glob("*.md"):
+        if p.name == "INDEX.md":
+            continue
+        m = docsgen.DOC_CONTROL.search(p.read_text())
+        assert m, f"{p}: no Doc control line"
+        status = [x.strip() for x in m.group("body").split(",")][2]
+        head = status.split(" ")[0].split("(")[0]
+        assert head in ALLOWED_STATUS, f"{p}: status {status!r} not in {ALLOWED_STATUS}"
+        if head == "SUPERSEDED":
+            assert "docs/" in status, f"{p}: SUPERSEDED must name its successor"

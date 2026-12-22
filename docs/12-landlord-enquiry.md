@@ -2,7 +2,7 @@
 
 **Status: SENT, v1.2, 2026-12-21 (working file v4.0). Addressee: Macphail Property Services Ltd (Peter Macphail), macphailproperty@gmail.com, referred by The Cheese Box (Wilson Street), one of Macphail's police-box tenants.** Research (Dec 2026): Macphail Property Services (SC538395, est. 2016, SIC 68209 letting of own/leased real estate) specialises in letting former police stations and boxes , its registered office is a former police station (Bridge of Earn) and stock imagery shows the Wilson Street box advertised for rent as "propriété Macphail" in 2019, two years before The Cheese Box took it. The heritage restrictions on Glasgow's boxes are enforced by the CDESPT (docs/13 V-20), so the trust is a second counterparty for fit-out/signage approval, not the landlord.
 
-*Doc control: v1.2 sent copy, 2026-12-21, SENT; working file v4.0, owner: Wyatt, machine-checked: pytest + voice-lint strict*
+*Doc control: v1.2 sent copy, 2026-12-21, SENT (v1.2 as sent; working file v4.0), owner: Wyatt, machine-checked: pytest + voice-lint strict*
 *Working-file v4.0: addressee changed to Macphail Property (referral from The Cheese Box); ownership research integrated (docs/13 V-24/V-25)*
 *Working-file v3.1: seven-day hours pattern; occupancy conflict framing (now resolved: vacancy confirmed, docs/13 V-22)*
 

@@ -16,7 +16,7 @@ IMPORT_BUDGET_S = 0.15  # current 0.057s, generous CI headroom
 
 
 def test_complexity_budget():
-    from radon.complexity import cc_visit
+    from radon.complexity import cc_visit  # type: ignore[import-untyped]
 
     def blocks(bs):
         for b in bs:

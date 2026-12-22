@@ -1,0 +1,44 @@
+## Break-even & margin of safety
+
+ Scenario           Break-even  Margin of safety 
+ -----------------  ----------  ---------------- 
+ A-day-only         £65,278     -7.7%            
+ B-full-four-day    £141,538    -2.9%            
+ C-surgical-30pct   £100,915    +4.1%            
+ C-surgical-26pct   £95,058     +9.7%            
+ R-absorb-115k      £95,058     +17.3%           
+ R-cap-88k          £74,528     +15.3%           
+ R-cap-88k-ea       £68,682     +22.0%           
+ R-reprice-115k     £85,067     +26.0%           
+ R-signature-120k   £90,712     +24.4%           
+ R-morning-pilot    £108,405    +19.7%           
+ R-morning-7day     £123,306    +16.1%           
+ R-monwed-full      £147,795    +13.1%           
+ R-daily-19h        £328,495    -119.0%          
+ R-cap-88k-stress   £74,528     -5.9%            
+ R-midnight-clip    £60,714     +2.4%            
+ R-cap-88k-ea-y2    £70,516     +19.9%           
+ R-evening-staffed  £111,560    +7.0%            
+ R-no-evening       £90,712     +14.1%           
+
+## Monte Carlo (10k draws, seed 730)
+
+ Scenario          Mean     P5        P50      P95      P(loss)  P(>£15k)  Worst     Best    
+ ----------------  -------  --------  -------  -------  -------  --------  --------  ------- 
+ C-surgical-26pct  £1,917   £-12,678  £2,558   £14,491  38%      4%        £-20,867  £21,174 
+ R-absorb-115k     £6,936   £-9,690   £7,887   £19,628  21%      19%       £-18,905  £25,796 
+ R-cap-88k         £4,858   £-10,549  £5,747   £16,458  25%      9%        £-19,102  £22,110 
+ R-cap-88k-ea      £8,709   £-8,167   £9,795   £20,109  14%      23%       £-16,901  £25,728 
+ R-reprice-115k    £14,017  £-5,721   £15,368  £27,815  10%      52%       £-16,261  £34,534 
+ R-signature-120k  £11,995  £-6,326   £13,250  £24,999  11%      42%       £-16,282  £31,347 
+ R-cap-88k-stress  £-6,554  £-17,102  £-6,171  £3,105   84%      0%        £-24,087  £8,245  
+ R-midnight-clip   £-2,353  £-13,003  £-1,759  £6,170   62%      0%        £-19,634  £10,786 
+ R-cap-88k-ea-y2   £7,506   £-8,950   £8,531   £18,960  17%      18%       £-17,684  £24,592 
+
+## Orders & capture (capped £88k)
+
+orders/week: 220 (day 114 / evening 25 / late 82)
+per late night: 41 orders = 10.9/hr (22% of single-queue cap)
+late-night conversion of Òran Mór egress: 7.8%
+day capture of Hillhead Subway daily entries: 1.1%
+

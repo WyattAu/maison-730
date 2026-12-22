@@ -13,7 +13,7 @@ LINT = Path("tools/voice-lint.py")
 def _scaffold(dest: Path, venture: str = "Test Venture") -> list[Path]:
     sys.path.insert(0, str(TOOL.parent))
     try:
-        import new_venture
+        import new_venture  # type: ignore[import-not-found]
     finally:
         sys.path.pop(0)
     return new_venture.scaffold(venture, dest, owner="Wyatt", template_commit="abc1234", today="2026-12-21")

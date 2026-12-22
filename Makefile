@@ -9,6 +9,7 @@ lint:
 
 types:
 	@.venv/bin/mypy maison730/
+	@.venv/bin/mypy tests/
 
 test:
 	@.venv/bin/python -m pytest -q

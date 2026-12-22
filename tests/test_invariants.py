@@ -12,6 +12,7 @@ import pytest
 from maison730 import cli
 
 GOLDEN = Path("tests/golden/cli.txt")
+RISK_GOLDEN = Path("tests/golden/risk.txt")
 
 
 def test_no_third_party_imports():
@@ -40,4 +41,15 @@ def test_cli_output_matches_the_golden_snapshot(capsys):
     assert out == GOLDEN.read_text(), (
         "CLI output drifted from the golden snapshot; if the change is intended, "
         "regenerate with REGEN=1 (make golden) and review the diff"
+    )
+
+
+@pytest.mark.slow
+def test_risk_section_matches_golden(capsys):
+    assert cli.main(["--section", "risk"]) == 0
+    out = capsys.readouterr().out
+    if os.environ.get("REGEN"):
+        RISK_GOLDEN.write_text(out)
+    assert out == RISK_GOLDEN.read_text(), (
+        "risk section drifted; regenerate with REGEN=1 (make golden) and review the diff"
     )
