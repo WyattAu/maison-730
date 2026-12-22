@@ -1,7 +1,7 @@
 # One gate: lint + types + tests in a fixed order. `make check` is the only
 # command a contributor needs; CI runs exactly this. `make` alone prints help.
 .DEFAULT_GOAL := help
-.PHONY: help check check-full lint types test test-fast test-cov fix numbers golden wheel render changelog prereg
+.PHONY: help check check-full lint types test test-shard deps test-fast test-cov fix numbers golden wheel render changelog prereg
 
 help:  ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'
@@ -19,6 +19,12 @@ types:  ## mypy on the package and the tests
 
 test:  ## Full pytest suite
 	@.venv/bin/python -m pytest -q
+
+test-shard:  ## Parallel run, one file per worker (CI)
+	@.venv/bin/python -m pytest -q -n auto --dist loadfile
+
+deps:  ## Installed vs latest dev dependencies (run monthly)
+	@uv pip list --outdated 2>/dev/null || .venv/bin/pip list --outdated
 
 test-fast:  ## Skip the slow tests (goldens, budgets)
 	@.venv/bin/python -m pytest -q -m "not slow"

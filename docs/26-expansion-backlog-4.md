@@ -57,10 +57,10 @@
 | 187 | Hoist per-simulate constants | DONE: lognormal params and the licence-loss roles tuple hoisted out of the draw loop (measured: 0.37us/draw saved in calibrated mode) | P3 |
 | 188 | array('d') for draws | CLOSED, no gain: 10k draws peak at 0.84 MB; converting the return type would buy sub-MB | P2 |
 | 189 | tracemalloc memory budget | DONE: 10k draws must stay under 5 MB (measured 0.84) | P2 |
-| 190 | Monthly dev-dependency version check | OPEN | P3 |
-| 191 | Shard the suite by file for CI | OPEN | P3 |
+| 190 | Dev-dependency version check | DONE: `make deps` (uv pip list --outdated) | P3 |
+| 191 | Shard the suite by file | DONE: `make test-shard` (xdist, --dist loadfile) | P3 |
 | 192 | emit-docs time budget | DONE: docsgen check under 0.5s (measured 3.5ms) | P3 |
-| 193 | Committed editor config (.editorconfig) | OPEN | P3 |
+| 193 | Editor config | DONE: .editorconfig (4-space python, 2-space data, tabs in Makefile) | P3 |
 
 ## E. Metaprogramming / meta-level
 
