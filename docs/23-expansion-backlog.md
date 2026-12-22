@@ -55,8 +55,8 @@
 
 | # | Item | Status | Next action | Tier |
 |---|---|---|---|---|
-| D1 | Finish Forgejo migration; publish this repo | BLOCKED (NAS unreachable) | Push all local commits to the canonical instance | P1 |
-| D2 | Enable forgejo `archive_cleanup` cron + disk-80% alert | OPEN | Site Admin cron, 30d retention; Prometheus rule | P1 |
+| D1 | Finish Forgejo migration; publish this repo | DONE (22 Dec): origin/main = local HEAD, 0 unpushed | - | P1 |
+| D2 | Enable forgejo `archive_cleanup` cron + disk-80% alert | OPEN (needs forgejo site-admin) | Site Admin cron, 30d retention; Prometheus rule | P1 |
 | D3 | Forgejo data: own dataset with quota | OPEN | `zfs create` under appdata; migrate volume; quota 300G | P1 |
 | D4 | Re-vendor voice-lint pinned to a canon commit | OPEN | Script with the pin; SC-11 note in tools/ | P2 |
 | D5 | json-envelope crate in any Rust collector | OPEN | Use at first Rust ingestion service | P2 |
