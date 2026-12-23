@@ -1,0 +1,38 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "maison730.jurisdictions",
+  "updated_at": "2026-12-23T00:00:00Z",
+  "data": {
+    "markets": [
+      {
+        "market": "GB",
+        "name": "United Kingdom (Glasgow base)",
+        "currency": "GBP",
+        "status": "verified",
+        "vat": {"standard": 0.20, "note": "hot takeaway food and drinks standard-rated; bottled water zero-rated; threshold £90,000 counts zero-rated supplies"},
+        "allergens": {"statutory_list": 14, "note": "Food Information Regulations + Natasha's Law (PPDS); FHIS in Scotland"},
+        "employment": {"minimum_wage": 12.71, "under_21_ni": "zero only up to the UST", "ea_cap": 10500},
+        "late_hours": {"note": "GCC policy caps non-city-centre late catering at 03:00; tenements midnight (docs/11 V-7)"},
+        "franchise": {"note": "no statutory pre-sale disclosure regime; British Franchise Association accreditation is voluntary"},
+        "source": "docs/06, docs/11, docs/13"
+      },
+      {"market": "IE", "name": "Ireland", "currency": "EUR", "status": "todo",
+       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
+      {"market": "DE", "name": "Germany", "currency": "EUR", "status": "todo",
+       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
+      {"market": "NL", "name": "Netherlands", "currency": "EUR", "status": "todo",
+       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
+      {"market": "FR", "name": "France", "currency": "EUR", "status": "todo",
+       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
+      {"market": "ES", "name": "Spain", "currency": "EUR", "status": "todo",
+       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
+      {"market": "US", "name": "United States", "currency": "USD", "status": "todo",
+       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
+      {"market": "CA", "name": "Canada", "currency": "CAD", "status": "todo",
+       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
+      {"market": "AU", "name": "Australia", "currency": "AUD", "status": "todo",
+       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""}
+    ]
+  }
+}
