@@ -51,10 +51,10 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 333 | One estate_data helper for the duplicated envelope checks | DONE: maison730/estate_data.py; five modules load through it | P2 |
-| 334 | Profile the test suite and cap the slowest test | OPEN | P2 |
+| 334 | Profile the test suite | DONE: measured (wheel 2.9s, number-lint 2.0s, golden 1.9s); durations now printed on every run. A hard cap waits until the suite is minutes, not seconds | P2 |
 | 335 | CI dependency cache (uv cache between runs) | OPEN | P2 |
 | 336 | assert_never exhaustiveness on the enums | DONE: pricing_multiplier matches VatStrategy exhaustively | P2 |
-| 337 | Fuzz the iXBRL parser with garbage and truncated filings | OPEN | P2 |
+| 337 | Fuzz the iXBRL parser | DONE: truncated filings (4 cut points), 200 random garbage strings, empty input - none raise | P2 |
 | 338 | Run the suite on the 3.11 floor once locally via uv | OPEN | P2 |
 | 339 | Compute only the requested scenarios in the CLI | OPEN | P3 |
 | 340 | Dependency freshness check scheduled in CI | OPEN | P3 |

@@ -20,8 +20,8 @@ types:  ## mypy on the package and the tests
 	@.venv/bin/mypy maison730/
 	@.venv/bin/mypy tests/
 
-test:  ## Full pytest suite
-	@.venv/bin/python -m pytest -q
+test:  ## Full pytest suite (slowest tests printed)
+	@.venv/bin/python -m pytest -q --durations=5
 
 test-shard:  ## Parallel run, one file per worker (CI)
 	@.venv/bin/python -m pytest -q -n auto --dist loadfile
