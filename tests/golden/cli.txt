@@ -95,3 +95,21 @@ per late night: 41 orders = 10.9/hr (22% of single-queue cap)
 late-night conversion of Òran Mór egress: 7.8%
 day capture of Hillhead Subway daily entries: 1.1%
 
+## Scale: paid-staff units and levers
+
+ Unit model                EBITDA   Labour 
+ ------------------------  -------  ------ 
+ owner works the evenings  £16,721  34.2%  
+ paid evening cover        £4,888   44.9%  
+ evening trade dropped     £8,623   38.9%  
+
+ Lever                   Delta   Basis                                                    
+ ----------------------  ------  -------------------------------------------------------- 
+ two extra late nights   £3,859  at 60% night yield; +15,187 at full yield, -2,257 at 40% 
+ drop the evening trade  £3,734  vs paid evening cover                                    
+ rent -£1,000/yr         £1,000  linear: every pound of rent is a pound of EBITDA         
+ classic chaud +£0.50    £897    at elasticity -0.8; break-even -1.13                     
+
+optimised unit (no evening, two extra nights at 60%): £12,481
+25 units at the conservative unit: net £276,036/yr, capital £375,000; payback 1.4y
+

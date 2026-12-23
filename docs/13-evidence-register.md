@@ -52,7 +52,7 @@
 | D-9 | Calibrated revenue distribution (Poisson mean/variance per daypart, moment-matched lognormal multiplier) and EVPI on the proceed/walk decision | `calibration.py`, `tests/test_calibration.py`; pipeline docs/18 |
 | D-10 | Licence ladder (EBITDA per grant): refuse £1,005 / 00:00 £4,117 / 01:00 £8,381 / 02:00 £12,672 / 03:00 £16,721; expected £11,872 and £13,953 with the five levers | `licence.py`, `tests/test_licence.py`; docs/15 §4 |
 | D-11 | Decision EVs: D3 signature tier +£5,172 over absorbing VAT; D2 licence levers +£2,082; D13 vegetarian claim at retail cheese −£19,310 | `decisions.py`, `tests/test_decision_registry.py` |
-| D-12 | Fit-out: £7,200 ceiling (phase 1 £6,400 + £800 dispenser; spare press from contingency) | docs/17; docs/05 equipment list |
+| D-12 | Fit-out: £7,200 ceiling (phase 1 £6,400 + £800 dispenser; spare press from contingency); realistic total £4,500 to £5,500 | docs/17; docs/11 §9 |
 
 ## ASSUMED (marked; each carries its upgrade measurement)
 

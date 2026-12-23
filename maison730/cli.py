@@ -122,11 +122,34 @@ def risk_section(md: bool) -> None:
     print()
 
 
+def scale_section(md: bool) -> None:
+    print("## Scale: paid-staff units and levers\n")
+    from .scale import chain, levers, units
+
+    header = ["Unit model", "EBITDA", "Labour"]
+    rows = [[u.model, f"£{u.ebitda:,.0f}", f"{u.labour_ratio:.1%}"] for u in units()]
+    table = fmt_table(rows, header)
+    print(table if md else _plain(table))
+    print()
+    lrows = [[l.name, f"£{l.delta:,.0f}", l.basis] for l in levers()]
+    ltable = fmt_table(lrows, ["Lever", "Delta", "Basis"])
+    print(ltable if md else _plain(ltable))
+    print()
+    from .scale import _with_late_nights
+
+    print(f"optimised unit (no evening, two extra nights at 60%): £{_with_late_nights(2).ebitda:,.0f}")
+    c = chain(25)
+    print(f"25 units at the conservative unit: net £{c.net:,.0f}/yr, "
+          f"capital £{c.capital:,.0f}" + f"; payback {c.payback_years:.1f}y")
+    print()
+
+
 SECTIONS = {
     "economics": economics_section,
     "menu": menu_section,
     "scenarios": scenarios_section,
     "risk": risk_section,
+    "scale": scale_section,
 }
 
 
