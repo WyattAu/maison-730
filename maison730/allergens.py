@@ -12,8 +12,9 @@ on the menu.
 from __future__ import annotations
 
 import datetime as dt
-import json
 from pathlib import Path
+
+from . import estate_data
 
 KIND = "maison730.allergen_sheets"
 SEED = Path("data/allergen-sheets.seed.json")
@@ -50,10 +51,7 @@ HERO_INGREDIENTS: tuple[str, ...] = (
 
 
 def load(path: str | Path = SEED) -> list[dict]:
-    raw = json.loads(Path(path).read_text())
-    if raw.get("fmt") != "estate.data" or raw.get("kind") != KIND:
-        raise ValueError(f"not a {KIND} estate.data file: {path}")
-    return raw["data"]["sheets"]
+    return estate_data.load(path, KIND)["sheets"]
 
 
 def expired(sheet: dict, today: dt.date | None = None) -> bool:

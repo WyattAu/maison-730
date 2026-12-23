@@ -1,7 +1,10 @@
 # One gate: lint + types + tests in a fixed order. `make check` is the only
 # command a contributor needs; CI runs exactly this. `make` alone prints help.
 .DEFAULT_GOAL := help
-.PHONY: help check check-full lint types test test-shard deps test-fast test-cov fix deadcode numbers trailers golden wheel render changelog prereg
+.PHONY: help doctor check check-full lint types test test-shard deps test-fast test-cov fix deadcode numbers trailers golden wheel render changelog prereg
+
+doctor:  ## Check the local toolchain, environment and forge reachability
+	@python3 tools/doctor.py
 
 help:  ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'

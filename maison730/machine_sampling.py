@@ -22,9 +22,10 @@ sample is visible, never implied.
 from __future__ import annotations
 
 import html
-import json
 from dataclasses import dataclass
 from pathlib import Path
+
+from . import estate_data
 
 KIND = "maison730.machine-samples"
 
@@ -160,10 +161,7 @@ def svg_scatter(listings: list[Listing], new_price: float, title: str = "Machine
 
 
 def load(path: str | Path) -> tuple[dict[str, list[Listing]], dict[str, float]]:
-    raw = json.loads(Path(path).read_text())
-    if raw.get("fmt") != "estate.data" or raw.get("kind") != KIND:
-        raise ValueError(f"not a {KIND} file: {path}")
-    data = raw["data"]
+    data = estate_data.load(path, KIND)
     by_class: dict[str, list[Listing]] = {}
     for m in data["machines"]:
         by_class.setdefault(m["klass"], []).append(

@@ -23,6 +23,7 @@ single largest correction to the original plan.
 """
 
 from dataclasses import dataclass
+from typing import assert_never
 from enum import Enum
 
 from .constants import UK, UK2026
@@ -51,13 +52,25 @@ def registration_required(revenue: float, u: UK2026 = UK) -> bool:
     return revenue > u.vat_registration_threshold
 
 
+def pricing_multiplier(params: VatParams) -> float:
+    """Revenue multiplier from the strategy - exhaustive by construction.
+
+    A new VatStrategy member fails type checking here (assert_never)
+    instead of silently taking a default branch (docs/32 #336).
+    """
+    v = vatable_revenue_share()
+    match params.strategy:
+        case VatStrategy.NONE | VatStrategy.ABSORB:
+            return 1.0
+        case VatStrategy.REPRICE:
+            return (1 - v) + v * params.reprice_factor * (1.0 - params.demand_haircut)
+        case unhandled:
+            assert_never(unhandled)
+
+
 def effective_revenue(revenue: float, params: VatParams) -> float:
     """Gross revenue after the strategy's pricing effect."""
-    if params.strategy is not VatStrategy.REPRICE:
-        return revenue
-    v = vatable_revenue_share()
-    z = 1.0 - v
-    return revenue * z + revenue * v * params.reprice_factor * (1.0 - params.demand_haircut)
+    return revenue * pricing_multiplier(params)
 
 
 def net_vat_cost(

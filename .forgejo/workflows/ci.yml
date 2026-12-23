@@ -3,6 +3,9 @@
 # Auth is a per-command header from the runner token (never a global
 # extraheader: a duplicated Authorization header breaks the clone).
 name: gate
+concurrency:
+  group: gate-${{ github.ref }}
+  cancel-in-progress: true
 on:
   push:
     branches: [main]

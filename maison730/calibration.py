@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import json
 import math
+from . import estate_data
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -77,10 +78,7 @@ class ObservationSet:
 
     @classmethod
     def load(cls, path: str | Path) -> "ObservationSet":
-        raw = json.loads(Path(path).read_text())
-        if raw.get("fmt") != "estate.data" or raw.get("kind") != KIND:
-            raise ValueError(f"not a {KIND} estate.data file: {path}")
-        return cls.from_dict(raw["data"])
+        return cls.from_dict(estate_data.load(path, KIND))
 
     def save(self, path: str | Path, updated_at: str) -> None:
         payload = {

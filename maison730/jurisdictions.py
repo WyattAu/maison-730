@@ -12,8 +12,9 @@ research task (each needs a primary source), not a code change.
 
 from __future__ import annotations
 
-import json
 from pathlib import Path
+
+from . import estate_data
 
 KIND = "maison730.jurisdictions"
 SEED = Path("data/jurisdictions.seed.json")
@@ -22,10 +23,7 @@ SECTIONS = ("vat", "allergens", "employment", "late_hours", "franchise")
 
 
 def load(path: str | Path = SEED) -> list[dict]:
-    raw = json.loads(Path(path).read_text())
-    if raw.get("fmt") != "estate.data" or raw.get("kind") != KIND:
-        raise ValueError(f"not a {KIND} estate.data file: {path}")
-    return raw["data"]["markets"]
+    return estate_data.load(path, KIND)["markets"]
 
 
 def gaps(rows: list[dict] | None = None) -> list[str]:

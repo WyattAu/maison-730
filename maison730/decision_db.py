@@ -20,6 +20,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from . import estate_data
+
 KIND = "maison730.decisions"
 DB_PATH = Path("data/decisions.db")
 SEED_PATH = Path("data/decisions.seed.json")
@@ -54,10 +56,7 @@ def load_seed(conn: sqlite3.Connection, seed_path: str | Path | None = None) -> 
 
         records = rows()
     else:
-        raw = json.loads(Path(seed_path).read_text())
-        if raw.get("fmt") != "estate.data" or raw.get("kind") != KIND:
-            raise ValueError(f"not a {KIND} estate.data file: {seed_path}")
-        records = raw["data"]["decisions"]
+        records = estate_data.load(seed_path, KIND)["decisions"]
     n = 0
     for d in records:
         conn.execute(
