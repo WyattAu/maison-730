@@ -31,6 +31,7 @@
 | V-21 | Current tenancy (last known): Oui Knob Of Butter Ltd (SC723759), trading as The Butter Box, from Jul 2024; filings name no landlord | Companies House SC723759 iXBRL (filed legal name); Glasgow Times/Live Jul 2024 |
 | V-26 | Competitor finances (Cottonrake SC452226, FY to 30 Jun 2025): net assets £114,502; stocks £42,100 (2024 £5,100); debtors £267,452 (intercompany); bank loans/overdrafts ~£99k; tax & social-security creditor £77,611; tangible assets £55,691; **average employees 22**. No P&L delivered (s444(1)) | Companies House SC452226 iXBRL, parsed by maison730.accounts |
 | V-27 | The Butter Box operator (Oui Knob Of Butter Ltd SC723759) FY25 balance sheet: fit-out additions £15,363; VAT recoverable £4,330 (VAT-registered); 1 average employee; trade creditors £11,678 + loans £10,251 | Companies House SC723759 iXBRL |
+| V-28 | Price points used across the docs: EA cap £10,500; couverture £11.80/kg (Callebaut) and £10.26/kg (CFW 811); machines £129.99 (used Buffalo press) and £194 (new Adexa dispenser) | data/suppliers.seed.json; docs/22 |
 | V-24 | **Macphail is the police-box landlord**: the Wilson Street box (later The Cheese Box, opened Aug 2024) was advertised for rent in Nov 2019 as "propriété Macphail" (stock photo captions, Alamy); The Cheese Box operators referred the landlord contact to us | Alamy image captions 2ABJGDG/2ABJGDC (photographed 18 Nov 2019); referral from The Cheese Box |
 | V-25 | **MACPHAIL PROPERTY SERVICES LTD (SC538395)**: incorporated 20 Jun 2016, Active, SIC 68209 (letting/operating of own or leased real estate), accounts to 30 Jun 2025 filed; registered office "Police Station, Main Street, Bridge of Earn, Perth"; director Peter David Macphail (address "Police Station, Kelburne Oval, Paisley") , the company specialises in ex-police-station lettings | Companies House SC538395; firstreport.co.uk credit report (10 Dec 2026); 1stdirectory.co.uk officer record |
 | V-22 | Box occupancy: **RESOLVED. The Butter Box is PERMANENTLY CLOSED (Google Maps, captured 21 Dec 2026) and the box stands vacant** (primary site visit, Dec 2026: box dark, no store). Availability and head interest remain open (A-11). Directory listings showing it active are stale. Evidence screenshot: `docs/evidence/butterbox-maps-permanently-closed-2026-12-21.png` | Google Maps listing "The Butter Box, Coffee stand" (screenshot on file); primary site visit Dec 2026 |
@@ -49,6 +50,9 @@
 | D-7 | Demand feasibility: 220–300 orders/wk; 10.6% egress conversion; 30% queue utilisation | `feasibility.py` |
 | D-8 | 07:30-vs-08:00 start delta: +2 staff-hrs/wk ≈ £1,944/yr (× £19.44 × 50 weeks) ≈ 2.3 orders/day to self-fund (scales the pre-correction 2.0) | derived from D-1 rates |
 | D-9 | Calibrated revenue distribution (Poisson mean/variance per daypart, moment-matched lognormal multiplier) and EVPI on the proceed/walk decision | `calibration.py`, `tests/test_calibration.py`; pipeline docs/18 |
+| D-10 | Licence ladder (EBITDA per grant): refuse £1,005 / 00:00 £4,117 / 01:00 £8,381 / 02:00 £12,672 / 03:00 £16,721; expected £11,872 and £13,953 with the five levers | `licence.py`, `tests/test_licence.py`; docs/15 §4 |
+| D-11 | Decision EVs: D3 signature tier +£5,172 over absorbing VAT; D2 licence levers +£2,082; D13 vegetarian claim at retail cheese −£19,310 | `decisions.py`, `tests/test_decision_registry.py` |
+| D-12 | Fit-out: £7,200 ceiling (phase 1 £6,400 + £800 dispenser; spare press from contingency) | docs/17; docs/05 equipment list |
 
 ## ASSUMED (marked; each carries its upgrade measurement)
 
