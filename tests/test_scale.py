@@ -50,3 +50,24 @@ def test_chain_arithmetic():
 def test_franchise_scales_linearly():
     assert franchise(10) == 2 * franchise(5)
     assert franchise(0) == 0
+
+
+def test_portfolio_shares_a_common_shock():
+    from maison730.scale import portfolio
+
+    a = portfolio(units=25, seed=1)
+    b = portfolio(units=25, seed=1)
+    assert (a.mean, a.p_loss) == (b.mean, b.p_loss)  # deterministic
+    # a fully correlated chain has a fatter tail than independent units
+    correlated = portfolio(units=25, seed=2, common_sd=0.30, idio_sd=0.25)
+    independent = portfolio(units=25, seed=2, common_sd=0.0, idio_sd=0.25)
+    assert correlated.p5 < independent.p5
+    assert correlated.p_loss >= independent.p_loss
+
+
+def test_portfolio_with_no_shock_is_exactly_the_sum():
+    from maison730.scale import _with_late_nights, portfolio
+
+    r = portfolio(units=10, seed=3, common_sd=0.0, idio_sd=0.0)
+    assert r.mean == 10 * _with_late_nights(2).ebitda
+    assert r.p_loss == 0

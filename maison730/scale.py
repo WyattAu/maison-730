@@ -11,6 +11,7 @@ every late night the licence allows.
 
 from __future__ import annotations
 
+import random
 from dataclasses import dataclass, replace
 
 from .elasticity import CHAUD_UP, ebitda_delta
@@ -130,3 +131,39 @@ def franchise(units: int, royalty_pct: float = 0.08, supply_margin_pct: float = 
               revenue_per_unit: float = 146_400.0) -> float:
     """Asset-light annual income: royalty plus supply-chain margin per unit."""
     return units * revenue_per_unit * (royalty_pct + supply_margin_pct)
+
+
+@dataclass(frozen=True, slots=True)
+class Portfolio:
+    """A chain-year distribution: units share a common shock."""
+
+    units: int
+    draws: int
+    mean: float
+    p5: float
+    p50: float
+    p_loss: float  # P(the chain's year is negative)
+    worst: float
+
+
+def portfolio(units: int = 25, draws: int = 10_000, seed: int = 730,
+              common_sd: float = 0.30, idio_sd: float = 0.25) -> Portfolio:
+    """Monte Carlo over a chain where every unit shares a common shock.
+
+    Each unit's EBITDA = base x (1 + common + idiosyncratic), with the
+    common shock (brand, supplier, macro) identical across units. Zero
+    common_sd would be the independence illusion. Both sds are A-marked.
+    """
+    base = _with_late_nights(2).ebitda
+    rng = random.Random(seed)
+    totals = []
+    for _ in range(draws):
+        common = rng.gauss(0.0, common_sd)
+        totals.append(sum(base * (1 + common + rng.gauss(0.0, idio_sd)) for _ in range(units)))
+    totals.sort()
+
+    def pct(p: float) -> float:
+        return totals[min(draws - 1, round(p * (draws - 1)))]
+
+    return Portfolio(units=units, draws=draws, mean=sum(totals) / draws, p5=pct(0.05),
+                     p50=pct(0.5), p_loss=sum(1 for x in totals if x < 0) / draws, worst=totals[0])

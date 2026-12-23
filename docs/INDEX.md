@@ -29,3 +29,4 @@
 | 27-expansion-backlog-5.md     | v1.0           | 2026-12-22 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 28-business-review.md         | v1.0           | 2026-12-23 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 29-scaling-strategy.md        | v1.0           | 2026-12-23 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 30-expansion-backlog-6.md     | v1.0           | 2026-12-23 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |

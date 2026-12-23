@@ -71,6 +71,7 @@
 | A-11 | Box available to lease; who holds the head interest | occupancy CONFIRMED (V-22): Butter Box permanently closed, box found vacant; availability and head interest unconfirmed. Macphail is the letting landlord (V-24/V-25); CDESPT is the heritage trust (V-20) | the docs/12 email reply (landlord confirms tenancy status + availability); SAA valuation roll (free, saa.gov.uk, search G12 0UE); check the Butter Box's Instagram last-post date as a closure signal |
 | A-12 | Waste buffer 1.5–2.5% | sector-normal planning figure | weekly waste log vs COGS% reconciliation, weeks 1–8; docs/18 pipeline |
 | A-13 | Lone-working kit: panic alarm ~£20; CCTV line £420/yr (already in overheads) | market price for a personal alarm; the CCTV line is the docs/04 itemisation | alarm-service quote; broker review of the policy (docs/05) |
+| A-14 | Extra late night draws 60% of a Fri/Sat night's revenue | nightlife concentrates (One Mór 12-13 waves/month, Fri/Sat); at 40% the extra nights lose money | count one Thursday night: orders and ticket, then re-rate docs/29 |
 
 ## Governance
 
