@@ -52,7 +52,7 @@ golden:  ## Regenerate the golden snapshots (review the diff)
 	@REGEN=1 .venv/bin/python -m pytest -q tests/test_invariants.py &>/dev/null; echo "golden regenerated: tests/golden/"
 
 wheel:  ## Build the distribution wheel into dist/
-	@.venv/bin/pip wheel . -w dist --no-deps -q && ls dist/maison730-*.whl
+	@uv build --wheel --out-dir dist -q 2>/dev/null || .venv/bin/pip wheel . -w dist --no-deps -q; ls dist/maison730-*.whl
 
 render:  ## Render the markdown tables for pasting
 	@.venv/bin/python -m maison730 --markdown > /tmp/maison730-render.md && echo "rendered to /tmp/maison730-render.md"

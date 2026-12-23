@@ -4,5 +4,5 @@ Documentation=file:///home/wyatt/dev/maison-730/docs/26-expansion-backlog-4.md
 
 [Service]
 Type=oneshot
-ExecStart=%h/dev/maison-730/tools/nightly.sh
+ExecStart=%h/dev/src/forgejo.wyattau.com/wyatt_admin/maison-730/tools/nightly.sh
 Nice=10

@@ -58,11 +58,13 @@ def test_risk_section_matches_golden(capsys):
 @pytest.mark.slow
 def test_wheel_builds(tmp_path):
     """#138: packaging rots silently unless something builds it."""
+    import shutil
     import subprocess
 
-    res = subprocess.run(
-        [sys.executable, "-m", "pip", "wheel", ".", "-w", str(tmp_path), "--no-deps", "-q"],
-        capture_output=True, text=True,
-    )
+    if shutil.which("uv"):
+        cmd = ["uv", "build", "--wheel", "--out-dir", str(tmp_path)]
+    else:
+        cmd = [sys.executable, "-m", "pip", "wheel", ".", "-w", str(tmp_path), "--no-deps", "-q"]
+    res = subprocess.run(cmd, capture_output=True, text=True)
     assert res.returncode == 0, res.stderr
     assert list(tmp_path.glob("maison730-*.whl"))

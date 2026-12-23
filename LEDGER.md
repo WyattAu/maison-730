@@ -10,6 +10,7 @@ Append-only session state (docs/30 #305). Resume from the top block, never from 
 | Scaling unit | paid staff, no evening: £8,623; optimised (2 extra nights at 60% yield): £12,481; 25 units net £276,036 on £375,000 capital |
 | The one unproven number | night yield (A-14): pre-registered, needs a counted Thursday |
 | Gate | `make check` = voice-lint strict + mypy (code and tests) + suite; `make check-full` adds coverage floor + number lint |
+| Repo location | `~/dev/src/forgejo.wyattau.com/wyatt_admin/maison-730` (estate convention; moved 23 Dec from `~/dev/maison-730`) |
 | Forge | forgejo.wyattau.com (services01): CI workflow green; pushes intermittent, retry `git push origin main` |
 | Open owner decisions | evening-hours reading; lease/licence reply from Macphail (chase 28 Dec phone, 4 Jan written) |
 | Next actions | push the last local commit; count a Thursday night; licensing pre-app; 8 jurisdiction matrices (GB verified only) |

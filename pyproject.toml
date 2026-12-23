@@ -10,7 +10,7 @@ requires-python = ">=3.11"
 license = { text = "Proprietary" }
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pytest-cov>=5", "mypy>=1.10", "ruff>=0.6", "radon>=6", "pytest-xdist>=3"]
+dev = ["pytest>=8", "pytest-cov>=5", "mypy>=1.10", "ruff>=0.6", "radon>=6", "pytest-xdist>=3", "vulture>=2"]
 
 [project.scripts]
 maison730 = "maison730.cli:main"
