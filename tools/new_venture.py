@@ -40,6 +40,21 @@ BUNDLED: dict[str, tuple[str, list[tuple[str, str]]]] = {
             ("from .pnl import Scenario", "from model.pnl import Scenario  # TODO: wire your P&L"),
         ],
     ),
+    "model/scale.py": (
+        "scale.py",
+        [
+            (
+                "from .elasticity import CHAUD_UP, ebitda_delta",
+                "from model.elasticity import CHAUD_UP, ebitda_delta  # TODO: wire your elasticity",
+            ),
+            ("from .pnl import compute", "from model.pnl import compute  # TODO: wire your P&L"),
+            ("from .scenarios import SCENARIOS", "from model.scenarios import SCENARIOS  # TODO: wire your scenarios"),
+            (
+                "from .scenarios_evening import EVENING_SCENARIOS",
+                "from model.scenarios_evening import EVENING_SCENARIOS  # TODO: wire your evening scenarios",
+            ),
+        ],
+    ),
 }
 
 TEMPLATES: dict[str, str] = {

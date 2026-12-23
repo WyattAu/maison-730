@@ -81,7 +81,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 299 | Bundle scale.py into the venture scaffold | OPEN | P2 |
+| 299 | Bundle scale.py into the venture scaffold | DONE: bundled by reference with wiring TODOs | P2 |
 | 300 | Portfolio model with correlated shocks | DONE: scale.portfolio - a shared shock fattens the tail (worst -28,452 at 30% shared vs +239,917 independent) | P1 |
 | 301 | Jurisdiction-aware constants as data | OPEN | P2 |
 | 302 | Currency-aware P&L | OPEN | P2 |
@@ -92,7 +92,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 304 | Register the night-yield assumption | DONE: A-14 in docs/13 with its upgrade measurement | P1 |
-| 305 | Session ledger in the repo | OPEN | P2 |
+| 305 | Session ledger in the repo | DONE: LEDGER.md - resume block + append-only log | P2 |
 
 ## If ten get done next
 
