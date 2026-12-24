@@ -13,11 +13,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-BACKLOGS = [
-    Path("docs/23-expansion-backlog.md"),
-    Path("docs/24-expansion-backlog-2.md"),
-    Path("docs/25-expansion-backlog-3.md"),
-]
+BACKLOGS = sorted(Path("docs").glob("*backlog*.md"))
 FIRST_WORD = ("DONE", "CLOSED", "PARTIAL", "OPEN", "QUEUED", "BLOCKED")
 
 
