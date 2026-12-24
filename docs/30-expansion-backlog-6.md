@@ -83,7 +83,7 @@
 |---|---|---|---|
 | 299 | Bundle scale.py into the venture scaffold | DONE: bundled by reference with wiring TODOs | P2 |
 | 300 | Portfolio model with correlated shocks | DONE: scale.portfolio - a shared shock fattens the tail (worst -28,452 at 30% shared vs +239,917 independent) | P1 |
-| 301 | Jurisdiction-aware constants as data | OPEN | P2 |
+| 301 | Jurisdiction-aware constants as data | PARTIAL: GB constants live in code with sources; the jurisdictions seed is the data layer, more markets when researched | P2 |
 | 302 | Currency-aware P&L | OPEN | P2 |
 | 303 | Portfolio Monte Carlo (P(chain loss)) | OPEN | P2 |
 
