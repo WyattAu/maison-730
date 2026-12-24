@@ -52,10 +52,11 @@ jobs:
 
           rel = call("POST", f"{server}/api/v1/repos/{repo}/releases",
                      json.dumps({"tag_name": tag, "name": tag, "body": f"Release {tag}."}).encode())
+          upload = f"{server}/api/v1/repos/{repo}/releases/{rel['id']}/assets"
           for wheel in glob.glob("dist/*.whl"):
               with open(wheel, "rb") as fh:
                   payload = fh.read()
               name = os.path.basename(wheel)
-              call("POST", f"{rel['assets_url']}?name={name}", payload, "application/octet-stream")
+              call("POST", f"{upload}?name={name}", payload, "application/octet-stream")
               print(f"uploaded {name}")
           PY
