@@ -50,8 +50,15 @@ jobs:
               with urllib.request.urlopen(req, timeout=60) as r:
                   return json.loads(r.read() or b"{}")
 
-          rel = call("POST", f"{server}/api/v1/repos/{repo}/releases",
-                     json.dumps({"tag_name": tag, "name": tag, "body": f"Release {tag}."}).encode())
+          import urllib.error
+
+          try:
+              rel = call("POST", f"{server}/api/v1/repos/{repo}/releases",
+                         json.dumps({"tag_name": tag, "name": tag, "body": f"Release {tag}."}).encode())
+          except urllib.error.HTTPError as e:
+              if e.code != 409:
+                  raise
+              rel = call("GET", f"{server}/api/v1/repos/{repo}/releases/tags/{tag}")  # already exists
           upload = f"{server}/api/v1/repos/{repo}/releases/{rel['id']}/assets"
           for wheel in glob.glob("dist/*.whl"):
               with open(wheel, "rb") as fh:
