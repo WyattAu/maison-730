@@ -22,6 +22,9 @@ calibration pipeline (docs/18) is the bridge.
 
 from __future__ import annotations
 
+import datetime as dt
+from pathlib import Path
+
 HOURS = tuple(range(24))
 
 # Weekday subway boarding shape (relative weights). Peak 08-09 and 17-18.
@@ -143,3 +146,62 @@ def peak_hour(day: str = "Sat", month: int = 6) -> tuple[int, float]:
     comp = composite(day, month)
     h = max(HOURS, key=lambda x: comp[x]["total"])
     return h, comp[h]["total"]
+
+# ---- weather (#59): an A-marked planning curve, backtested in tools/weather_backtest.py
+
+
+def weather_multiplier(mean_temp_c: float, rain_mm: float = 0.0) -> float:
+    """Demand multiplier for a day's weather (A-15).
+
+    Cold lifts hot-drink demand and heavy rain dents footfall, within
+    caps. The curve is a planning shape only: it is upgraded by the
+    sales-vs-weather validation in docs/32 #209, not by more opinion.
+    """
+    m = 1.0 + 0.025 * (8.0 - mean_temp_c)
+    if rain_mm > 5.0:
+        m -= 0.08
+    return min(1.3, max(0.7, m))
+
+
+def weather_stats(daily: list[tuple[float, float]]) -> dict[str, float]:
+    """Distribution of daily multipliers from (mean temp C, rain mm) days."""
+    mults = sorted(weather_multiplier(temp, rain) for temp, rain in daily)
+    if not mults:
+        return {"mean": 0.0, "p10": 0.0, "p50": 0.0, "p90": 0.0, "min": 0.0, "max": 0.0}
+
+    def pct(q: float) -> float:
+        return mults[min(len(mults) - 1, max(0, round(q * (len(mults) - 1))))]
+
+    return {
+        "mean": sum(mults) / len(mults),
+        "p10": pct(0.10),
+        "p50": pct(0.50),
+        "p90": pct(0.90),
+        "min": mults[0],
+        "max": mults[-1],
+    }
+
+# ---- university calendar (#60): term overlay from the session dates ----
+
+CALENDAR_PATH = Path("data/university-calendar.seed.json")
+CALENDAR_KIND = "maison730.university_calendar"
+SUMMER_FACTOR = 0.4  # A-marked: outside the published session, students are mostly away
+
+
+def load_calendar(path: str | Path = CALENDAR_PATH) -> list[dict]:
+    from . import estate_data
+
+    return estate_data.load(path, CALENDAR_KIND)["periods"]
+
+
+def academic_factor(day: dt.date, periods: list[dict] | None = None) -> float:
+    """1.0 in teaching, 0.85 in exams, 0.55 in vacations, 0.4 in summer.
+
+    Later periods in the seed win on overlap (welcome weeks after vacation).
+    Factors are A-marked planning values pending the sales validation.
+    """
+    factor = SUMMER_FACTOR
+    for period in periods if periods is not None else load_calendar():
+        if dt.date.fromisoformat(period["start"]) <= day <= dt.date.fromisoformat(period["end"]):
+            factor = float(period["factor"])
+    return factor

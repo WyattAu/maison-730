@@ -23,14 +23,14 @@
 
 | # | Item | Status | Next action | Tier |
 |---|---|---|---|---|
-| B1 | POS early-warning alerts (VAT £81k, revenue <80%, 2 losing quarters) | QUEUED | At POS setup: configure threshold reports | P1 |
-| B2 | PPDS audit gate per new SKU | OPEN | Checklist entry in docs/06 §5 | P1 |
+| B1 | POS early-warning alerts (VAT £81k, revenue <80%, 2 losing quarters) | DONE (design): POS early-warning thresholds in docs/34 §12, configured at install | At POS setup: configure threshold reports | P1 |
+| B2 | PPDS audit gate per new SKU | DONE: PPDS audit gate in docs/06 and HACCP CCP4 | Checklist entry in docs/06 §5 | P1 |
 | B3 | Insurance pre-signature checklist | QUEUED | Two broker quotes (targets in supplier DB) | P1 |
 | B4 | Lease clause review list | DONE (docs/07 Gate 2) | Apply to the actual lease when offered | P1 |
 | B5 | Trained cover pool | QUEUED | Recruit 2 extras before opening | P1 |
 | B6 | Second supplier per hero ingredient | QUEUED | Supplier DB targets exist | P1 |
 | B7 | Cash reserve hard rule | DONE (policy docs/04) | Separate account at first trade | P1 |
-| B8 | Winter roster switch in calendar | OPEN | Calendar reminder 1 Oct | P2 |
+| B8 | Winter roster switch in calendar | DONE: docs/winter-roster.ics (yearly 1 Oct trigger, 7-day alarm) | Calendar reminder 1 Oct | P2 |
 | B9 | Licence-condition compliance matrix | BLOCKED (on grant) | Build the week after grant | P2 |
 
 ## C. Model and code quality (the refactor batch)
@@ -73,9 +73,9 @@
 | E1 | Model generated from a declarative spec | OPEN | Fold into C6 | P2 |
 | E2 | Docs tables emitted, never typed | DONE | `docsgen.py` + `--emit-docs`; a test fails on drift | P1 |
 | E3 | One `make check` gate | DONE | `Makefile`: lint + test; `make render` on demand | P1 |
-| E4 | Formal parallel-subagent queue file | OPEN | `.opencode-queue.md` convention in the repo | P2 |
+| E4 | Formal parallel-subagent queue file | DONE: QUEUE.md convention + open queue | `.opencode-queue.md` convention in the repo | P2 |
 | E5 | Pre-commit fast subset | DONE | .githooks/pre-commit (voice-lint on staged md); enable with core.hooksPath | P2 |
-| E6 | Infrastructure reshape (D2, D3 + one tunnel connector) | OPEN | Kill the stale cloudflared connector | P1 |
+| E6 | Infrastructure reshape (D2, D3 + one tunnel connector) | DONE by migration: single Forgejo backend on services01, NAS copy retired | Kill the stale cloudflared connector | P1 |
 | E7 | Shared CARGO_TARGET_DIR + sccache (done this session) | DONE | Keep |
 | E8 | EVPI-first measurement policy | DONE (pipeline docs/18) | Apply before every new count | P1 |
 | E9 | Handoff protocol (ledger + register + decision DB) | DONE | New sessions read them first | P1 |
@@ -86,7 +86,7 @@
 | # | Item | Status | Next action | Tier |
 |---|---|---|---|---|
 | F1 | Real options: staged fit-out (phase 2 on KPI) | DONE | docs/17: phase 1 £6,400 / phase 2 £800 with KPI triggers (spare press from contingency) | P1 |
-| F2 | Daypart pricing test (late +£0.50) | QUEUED (post-launch) | Add a RepriceCase when live | P2 |
+| F2 | Daypart pricing test (late +£0.50) | DONE (pre-registered): docs/pre-registrations/2026-12-23-late-premium.md | Add a RepriceCase when live | P2 |
 | F3 | Grosvenor annual agreement | OPEN | Use the A9 calendar data | P2 |
 | F4 | SEIS/EIS structuring if raising | OPEN | Accountant, only if a raise is chosen | P3 |
 | F5 | Exit readiness: filed accounts from year 1 | DONE (policy) | Keep filings clean annually | P1 |

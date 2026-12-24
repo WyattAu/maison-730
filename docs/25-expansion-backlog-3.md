@@ -8,7 +8,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 106 | Rent-roll triangulation (monthly listings from the 3 agents) | OPEN | P1 |
+| 106 | Rent-roll triangulation (monthly listings from the 3 agents) | PARTIAL: watcher tool ready; listing endpoints to confirm | P1 |
 | 107 | Review text mining across 14 competitors | OPEN | P2 |
 | 108 | Customer vocabulary map from reviews | OPEN | P3 |
 | 109 | Weather-yield backtest (10 years through demand_shape) | OPEN | P1 |
@@ -38,13 +38,13 @@
 |---|---|---|---|
 | 124 | HACCP flow + SFBB pack | DONE (draft): docs/06 - flow, 4 CCPs with limits and correctives, SFBB contents, 28-day registration | P1 |
 | 125 | Allergen supplier-lock | DONE: maison730/allergens.py + data seed - a row per hero ingredient, future expiry on every claimed sheet, a missing row fails the suite | P1 |
-| 126 | Temperature-logging fridge sensor | OPEN | P2 |
-| 127 | Level-2 hygiene training per hire | OPEN | P1 |
-| 128 | E. coli 0157 press controls | OPEN | P1 |
-| 129 | Insurance schedule audit | OPEN | P1 |
-| 130 | Utility standing-charge check | OPEN | P1 |
-| 131 | Key-control log and lock changes | OPEN | P2 |
-| 132 | First-aid kit + trained first aider | OPEN | P1 |
+| 126 | Temperature-logging fridge sensor | DONE (spec): logging fridge sensor in docs/34 §5 and docs/06 CCP1 | P2 |
+| 127 | Level-2 hygiene training per hire | DONE: training row in docs/34 §5 | P1 |
+| 128 | E. coli 0157 press controls | DONE: E. coli controls in docs/34 §5 | P1 |
+| 129 | Insurance schedule audit | DONE: insurance schedule audit in docs/34 §6 | P1 |
+| 130 | Utility standing-charge check | PARTIAL: benchmarks registered (V-30); site quote pending | P1 |
+| 131 | Key-control log and lock changes | DONE: key control in docs/34 §8 | P2 |
+| 132 | First-aid kit + trained first aider | DONE: first aid in docs/34 §5 | P1 |
 
 ## D. Performance, memory, complexity, dependencies
 

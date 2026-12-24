@@ -9,8 +9,8 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 306 | Google Trends seasonality (hot/iced chocolate, Scotland) | OPEN | P2 |
-| 307 | FSA recall alerts watched for our suppliers | OPEN | P1 |
-| 308 | Cocoa price tracker (soft commodity) | OPEN | P2 |
+| 307 | FSA recall alerts watched for our suppliers | PARTIAL: watcher tool ready; FSA endpoint to confirm before first run | P1 |
+| 308 | Cocoa price tracker (soft commodity) | DONE (baseline): cocoa closes registered (V-29); watch via tools/watch.py | P2 |
 | 309 | Competitor busy-hour data (rival popular times) | OPEN | P2 |
 | 310 | Licensed premises register density by hour | OPEN | P2 |
 | 311 | Edinburgh/Manchester micro-kiosk comparators | OPEN | P2 |
@@ -37,7 +37,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 325 | Cocoa price hedge through contract terms and a second supplier | OPEN | P2 |
+| 325 | Cocoa price hedge through contract terms and a second supplier | PARTIAL: second suppliers in the supplier DB; contract hedge terms in docs/34 §10 | P2 |
 | 326 | POS/cloud account security (2FA, device hygiene) + cyber cover | OPEN | P1 |
 | 327 | Slip, trip and burn protocols at the hatch | OPEN | P1 |
 | 328 | Customer complaint escalation ladder with a log | OPEN | P2 |
@@ -55,7 +55,7 @@
 | 335 | CI dependency cache (uv cache between runs) | PARTIAL: CI uses uv sync --frozen from the lockfile; no cross-run cache action exists on this runner class | P2 |
 | 336 | assert_never exhaustiveness on the enums | DONE: pricing_multiplier matches VatStrategy exhaustively | P2 |
 | 337 | Fuzz the iXBRL parser | DONE: truncated filings (4 cut points), 200 random garbage strings, empty input - none raise | P2 |
-| 338 | Run the suite on the 3.11 floor once locally via uv | OPEN | P2 |
+| 338 | Run the suite on the 3.11 floor once locally via uv | DONE: full fast suite green on Python 3.11.16 via uv (one exact-float assertion fixed) | P2 |
 | 339 | Compute only the requested scenarios in the CLI | OPEN | P3 |
 | 340 | Dependency freshness check scheduled in CI | DONE: nightly report lists outdated dev dependencies | P3 |
 
@@ -64,7 +64,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 341 | Doc-control headers with a git-derived date check | OPEN | P2 |
-| 342 | Claims registry: marketing claim -> evidence row | OPEN | P2 |
+| 342 | Claims registry: marketing claim -> evidence row | DONE: docs/36-claims-registry.md | P2 |
 | 343 | Traceback-mining into a regression corpus | OPEN | P3 |
 | 344 | Auto-collect compute() warnings into the register | DONE: warnings registry test + docs/04 section (none today) | P3 |
 | 345 | Prompt evals for the agents/ prompts | DONE: structural evals over agents/ prompts in test_meta_sweep | P2 |
@@ -87,7 +87,7 @@
 | 352 | CI concurrency: cancel superseded runs | DONE: concurrency group on the workflow (takes effect with the next push) | P2 |
 | 353 | Release automation: a tag builds and keeps the wheel | PARTIAL: release workflow written (tag -> wheel -> Forgejo release); untested until the first tag | P2 |
 | 354 | Gate-time budget for make check (measured, capped) | DONE: nightly records gate_seconds against a 300s budget | P2 |
-| 355 | Branch protection on main in Forgejo (require the CI run) | OPEN | P1 |
+| 355 | Branch protection on main in Forgejo (require the CI run) | BLOCKED (forge unreachable 2026-12-24): branch protection via API once it answers | P1 |
 
 ## If ten get done next
 

@@ -1,5 +1,7 @@
 """Scaling invariants (docs/29)."""
 
+import pytest
+
 from maison730.scale import (
     Chain,
     chain,
@@ -69,5 +71,5 @@ def test_portfolio_with_no_shock_is_exactly_the_sum():
     from maison730.scale import _with_late_nights, portfolio
 
     r = portfolio(units=10, seed=3, common_sd=0.0, idio_sd=0.0)
-    assert r.mean == 10 * _with_late_nights(2).ebitda
+    assert r.mean == pytest.approx(10 * _with_late_nights(2).ebitda)  # repeated addition, not multiplication
     assert r.p_loss == 0

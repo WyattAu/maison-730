@@ -1,0 +1,21 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "maison730.university_calendar",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "data": {
+    "institution": "University of Glasgow",
+    "session": "2026-27",
+    "source": "gla.ac.uk/myglasgow/policy/sessiondates/session2026-27 (accessed 2026-12-24)",
+    "periods": [
+      {"name": "semester 1 teaching", "start": "2026-09-21", "end": "2026-12-04", "factor": 1.0},
+      {"name": "semester 1 exams", "start": "2026-12-07", "end": "2026-12-18", "factor": 0.85},
+      {"name": "winter vacation", "start": "2026-12-21", "end": "2027-01-05", "factor": 0.55},
+      {"name": "january welcome week", "start": "2027-01-06", "end": "2027-01-10", "factor": 1.0},
+      {"name": "semester 2 teaching", "start": "2027-01-11", "end": "2027-03-26", "factor": 1.0},
+      {"name": "spring vacation", "start": "2027-03-29", "end": "2027-04-16", "factor": 0.55},
+      {"name": "revision and exams", "start": "2027-04-19", "end": "2027-05-21", "factor": 0.85},
+      {"name": "autumn welcome week", "start": "2026-09-14", "end": "2026-09-20", "factor": 1.0}
+    ]
+  }
+}

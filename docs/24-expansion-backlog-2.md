@@ -8,16 +8,16 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 56 | Companies House filing watcher (parser exists) | OPEN | P1 |
-| 57 | Planning applications feed (G12, food/retail) | OPEN | P2 |
-| 58 | Licensing committee agenda watcher | OPEN | P1 |
-| 59 | Weather into `demand_shape` (Open-Meteo) | OPEN | P1 |
-| 60 | University calendar overlay | OPEN | P2 |
+| 56 | Companies House filing watcher (parser exists) | PARTIAL: tools/ch_watch.py summarises downloaded filings; downloads need operator access | P1 |
+| 57 | Planning applications feed (G12, food/retail) | PARTIAL: tools/watch.py generic watcher; planning endpoint to confirm before first run | P2 |
+| 58 | Licensing committee agenda watcher | PARTIAL: same watcher; committee agenda endpoint to confirm | P1 |
+| 59 | Weather into `demand_shape` (Open-Meteo) | DONE: weather_multiplier + 365-day live backtest (A-15, D-13) | P1 |
+| 60 | University calendar overlay | DONE: university-calendar seed (2026-27) + academic_factor | P2 |
 | 61 | Subway disruption events (SPT) | OPEN | P2 |
 | 62 | Hatch QR survey instrument | OPEN | P2 |
-| 63 | Energy tariff matrix (real quotes) | OPEN | P1 |
+| 63 | Energy tariff matrix (real quotes) | PARTIAL: Dec 2026 benchmarks registered (V-30); site quote still pending | P1 |
 | 64 | One lab COGS verification | OPEN | P2 |
-| 65 | Card-acquirer tariff comparison | OPEN | P2 |
+| 65 | Card-acquirer tariff comparison | DONE: published rates compared (V-31); flat pay-as-you-go wins at our ticket | P2 |
 
 ## B. New strategies
 
@@ -36,14 +36,14 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 74 | Fire risk assessment before opening | OPEN | P1 |
+| 74 | Fire risk assessment before opening | DONE (draft): fire risk assessment in docs/34 §1 | P1 |
 | 75 | Lone-working policy | DONE (draft): docs/05 - check-in, panic alarm, close-early trigger, cash and CCTV discipline; pending legal/insurance review | P1 |
-| 76 | GDPR pack (ICO, CCTV, POS notice) | OPEN | P1 |
+| 76 | GDPR pack (ICO, CCTV, POS notice) | DONE (draft): GDPR pack in docs/34 §2 | P1 |
 | 77 | Emergency continuity runbook | DONE (draft): docs/05 - event, detect, action, close authority, incident log | P1 |
-| 78 | Trademark search + UKIPO application | OPEN | P1 |
-| 79 | Domain and social handle lock-up | OPEN | P2 |
-| 80 | Pest control contract | OPEN | P2 |
-| 81 | Legal-structure matrix (sole trader vs Ltd) | OPEN | P2 |
+| 78 | Trademark search + UKIPO application | PARTIAL: trademark plan in docs/34 §4; UKIPO search not yet run | P1 |
+| 79 | Domain and social handle lock-up | PARTIAL: both domains verified unregistered 2026-12-24 (V-32); not yet purchased | P2 |
+| 80 | Pest control contract | DONE (spec): pest contract in docs/34 §5 | P2 |
+| 81 | Legal-structure matrix (sole trader vs Ltd) | DONE: legal structure matrix in docs/34 §3 | P2 |
 
 ## D. Performance, memory, complexity, dependencies
 

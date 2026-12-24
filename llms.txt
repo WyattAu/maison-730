@@ -37,6 +37,9 @@
 - [31: Franchise Pack (readiness checklist and the standard unit P&L)](docs/31-franchise-pack.md)
 - [32: Expansion Backlog VII (paths 306-355)](docs/32-expansion-backlog-7.md)
 - [33: Business Refinements (50)](docs/33-business-refinements.md)
+- [34: Launch Readiness (prevention, legal and viewing-day packs)](docs/34-launch-readiness.md)
+- [35: Channel Pilots (designed, not yet run)](docs/35-channel-pilots.md)
+- [36: Claims Registry](docs/36-claims-registry.md)
 
 ## Key files
 

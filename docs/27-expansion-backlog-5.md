@@ -38,16 +38,16 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 226 | Electrical capacity audit (simultaneous load) | OPEN | P1 |
-| 227 | Water pressure and quality at the tap | OPEN | P1 |
-| 228 | Internet redundancy for card payments | OPEN | P1 |
-| 229 | Extinguisher types for an electrical kitchen | OPEN | P1 |
-| 230 | No gas: verified and documented | OPEN | P1 |
-| 231 | Accessibility measurement (step, width, ramp under LBC) | OPEN | P2 |
-| 232 | Queue footprint (rope line not blocking the pavement) | OPEN | P1 |
-| 233 | Waste contract sized for the late trade | OPEN | P2 |
-| 234 | Damp, rot and roof survey | OPEN | P1 |
-| 235 | Meter locations and account transfer documented | OPEN | P1 |
+| 226 | Electrical capacity audit (simultaneous load) | DONE (checklist): electrical capacity in docs/34 §7 | P1 |
+| 227 | Water pressure and quality at the tap | DONE (checklist): water at the tap in docs/34 §7 | P1 |
+| 228 | Internet redundancy for card payments | DONE (checklist): card connectivity redundancy in docs/34 §7 | P1 |
+| 229 | Extinguisher types for an electrical kitchen | DONE (checklist): extinguisher class in docs/34 §1 | P1 |
+| 230 | No gas: verified and documented | DONE (checklist): no-gas verification in docs/34 §7 | P1 |
+| 231 | Accessibility measurement (step, width, ramp under LBC) | DONE (checklist): accessibility measurement in docs/34 §7 | P2 |
+| 232 | Queue footprint (rope line not blocking the pavement) | DONE (checklist): queue footprint in docs/34 §7 | P1 |
+| 233 | Waste contract sized for the late trade | DONE (checklist): waste sizing in docs/34 §7 | P2 |
+| 234 | Damp, rot and roof survey | DONE (checklist): damp and roof survey in docs/34 §7 | P1 |
+| 235 | Meter locations and account transfer documented | DONE (checklist): meters and transfer in docs/34 §7 | P1 |
 
 ## D. Performance, complexity, dependencies
 
@@ -78,8 +78,8 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 250 | Document the repo-lease push gate | DONE: OPS.md - remotes, the 240-minute lease, push-verified.sh, runner constraint | P1 |
-| 251 | Mirror to GitHub (the public mirror) | OPEN | P2 |
-| 252 | Use push-verified.sh for automated pushes | OPEN | P3 |
+| 251 | Mirror to GitHub (the public mirror) | DONE: GitHub mirror created and pushed (WyattAu/maison-730) | P2 |
+| 252 | Use push-verified.sh for automated pushes | DONE: ops/hosting/push-verified.sh is the sanctioned push path (OPS.md) | P3 |
 | 253 | Move the deployed monitoring config back into version control | DONE: the source was found at SIS stacks/monitoring; the ForgeDataDiskUsage rule is now in that tracked file, so host and repo agree | P1 |
 
 ## G. Gates, parallelisation

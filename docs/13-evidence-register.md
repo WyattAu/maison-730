@@ -32,6 +32,10 @@
 | V-26 | Competitor finances (Cottonrake SC452226, FY to 30 Jun 2025): net assets £114,502; stocks £42,100 (2024 £5,100); debtors £267,452 (intercompany); bank loans/overdrafts ~£99k; tax & social-security creditor £77,611; tangible assets £55,691; **average employees 22**. No P&L delivered (s444(1)) | Companies House SC452226 iXBRL, parsed by maison730.accounts |
 | V-27 | The Butter Box operator (Oui Knob Of Butter Ltd SC723759) FY25 balance sheet: fit-out additions £15,363; VAT recoverable £4,330 (VAT-registered); 1 average employee; trade creditors £11,678 + loans £10,251 | Companies House SC723759 iXBRL |
 | V-28 | Price points used across the docs: EA cap £10,500; couverture £11.80/kg (Callebaut) and £10.26/kg (CFW 811); machines £129.99 (used Buffalo press) and £194 (new Adexa dispenser) | data/suppliers.seed.json; docs/22 |
+| V-29 | Cocoa futures close 23 Dec 2026: New York $5,743/tonne; London Mar 2027 £4,793/tonne; 30-session range $4,847-$5,822 (volatile input; hedge via contract terms and a second supplier) | cocoamarkethub.com cocoa prices (accessed 2026-12-24); Yahoo Finance CCZ26 |
+| V-30 | Micro-business electricity benchmarks (Dec 2026): standing charge 65.6p/day and unit rate 29.4p/kWh; indicative £3,179/yr at 10,000 kWh before a site quote | Bionic panel via switchsquid.com UK SME electricity tariffs (accessed 2026-12-24) |
+| V-31 | Card acquirer published rates (Dec 2026): Dojo 1.2% blended under £100,000/yr card turnover plus 5p per transaction; SumUp 1.69% flat; Zettle and Square 1.75%. At a £7 ticket Dojo's 5p makes it about 1.9% effective, so flat pay-as-you-go wins for this kiosk | merchantswitch.com and thepos.co.uk rate tables (accessed 2026-12-24) |
+| V-32 | Domains maison730.co.uk and maison730.com were unregistered on 2026-12-24 (RDAP 404 not found) | RDAP lookups (Nominet and Verisign) 2026-12-24 |
 | V-24 | **Macphail is the police-box landlord**: the Wilson Street box (later The Cheese Box, opened Aug 2024) was advertised for rent in Nov 2019 as "propriété Macphail" (stock photo captions, Alamy); The Cheese Box operators referred the landlord contact to us | Alamy image captions 2ABJGDG/2ABJGDC (photographed 18 Nov 2019); referral from The Cheese Box |
 | V-25 | **MACPHAIL PROPERTY SERVICES LTD (SC538395)**: incorporated 20 Jun 2016, Active, SIC 68209 (letting/operating of own or leased real estate), accounts to 30 Jun 2025 filed; registered office "Police Station, Main Street, Bridge of Earn, Perth"; director Peter David Macphail (address "Police Station, Kelburne Oval, Paisley") , the company specialises in ex-police-station lettings | Companies House SC538395; firstreport.co.uk credit report (10 Dec 2026); 1stdirectory.co.uk officer record |
 | V-22 | Box occupancy: **RESOLVED. The Butter Box is PERMANENTLY CLOSED (Google Maps, captured 21 Dec 2026) and the box stands vacant** (primary site visit, Dec 2026: box dark, no store). Availability and head interest remain open (A-11). Directory listings showing it active are stale. Evidence screenshot: `docs/evidence/butterbox-maps-permanently-closed-2026-12-21.png` | Google Maps listing "The Butter Box, Coffee stand" (screenshot on file); primary site visit Dec 2026 |
@@ -53,6 +57,7 @@
 | D-10 | Licence ladder (EBITDA per grant): refuse £1,005 / 00:00 £4,117 / 01:00 £8,381 / 02:00 £12,672 / 03:00 £16,721; expected £11,872 and £13,953 with the five levers | `licence.py`, `tests/test_licence.py`; docs/15 §4 |
 | D-11 | Decision EVs: D3 signature tier +£5,172 over absorbing VAT; D2 licence levers +£2,082; D13 vegetarian claim at retail cheese −£19,310 | `decisions.py`, `tests/test_decision_registry.py` |
 | D-12 | Fit-out: £7,200 ceiling (phase 1 £6,400 + £800 dispenser; spare press from contingency); realistic total £4,500 to £5,500 | docs/17; docs/11 §9 |
+| D-13 | Weather backtest distribution over the last 365 days (Open-Meteo archive, Glasgow) | data/weather-backtest.json; tools/weather_backtest.py |
 
 ## ASSUMED (marked; each carries its upgrade measurement)
 
@@ -72,6 +77,7 @@
 | A-12 | Waste buffer 1.5–2.5% | sector-normal planning figure | weekly waste log vs COGS% reconciliation, weeks 1–8; docs/18 pipeline |
 | A-13 | Lone-working kit: panic alarm ~£20; CCTV line £420/yr (already in overheads) | market price for a personal alarm; the CCTV line is the docs/04 itemisation | alarm-service quote; broker review of the policy (docs/05) |
 | A-14 | Extra late night draws 60% of a Fri/Sat night's revenue | nightlife concentrates (One Mór 12-13 waves/month, Fri/Sat); at 40% the extra nights lose money | count one Thursday night: orders and ticket, then re-rate docs/29 |
+| A-15 | Weather demand curve (cold lifts demand, heavy rain dents it) | planning shape in `demand_shape.weather_multiplier`; backtested over 365 days of Glasgow hourly weather (mean multiplier 0.938, p10 0.763, p90 1.113) | sales-vs-weather validation once trading (docs/32 #209) |
 
 ## Governance
 

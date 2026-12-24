@@ -1,0 +1,17 @@
+# Work queue
+
+Background and follow-up work items, one per block. A session starts by
+reading this file, then takes the first unblocked row (docs/23 E4).
+
+Format per item: title, inputs (files and facts), done-means, and the
+unblock condition if it is blocked.
+
+## Open
+
+| # | Item | Inputs | Done means | Blocked on |
+|---|---|---|---|---|
+| Q1 | Count one Thursday late night (night yield) | docs/pre-registrations/2026-12-23-night-yield.md | orders + ticket recorded as an observation set; A-14 re-rated | a trading unit |
+| Q2 | Licensing pre-app meeting | docs/07 Gate 1 script; docs/15 licence ladder | officer's position recorded; prior replaced | lease enquiry answered |
+| Q3 | Eight jurisdiction matrices | maison730/jurisdictions.py gaps | verified rows with primary sources, or an explicit decision not to enter | research time |
+| Q4 | Branch protection on main | Forgejo API (ops notes) | CI run required on main | forge reachable |
+| Q5 | Publish: push the pending commits | git status | origin/main equals local HEAD | forge reachable |

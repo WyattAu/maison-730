@@ -33,3 +33,6 @@
 | 31-franchise-pack.md          | v1.0           | 2026-12-23 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 32-expansion-backlog-7.md     | v1.0           | 2026-12-23 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 33-business-refinements.md    | v1.0           | 2026-12-23 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 34-launch-readiness.md        | v1.0           | 2026-12-24 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 35-channel-pilots.md          | v1.0           | 2026-12-24 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 36-claims-registry.md         | v1.0           | 2026-12-24 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |

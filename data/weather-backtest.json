@@ -1,0 +1,21 @@
+{
+  "data": {
+    "days": 365,
+    "stats": {
+      "max": 1.2578,
+      "mean": 0.9379,
+      "min": 0.7,
+      "p10": 0.7627,
+      "p50": 0.9384,
+      "p90": 1.1131
+    },
+    "window": [
+      "2025-12-24",
+      "2026-12-23"
+    ]
+  },
+  "fmt": "estate.data",
+  "kind": "maison730.weather_backtest",
+  "updated_at": "2026-12-24T00:50:26Z",
+  "ver": 1
+}

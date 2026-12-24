@@ -38,16 +38,16 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 176 | Noise management plan + decibel meter | OPEN | P1 |
-| 177 | Dispersal plan with Oran Mor security | OPEN | P1 |
-| 178 | Late-hours waste plan (rats in the gardens) | OPEN | P1 |
-| 179 | Anti-smash film consultation (LBC first) | OPEN | P2 |
-| 180 | Robbery-response drill + cashless signage | OPEN | P1 |
-| 181 | ICE card + nearest defibrillator | OPEN | P1 |
-| 182 | Fire evacuation plan with gardens assembly point | OPEN | P1 |
-| 183 | Solicitor fixed-fee lease review checklist | OPEN | P1 |
-| 184 | Contract templates (supplier, events, gift cards) | OPEN | P2 |
-| 185 | Data-retention schedule | OPEN | P2 |
+| 176 | Noise management plan + decibel meter | DONE (plan): noise duties in docs/34 §9 | P1 |
+| 177 | Dispersal plan with Oran Mor security | DONE (plan): dispersal agreement in docs/34 §9 | P1 |
+| 178 | Late-hours waste plan (rats in the gardens) | DONE (plan): late waste duties in docs/34 §9 | P1 |
+| 179 | Anti-smash film consultation (LBC first) | DONE (plan): anti-smash film only with LBC (docs/34 §9) | P2 |
+| 180 | Robbery-response drill + cashless signage | DONE (plan): robbery response in docs/34 §8 | P1 |
+| 181 | ICE card + nearest defibrillator | DONE (plan): ICE card in docs/34 §5 | P1 |
+| 182 | Fire evacuation plan with gardens assembly point | DONE (plan): evacuation in docs/34 §1 | P1 |
+| 183 | Solicitor fixed-fee lease review checklist | DONE (checklist): lease review in docs/34 §13 | P1 |
+| 184 | Contract templates (supplier, events, gift cards) | DONE (list): contracts to write once, docs/34 §10 | P2 |
+| 185 | Data-retention schedule | DONE (draft): retention schedule in docs/34 §2 | P2 |
 
 ## D. Performance, memory, complexity, dependencies
 
