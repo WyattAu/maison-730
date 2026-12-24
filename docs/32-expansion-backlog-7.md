@@ -85,7 +85,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 352 | CI concurrency: cancel superseded runs | DONE: concurrency group on the workflow (takes effect with the next push) | P2 |
-| 353 | Release automation: a tag builds and keeps the wheel | PARTIAL: release workflow written (tag -> wheel -> Forgejo release); untested until the first tag | P2 |
+| 353 | Release automation: a tag builds and keeps the wheel | DONE: tested end to end - tag v0.1.0 built the wheel and created the Forgejo release with it attached (three iterations: venv bootstrap, id-based asset upload, 409 reuse) | P2 |
 | 354 | Gate-time budget for make check (measured, capped) | DONE: nightly records gate_seconds against a 300s budget | P2 |
 | 355 | Branch protection on main in Forgejo (require the CI run) | DONE: main requires the 'check' CI context (created via LAN API 2026-12-24; HTTPS edge was 502, SSH/LAN path worked) | P1 |
 
