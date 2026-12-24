@@ -75,7 +75,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 347 | Monthly standards-dist refresh | DONE: standards-dist pulled and rebuilt to current pins (local commit; push pending) | P2 |
-| 348 | Query the estate meta-graph before building anything new | PARTIAL: meta-graph queried - it has no maison-730 node yet; registering is estate-registries work | P3 |
+| 348 | Query the estate meta-graph before building anything new | PARTIAL: meta-graph queried - maison-730 node exists (kind python, ci true); estate_deps empty though it consumes estate patterns, worth a registries entry | P3 |
 | 349 | Promote maison730 to an Omni template once #148 unblocks | BLOCKED | P3 |
 | 350 | Archive dead estate repos (estate-review pass) | OPEN | P3 |
 | 351 | Re-check kit candidacy after the next venture | OPEN | P3 |
