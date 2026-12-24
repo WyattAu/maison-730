@@ -15,11 +15,12 @@ import random
 from dataclasses import dataclass, replace
 
 from .elasticity import CHAUD_UP, ebitda_delta
-from .pnl import compute
+from .pnl import Scenario, compute
 from .scenarios import SCENARIOS
-from .scenarios_evening import EVENING_SCENARIOS
+# SCENARIOS already contains the evening pair (seed holds all 18).
+from .scenarios_evening import EVENING_SCENARIOS  # noqa: F401  (kept for callers)
 
-ALL = {**SCENARIOS, **EVENING_SCENARIOS}
+ALL: dict[str, Scenario] = dict(SCENARIOS)
 LATE_SHARE = 0.44  # of weekly revenue, docs/02 daypart table
 PLAN_REVENUE = 120_000
 

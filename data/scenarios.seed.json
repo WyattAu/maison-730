@@ -1462,10 +1462,30 @@
         "wage_index": 1.0,
         "weeks": 50
       }
-    }
+    },
+    "order": [
+      "A-day-only",
+      "B-full-four-day",
+      "C-surgical-30pct",
+      "C-surgical-26pct",
+      "R-absorb-115k",
+      "R-cap-88k",
+      "R-cap-88k-ea",
+      "R-reprice-115k",
+      "R-signature-120k",
+      "R-morning-pilot",
+      "R-morning-7day",
+      "R-monwed-full",
+      "R-daily-19h",
+      "R-cap-88k-stress",
+      "R-midnight-clip",
+      "R-cap-88k-ea-y2",
+      "R-evening-staffed",
+      "R-no-evening"
+    ]
   },
   "fmt": "estate.data",
   "kind": "maison730.scenarios",
-  "updated_at": "2026-12-24T01:04:57Z",
+  "updated_at": "2026-12-24T15:30:14Z",
   "ver": 1
 }

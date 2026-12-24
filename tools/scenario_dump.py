@@ -1,36 +1,27 @@
 #!/usr/bin/env python3
-"""Declarative scenario dump (docs/23 C6 step 1, docs/32 #301 pattern).
+"""Declarative scenario dump (docs/23 C6 step 2).
 
-Serialises the live SCENARIOS table to estate.data so the scenario set
-exists as data a reviewer can diff. This does not yet replace
-scenarios.py as the source; it proves the round-trip (dump -> rebuild ->
-equal) that a future data-driven table needs.
+Serialises the live SCENARIOS table to data/scenarios.seed.json, which is
+itself what maison730.scenarios loads at import time. The tool exists to
+regenerate the seed after an intended edit; the tests then verify the
+round-trip.
 """
 
 from __future__ import annotations
 
 import dataclasses
-import enum
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from maison730 import estate_data  # noqa: E402
-from maison730.pnl import NO_BONUS, BonusScheme, Role, Scenario  # noqa: E402
-from maison730.roster import Daypart  # noqa: E402
 from maison730.scenarios import SCENARIOS  # noqa: E402
-from maison730.scenarios_evening import EVENING_SCENARIOS  # noqa: E402
-from maison730.vat import VatParams, VatStrategy  # noqa: E402
-
-KIND = "maison730.scenarios"
-OUT = Path("data/scenarios.seed.json")
+from maison730.scenarios_data import KIND, SEED  # noqa: E402
 
 
 def encode(value):
-    if dataclasses.is_dataclass(value):
+    if dataclasses.is_dataclass(value) and not isinstance(value, type):
         return {k: encode(v) for k, v in dataclasses.asdict(value).items()}
-    if isinstance(value, enum.Enum):
-        return {"__enum__": value.__class__.__name__, "value": value.value}
     if isinstance(value, (list, tuple)):
         return [encode(v) for v in value]
     if isinstance(value, dict):
@@ -39,28 +30,12 @@ def encode(value):
 
 
 def dump() -> dict:
-    return {name: encode(s) for name, s in {**SCENARIOS, **EVENING_SCENARIOS}.items()}
-
-
-def rebuild(data: dict) -> dict[str, Scenario]:
-    out = {}
-    for name, raw in data.items():
-        kw = dict(raw)
-        kw["roster"] = tuple(Daypart(**d) for d in kw["roster"])
-        kw["roles"] = tuple(Role(**r) for r in kw["roles"]) if kw["roles"] else None
-        vat = dict(kw["vat"])
-        vat["strategy"] = VatStrategy(vat["strategy"]["value"])
-        kw["vat"] = VatParams(**vat)
-        bonus = dict(kw["bonus"])
-        bonus["tiers"] = tuple(tuple(x) for x in bonus["tiers"])  # JSON lists -> tuples
-        kw["bonus"] = NO_BONUS if bonus == dataclasses.asdict(NO_BONUS) else BonusScheme(**bonus)
-        out[name] = Scenario(**kw)
-    return out
+    return {"order": list(SCENARIOS), "scenarios": {n: encode(s) for n, s in SCENARIOS.items()}}
 
 
 def main() -> int:
-    estate_data.save(OUT, KIND, {"scenarios": dump()})
-    print(f"wrote {OUT} ({len(SCENARIOS) + len(EVENING_SCENARIOS)} scenarios)")
+    estate_data.save(SEED, KIND, dump())
+    print(f"wrote {SEED} ({len(SCENARIOS)} scenarios)")
     return 0
 
 
