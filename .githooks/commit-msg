@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Validate a commit message (#249).
+
+Conventional subject (type(scope): summary) with an optional trailers
+block. Refs: #NN trailers are the backlog cross-reference the status
+command counts (docs/32 #196/#244).
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+SUBJECT = re.compile(r"^(feat|fix|docs|test|style|perf|refactor|chore|build|ci)(\([\w./-]+\))?: .{1,72}$")
+REFS = re.compile(r"^Refs: (#\d+(,?\s+#\d+)*)$")
+
+
+def check(message: str) -> str | None:
+    lines = [l for l in message.splitlines() if l.strip()]
+    if not lines:
+        return "empty commit message"
+    if not SUBJECT.match(lines[0]):
+        return "subject must be conventional: type(scope): summary, at most 72 chars after the colon"
+    for line in lines[1:]:
+        if line.startswith("Refs:") and not REFS.match(line):
+            return "Refs trailer must look like: Refs: #123 #456"
+    return None
+
+
+def main() -> int:
+    message = Path(sys.argv[1]).read_text() if len(sys.argv) > 1 else sys.stdin.read()
+    problem = check(message)
+    if problem:
+        print(f"commit-msg: {problem}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -20,9 +20,10 @@ from __future__ import annotations
 
 import json
 import math
-from . import estate_data
 from dataclasses import dataclass, field
 from pathlib import Path
+
+from . import estate_data
 
 KIND = "maison730.observations"
 

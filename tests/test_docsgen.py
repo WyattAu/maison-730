@@ -32,7 +32,7 @@ def test_manifest_covers_every_doc_and_none_is_missing():
     from pathlib import Path
 
     body = docsgen.manifest_block()
-    names = [p.name for p in Path("docs").glob("*.md") if p.name != "INDEX.md"]
+    names = [p.name for p in Path("docs").glob("*.md") if p.name not in ("INDEX.md", "dev-licences.md")]
     for n in names:
         assert n in body, n
     assert "MISSING" not in body, "a doc has no Doc control line"
@@ -46,7 +46,7 @@ def test_doc_control_grammar():
     from pathlib import Path
 
     for p in Path("docs").glob("*.md"):
-        if p.name == "INDEX.md":
+        if p.name in ("INDEX.md", "dev-licences.md"):
             continue
         m = docsgen.DOC_CONTROL.search(p.read_text())
         assert m, f"{p}: no Doc control line"

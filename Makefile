@@ -21,7 +21,7 @@ types:  ## mypy on the package and the tests
 	@.venv/bin/mypy tests/
 
 test:  ## Full pytest suite (slowest tests printed)
-	@.venv/bin/python -m pytest -q --durations=5
+	@.venv/bin/python -m pytest -q --durations=5 $(PYTEST_OPTS)
 
 test-shard:  ## Parallel run, one file per worker (CI)
 	@.venv/bin/python -m pytest -q -n auto --dist loadfile
@@ -29,11 +29,14 @@ test-shard:  ## Parallel run, one file per worker (CI)
 deps:  ## Installed vs latest dev dependencies (run monthly)
 	@uv pip list --outdated 2>/dev/null || .venv/bin/pip list --outdated
 
+test-changed:  ## Only tests covering changed modules (testmon)
+	@.venv/bin/python -m pytest -q --testmon $(PYTEST_OPTS)
+
 test-fast:  ## Skip the slow tests (goldens, budgets)
-	@.venv/bin/python -m pytest -q -m "not slow"
+	@.venv/bin/python -m pytest -q -m "not slow" $(PYTEST_OPTS)
 
 test-cov:  ## Suite with the 90% coverage floor
-	@.venv/bin/python -m pytest -q --cov=maison730 --cov-fail-under=90
+	@.venv/bin/python -m pytest -q --cov=maison730 --cov-fail-under=90 $(PYTEST_OPTS)
 
 fix:  ## Auto-fix imports and format (ruff)
 	@.venv/bin/ruff check --fix --select I maison730 tests tools
@@ -44,6 +47,9 @@ trailers:  ## Check that every DONE backlog row is referenced by a commit
 
 deadcode:  ## Vulture at 80% confidence (data constants are documented, not dead)
 	@.venv/bin/vulture maison730/ --min-confidence 80
+
+licences:  ## Regenerate docs/dev-licences.md from installed metadata
+	@python3 tools/licences.py > docs/dev-licences.md && head -3 docs/dev-licences.md
 
 numbers:  ## Number-lint: orphan figures per file against the ratchet
 	@.venv/bin/python -m maison730.number_lint

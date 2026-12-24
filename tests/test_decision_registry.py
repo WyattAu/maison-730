@@ -42,13 +42,15 @@ def test_computed_impacts_match_the_snapshot(field):
 
 
 def test_db_from_code_equals_db_from_snapshot(tmp_path):
-    q = ("SELECT id, title, status, ebitda_impact, ev_impact, probability, "
-         "confidence, evidence, note FROM decisions ORDER BY id")
+    q = (
+        "SELECT id, title, status, ebitda_impact, ev_impact, probability, "
+        "confidence, evidence, note FROM decisions ORDER BY id"
+    )
     from_code = connect(tmp_path / "a.db")
     load_seed(from_code)
     from_snap = connect(tmp_path / "b.db")
     load_seed(from_snap, "data/decisions.seed.json")
-    for a, b in zip(from_code.execute(q), from_snap.execute(q)):
+    for a, b in zip(from_code.execute(q), from_snap.execute(q), strict=True):
         assert a[0] == b[0]
         for i in (1, 2, 5, 6, 7, 8):
             assert a[i] == b[i], (a[0], i)

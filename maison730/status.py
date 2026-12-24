@@ -78,7 +78,9 @@ def trailer_gaps() -> list[str]:
     for path in TRAILER_SCOPE:
         for item, status in done_rows(path):
             if status.startswith(("DONE", "CLOSED")) and item not in refs:
-                gaps.append(f"#{item}: marked {status.split(':')[0]} in {path.name} but no commit carries 'Refs: #{item}'")
+                gaps.append(
+                    f"#{item}: marked {status.split(':')[0]} in {path.name} but no commit carries 'Refs: #{item}'"
+                )
     return gaps
 
 
@@ -89,8 +91,17 @@ def test_count() -> int | str:
 
 
 def forge_state() -> str:
-    code = _run("curl", "-s", "-o", "/dev/null", "-w", "%{http_code}", "--max-time", "5",
-                "https://forgejo.wyattau.com/api/v1/repos/search?limit=1")
+    code = _run(
+        "curl",
+        "-s",
+        "-o",
+        "/dev/null",
+        "-w",
+        "%{http_code}",
+        "--max-time",
+        "5",
+        "https://forgejo.wyattau.com/api/v1/repos/search?limit=1",
+    )
     return {"200": "ok", "000": "unreachable", "": "unreachable"}.get(code, f"repo data HTTP {code}")
 
 

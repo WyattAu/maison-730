@@ -38,8 +38,8 @@
 | # | Item | Status | Next action | Tier |
 |---|---|---|---|---|
 | C1 | Deduplicate the table renderer | DONE | `maison730/render.py`; cli imports it | P1 |
-| C2 | Property-based tests (hypothesis) | OPEN | Add hypothesis to dev deps; pnl monotonicity properties | P1 |
-| C3 | Zero-runtime-dependency policy documented | OPEN | One line in README + pyproject comment | P1 |
+| C2 | Property-based tests (hypothesis) | DONE: hypothesis property tests (tests/test_properties.py) | Add hypothesis to dev deps; pnl monotonicity properties | P1 |
+| C3 | Zero-runtime-dependency policy documented | DONE: dependencies = [] by policy in pyproject; firewall test enforces it | One line in README + pyproject comment | P1 |
 | C4 | mypy in CI | DONE | `make types`; 24 files clean | P1 |
 | C5 | Coverage floor (90%) | DONE | `--cov-fail-under=90`; now 96% | P1 |
 | C6 | Declarative scenario table | OPEN | Compile Scenario rows from data; keep tests | P2 |
@@ -48,8 +48,8 @@
 | C9 | Streaming percentiles (memory O(1)) | OPEN | Optional reservoir mode for large draws | P3 |
 | C10 | Module-size budget | DONE | test_structure.py; supplier_db split into store + supplier_report | P2 |
 | C11 | Dead-code audit | DONE | no remaining references (verified by grep) | P1 |
-| C12 | Docstring-drift test | OPEN | Any number in a docstring must be reproduced by a test | P2 |
-| C13 | Rename REPRICE honestly (post-launch surcharge) | OPEN | Rename enum + docs cross-references | P2 |
+| C12 | Docstring-drift test | DONE: documented-command test now scans module text too, not only docs | Any number in a docstring must be reproduced by a test | P2 |
+| C13 | Rename REPRICE honestly (post-launch surcharge) | DONE: preferred name POST_LAUNCH_SURCHARGE as a module constant (an enum alias would defeat mypy exhaustiveness) | Rename enum + docs cross-references | P2 |
 
 ## D. Estate, migrations, infrastructure
 

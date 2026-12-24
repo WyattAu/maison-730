@@ -36,7 +36,10 @@ def main() -> int:
     line("ok" if v >= (3, 11) else "FAIL", f"python {v.major}.{v.minor}.{v.micro} (needs >= 3.11)")
 
     venv = ROOT / ".venv" / "bin" / "python"
-    line("ok" if venv.exists() else "FAIL", f"venv at .venv ({'present' if venv.exists() else 'missing: python -m venv .venv'})")
+    line(
+        "ok" if venv.exists() else "FAIL",
+        f"venv at .venv ({'present' if venv.exists() else 'missing: python -m venv .venv'})",
+    )
     for tool in ("uv", "git"):
         found = shutil.which(tool)
         line("ok" if found else "warn", f"{tool}: {found or 'not on PATH'}")
@@ -49,11 +52,19 @@ def main() -> int:
     free_g = du.free / 1e9
     line("ok" if free_g > 5 else "warn", f"free disk: {free_g:.1f}G (build targets need room)")
 
-    forge = run("curl", "-s", "-o", "/dev/null", "-w", "%{http_code}", "--max-time", "5",
-                "https://forgejo.wyattau.com/api/v1/repos/search?limit=1")
+    forge = run(
+        "curl",
+        "-s",
+        "-o",
+        "/dev/null",
+        "-w",
+        "%{http_code}",
+        "--max-time",
+        "5",
+        "https://forgejo.wyattau.com/api/v1/repos/search?limit=1",
+    )
     code = forge.stdout.strip() or "000"
-    line("ok" if code == "200" else "warn",
-         f"forge repo data: HTTP {code} (pushes need 200; retry later if not)")
+    line("ok" if code == "200" else "warn", f"forge repo data: HTTP {code} (pushes need 200; retry later if not)")
 
     print(f"\n{ok} ok, {warn} warning(s), {bad} blocking")
     return 0 if bad == 0 else 1

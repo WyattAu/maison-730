@@ -53,14 +53,14 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 236 | Fast path for the wage inner loop | OPEN | P3 |
+| 236 | Fast path for the wage inner loop | DONE: _components_tuple hot path; dict API unchanged | P3 |
 | 237 | Slots lint | DONE: AST test; 18 dataclasses given slots=True | P2 |
 | 238 | Freeze-by-default lint | DONE: mutable dataclasses need a reasoned allowlist entry | P2 |
 | 239 | Python matrix in CI (3.11 floor + 3.14) | OPEN | P2 |
-| 240 | Peak-RSS cap on the CLI | OPEN | P3 |
-| 241 | Dev-dependency licence audit | OPEN | P3 |
+| 240 | Peak-RSS cap on the CLI | DONE: slow test caps process peak RSS at 400 MB | P3 |
+| 241 | Dev-dependency licence audit | DONE: make licences generates docs/dev-licences.md from metadata | P3 |
 | 242 | Vulture dead-code pass | DONE: `make deadcode` at 80% (clean); the one real find (calibration mean_per_hour) removed | P2 |
-| 243 | Incremental ruff rule expansion | OPEN | P3 |
+| 243 | Incremental ruff rule expansion | DONE: ruff bugbear rules enabled and clean | P3 |
 
 ## E. Metaprogramming / meta-level
 
@@ -68,10 +68,10 @@
 |---|---|---|---|
 | 244 | Trailer-status gate | DONE: `make trailers` / status --check-trailers; runs in the nightly (it checks committed history, so it cannot gate its own commit) | P1 |
 | 245 | Session ledger in the repo | OPEN | P2 |
-| 246 | pytest-testmon in the hook | OPEN | P3 |
-| 247 | Flaky-test quarantine with a retry budget | OPEN | P2 |
-| 248 | docs/llms.txt generated from the manifest | OPEN | P2 |
-| 249 | Commit-message lint in the pre-commit hook | OPEN | P2 |
+| 246 | pytest-testmon in the hook | DONE: make test-changed (testmon); plugin verified loading | P3 |
+| 247 | Flaky-test quarantine with a retry budget | DONE: reruns quarantined to the nightly (PYTEST_OPTS), never the fast gate | P2 |
+| 248 | docs/llms.txt generated from the manifest | DONE: llms.txt generated from the manifest by docsgen | P2 |
+| 249 | Commit-message lint in the pre-commit hook | DONE: .githooks/commit-msg validates conventional subjects and Refs trailers | P2 |
 
 ## F. Estate, migrations
 

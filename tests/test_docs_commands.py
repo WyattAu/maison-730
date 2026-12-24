@@ -16,7 +16,8 @@ CMD = re.compile(r"python3? -m ([\w.]+)")
 
 def test_documented_module_commands_resolve():
     missing = []
-    for p in [Path("README.md"), *sorted(Path("docs").glob("*.md"))]:
+    paths = [Path("README.md"), *sorted(Path("docs").glob("*.md")), *sorted(Path("maison730").glob("*.py"))]
+    for p in paths:
         for mod in CMD.findall(p.read_text()):
             if importlib.util.find_spec(mod) is None:
                 missing.append(f"{p}: python -m {mod}")

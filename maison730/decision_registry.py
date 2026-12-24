@@ -36,14 +36,20 @@ class Entry:
 REGISTRY: dict[str, Entry] = {}
 
 
-def decision(*, id: str, title: str, status: str, confidence: str,
-             probability: str, evidence: str, note: str):
+def decision(*, id: str, title: str, status: str, confidence: str, probability: str, evidence: str, note: str):
     """Register a decision and its impact computation."""
 
     def wrap(fn: Callable[[], Impact]) -> Callable[[], Impact]:
-        REGISTRY[id] = Entry(id=id, title=title, status=status, confidence=confidence,
-                            probability=probability, evidence=evidence, note=note,
-                            compute=fn)
+        REGISTRY[id] = Entry(
+            id=id,
+            title=title,
+            status=status,
+            confidence=confidence,
+            probability=probability,
+            evidence=evidence,
+            note=note,
+            compute=fn,
+        )
         return fn
 
     return wrap
@@ -54,10 +60,17 @@ def rows() -> list[dict]:
     out = []
     for e in REGISTRY.values():
         impact = e.compute()
-        out.append({
-            "id": e.id, "title": e.title, "status": e.status,
-            "ebitda_impact": impact.ebitda, "ev_impact": impact.ev,
-            "probability": e.probability, "confidence": e.confidence,
-            "evidence": e.evidence, "note": e.note,
-        })
+        out.append(
+            {
+                "id": e.id,
+                "title": e.title,
+                "status": e.status,
+                "ebitda_impact": impact.ebitda,
+                "ev_impact": impact.ev,
+                "probability": e.probability,
+                "confidence": e.confidence,
+                "evidence": e.evidence,
+                "note": e.note,
+            }
+        )
     return out

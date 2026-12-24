@@ -90,13 +90,15 @@ def changelog(seed_path: str | Path = SEED_PATH, cwd: str | Path = ".") -> list[
     decisions, derived from git instead of remembered.
     """
     path = os.path.relpath(seed_path, cwd)  # git wants a repo-relative path
-    revs = subprocess.run(["git", "log", "--format=%h", "--", path], cwd=cwd,
-                          capture_output=True, text=True, check=True).stdout.split()
+    revs = subprocess.run(
+        ["git", "log", "--format=%h", "--", path], cwd=cwd, capture_output=True, text=True, check=True
+    ).stdout.split()
     lines: list[str] = []
     prev: dict[str, dict] = {}
     for rev in reversed(revs):
-        raw = subprocess.run(["git", "show", f"{rev}:{path}"], cwd=cwd,
-                             capture_output=True, text=True, check=True).stdout
+        raw = subprocess.run(
+            ["git", "show", f"{rev}:{path}"], cwd=cwd, capture_output=True, text=True, check=True
+        ).stdout
         cur = {d["id"]: d for d in json.loads(raw)["data"]["decisions"]}
         for i in sorted(cur):
             for k in ("ebitda_impact", "ev_impact", "status"):
@@ -133,12 +135,21 @@ def main(argv: list[str] | None = None) -> int:
         def r(x):
             return None if x is None else round(x, 2)
 
-        records = [{**d, "ebitda_impact": r(d["ebitda_impact"]), "ev_impact": r(d["ev_impact"])}
-                   for d in rows()]
-        SEED_PATH.write_text(json.dumps(
-            {"fmt": "estate.data", "ver": 1, "kind": KIND,
-             "updated_at": "2026-12-21T00:00:00Z", "data": {"decisions": records}},
-            indent=2, sort_keys=True) + "\n")
+        records = [{**d, "ebitda_impact": r(d["ebitda_impact"]), "ev_impact": r(d["ev_impact"])} for d in rows()]
+        SEED_PATH.write_text(
+            json.dumps(
+                {
+                    "fmt": "estate.data",
+                    "ver": 1,
+                    "kind": KIND,
+                    "updated_at": "2026-12-21T00:00:00Z",
+                    "data": {"decisions": records},
+                },
+                indent=2,
+                sort_keys=True,
+            )
+            + "\n"
+        )
         print(f"{len(records)} decisions written to {SEED_PATH}")
     elif cmd == "changelog":
         for line in changelog():

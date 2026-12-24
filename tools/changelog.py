@@ -25,9 +25,7 @@ SECTIONS = [
 
 def commits() -> list[tuple[str, str, str]]:
     """(hash, type, subject) for every conventional commit, newest first."""
-    raw = subprocess.run(
-        ["git", "log", "--format=%h%x09%s"], capture_output=True, text=True, check=True
-    ).stdout
+    raw = subprocess.run(["git", "log", "--format=%h%x09%s"], capture_output=True, text=True, check=True).stdout
     out = []
     for line in raw.splitlines():
         sha, _, subject = line.partition("\t")

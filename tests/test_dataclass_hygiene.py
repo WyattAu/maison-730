@@ -32,8 +32,6 @@ def test_every_dataclass_declares_slots():
 
 def test_dataclasses_are_frozen_unless_allowlisted():
     bad = [
-        f"{p.name}:{n.name}"
-        for p, n, d in dataclasses()
-        if "frozen=True" not in d and n.name not in FREEZE_ALLOWLIST
+        f"{p.name}:{n.name}" for p, n, d in dataclasses() if "frozen=True" not in d and n.name not in FREEZE_ALLOWLIST
     ]
     assert not bad, f"mutable dataclass: {bad} - freeze it or add it to FREEZE_ALLOWLIST with a reason"

@@ -1,0 +1,45 @@
+# Maison 730
+
+> Financial model and decision support for a heritage police-box kiosk in Glasgow (prime hot chocolate). Every figure is model-computed or classified in the evidence register.
+
+## Docs
+
+- [01: Concept & Brand](docs/01-concept-and-brand.md)
+- [02: Market & Dayparts](docs/02-market-and-dayparts.md)
+- [03: Menu & Unit Economics](docs/03-menu-and-unit-economics.md)
+- [04: Financial Model](docs/04-financial-model.md)
+- [05: Operations & SOPs](docs/05-operations.md)
+- [06: Compliance](docs/06-compliance.md)
+- [07: Diligence Checklist (before spending a single pound)](docs/07-diligence-checklist.md)
+- [08: Decision Record: what the audit changed and why](docs/08-decision-record.md)
+- [09: Uncertainty & Risk (Monte Carlo, break-even, capture feasibility)](docs/09-uncertainty-and-risk.md)
+- [10: Competitive Intelligence (verified Dec 2026)](docs/10-competitive-intel.md)
+- [11: Industry Benchmarks & External Evidence (Dec 2026)](docs/11-benchmarks.md)
+- [12: Landlord enquiry draft (Gate 0 + Gate 1 instrument)](docs/12-landlord-enquiry.md)
+- [13: Evidence Register](docs/13-evidence-register.md)
+- [14: Risk Register](docs/14-risk-register.md)
+- [15: Decision Analysis: Gates, Branches and Expected Outcomes](docs/15-decision-analysis.md)
+- [16: Data-Room Index](docs/16-data-room-index.md)
+- [17: Roadmap](docs/17-roadmap.md)
+- [18: Data Pipeline & Probabilistic Analysis](docs/18-data-pipeline.md)
+- [19: Surfaces Map (every angle of evidence for this business)](docs/19-surfaces-map.md)
+- [20: Venture Playbook (the standardised process)](docs/20-venture-playbook.md)
+- [21: PE/M&A Playbook (institutional process on micro-ventures)](docs/21-pe-ma-playbook.md)
+- [22: Supplier Analysis](docs/22-supplier-analysis.md)
+- [23: Expansion Backlog (57 paths)](docs/23-expansion-backlog.md)
+- [24: Expansion Backlog II (paths 56-105)](docs/24-expansion-backlog-2.md)
+- [25: Expansion Backlog III (paths 106-155)](docs/25-expansion-backlog-3.md)
+- [26: Expansion Backlog IV (paths 156-205)](docs/26-expansion-backlog-4.md)
+- [27: Expansion Backlog V (paths 206-255)](docs/27-expansion-backlog-5.md)
+- [28: Business Review (the whole analysis, in one place)](docs/28-business-review.md)
+- [29: Scaling Strategy](docs/29-scaling-strategy.md)
+- [30: Expansion Backlog VI (paths 256-305)](docs/30-expansion-backlog-6.md)
+- [31: Franchise Pack (readiness checklist and the standard unit P&L)](docs/31-franchise-pack.md)
+- [32: Expansion Backlog VII (paths 306-355)](docs/32-expansion-backlog-7.md)
+- [33: Business Refinements (50)](docs/33-business-refinements.md)
+
+## Key files
+
+- [LEDGER.md](LEDGER.md)
+- [OPS.md](OPS.md)
+- `python -m maison730 --section scale` prints the scaling numbers

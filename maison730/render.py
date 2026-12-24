@@ -13,7 +13,7 @@ def fmt_table(rows: list[list[str]], header: list[str], *, markdown: bool = True
     widths = [max(len(str(r[i])) for r in rows + [header]) for i in range(len(header))]
 
     def line(cells: list[str]) -> str:
-        return "| " + " | ".join(str(c).ljust(w) for c, w in zip(cells, widths)) + " |"
+        return "| " + " | ".join(str(c).ljust(w) for c, w in zip(cells, widths, strict=True)) + " |"
 
     out = [line(header), "| " + " | ".join("-" * w for w in widths) + " |"]
     out += [line(r) for r in rows]

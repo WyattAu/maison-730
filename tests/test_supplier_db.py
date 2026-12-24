@@ -49,7 +49,7 @@ def test_scores_cover_every_quoted_category(db):
 def test_report_orders_by_ev(db):
     rows = report(db)
     by_cat: dict[str, list[float]] = {}
-    for cat, name, ev, n, cheapest in rows:
+    for cat, _name, ev, _n, _cheapest in rows:
         by_cat.setdefault(cat, []).append(ev)
     for evs in by_cat.values():
         assert evs == sorted(evs, reverse=True)

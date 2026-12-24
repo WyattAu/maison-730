@@ -52,12 +52,12 @@
 |---|---|---|---|
 | 333 | One estate_data helper for the duplicated envelope checks | DONE: maison730/estate_data.py; five modules load through it | P2 |
 | 334 | Profile the test suite | DONE: measured (wheel 2.9s, number-lint 2.0s, golden 1.9s); durations now printed on every run. A hard cap waits until the suite is minutes, not seconds | P2 |
-| 335 | CI dependency cache (uv cache between runs) | OPEN | P2 |
+| 335 | CI dependency cache (uv cache between runs) | PARTIAL: CI uses uv sync --frozen from the lockfile; no cross-run cache action exists on this runner class | P2 |
 | 336 | assert_never exhaustiveness on the enums | DONE: pricing_multiplier matches VatStrategy exhaustively | P2 |
 | 337 | Fuzz the iXBRL parser | DONE: truncated filings (4 cut points), 200 random garbage strings, empty input - none raise | P2 |
 | 338 | Run the suite on the 3.11 floor once locally via uv | OPEN | P2 |
 | 339 | Compute only the requested scenarios in the CLI | OPEN | P3 |
-| 340 | Dependency freshness check scheduled in CI | OPEN | P3 |
+| 340 | Dependency freshness check scheduled in CI | DONE: nightly report lists outdated dev dependencies | P3 |
 
 ## E. Metaprogramming / meta-level
 
@@ -66,8 +66,8 @@
 | 341 | Doc-control headers with a git-derived date check | OPEN | P2 |
 | 342 | Claims registry: marketing claim -> evidence row | OPEN | P2 |
 | 343 | Traceback-mining into a regression corpus | OPEN | P3 |
-| 344 | Auto-collect compute() warnings into the register | OPEN | P3 |
-| 345 | Prompt evals for the agents/ prompts | OPEN | P2 |
+| 344 | Auto-collect compute() warnings into the register | DONE: warnings registry test + docs/04 section (none today) | P3 |
+| 345 | Prompt evals for the agents/ prompts | DONE: structural evals over agents/ prompts in test_meta_sweep | P2 |
 | 346 | make doctor (toolchain, env, forge, disk) | DONE: tools/doctor.py; exits non-zero only on blocking problems | P2 |
 
 ## F. Estate and infrastructure
@@ -85,8 +85,8 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 352 | CI concurrency: cancel superseded runs | DONE: concurrency group on the workflow (takes effect with the next push) | P2 |
-| 353 | Release automation: a tag builds and keeps the wheel | OPEN | P2 |
-| 354 | Gate-time budget for make check (measured, capped) | OPEN | P2 |
+| 353 | Release automation: a tag builds and keeps the wheel | PARTIAL: release workflow written (tag -> wheel -> Forgejo release); untested until the first tag | P2 |
+| 354 | Gate-time budget for make check (measured, capped) | DONE: nightly records gate_seconds against a 300s budget | P2 |
 | 355 | Branch protection on main in Forgejo (require the CI run) | OPEN | P1 |
 
 ## If ten get done next

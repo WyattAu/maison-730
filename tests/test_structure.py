@@ -32,11 +32,13 @@ def test_complexity_budget():
 
 
 def test_import_time_budget():
-    import subprocess, sys
+    import subprocess
+    import sys
 
-    code = ("import time; t=time.perf_counter(); import maison730.cli; "
-            "print(time.perf_counter()-t)")
+    code = "import time; t=time.perf_counter(); import maison730.cli; print(time.perf_counter()-t)"
     # best of 3: the dev tree flaps, so one cold run is not a code property
-    times = [float(subprocess.run([sys.executable, "-c", code], capture_output=True,
-                                  text=True, check=True).stdout) for _ in range(3)]
+    times = [
+        float(subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True).stdout)
+        for _ in range(3)
+    ]
     assert min(times) < IMPORT_BUDGET_S, times

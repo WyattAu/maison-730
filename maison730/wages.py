@@ -39,14 +39,14 @@ class LoadedHour:
         )
 
 
-def weekly_components(
+def _components_tuple(
     base_hourly: float,
     hours_per_week: float,
     *,
     under_21: bool = False,
     u: UK2026 = UK,
-) -> dict[str, float]:
-    """Weekly employer cost components in £/week for a role."""
+) -> tuple[float, float, float, float]:
+    """(base, holiday, NI, pension) per week - the hot path (no dict)."""
     base_week = base_hourly * hours_per_week
     holiday_week = base_week * u.holiday_factor
 
@@ -69,6 +69,20 @@ def weekly_components(
     else:
         pension_week = 0.0
 
+    return base_week, holiday_week, ni_week, pension_week
+
+
+def weekly_components(
+    base_hourly: float,
+    hours_per_week: float,
+    *,
+    under_21: bool = False,
+    u: UK2026 = UK,
+) -> dict[str, float]:
+    """Weekly employer cost components in £/week for a role."""
+    base_week, holiday_week, ni_week, pension_week = _components_tuple(
+        base_hourly, hours_per_week, under_21=under_21, u=u
+    )
     return {
         "base_week": base_week,
         "holiday_week": holiday_week,
@@ -86,12 +100,14 @@ def loaded_hour(
 ) -> LoadedHour:
     """Fully-loaded cost per worked hour for a role at this weekly
     schedule. Load factor lands ~30% of base for a 45h/wk role (holiday pay is NI-able)."""
-    c = weekly_components(base_hourly, hours_per_week, under_21=under_21, u=u)
-    total_week = c["base_week"] + c["holiday_week"] + c["ni_week"] + c["pension_week"]
+    base_week, holiday_week, ni_week, pension_week = _components_tuple(
+        base_hourly, hours_per_week, under_21=under_21, u=u
+    )
+    total_week = base_week + holiday_week + ni_week + pension_week
     return LoadedHour(
         base=base_hourly,
-        holiday=c["holiday_week"] / hours_per_week,
-        ni=c["ni_week"] / hours_per_week,
-        pension=c["pension_week"] / hours_per_week,
+        holiday=holiday_week / hours_per_week,
+        ni=ni_week / hours_per_week,
+        pension=pension_week / hours_per_week,
         total=total_week / hours_per_week,
     )

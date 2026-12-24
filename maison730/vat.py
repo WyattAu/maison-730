@@ -15,16 +15,17 @@ Strategies:
   NONE     stay unregistered; revenue must stay under £90k (all-in).
   ABSORB   register; keep shelf prices; margin absorbs output VAT net
            of input-VAT recovery on COGS and fixed overheads.
-  REPRICE  register; raise VATable prices by 20% (÷5/6) to hold the old
-           net receipts, with a demand haircut on those items.
+  REPRICE (preferred name POST_LAUNCH_SURCHARGE)
+           register; raise VATable prices by 20% (divide by 5/6) to hold the
+           old net receipts, with a demand haircut on those items.
 
 At the plan's £115k revenue, ABSORB drags EBITDA by ~£11-14k/yr — the
 single largest correction to the original plan.
 """
 
 from dataclasses import dataclass
-from typing import assert_never
 from enum import Enum
+from typing import assert_never
 
 from .constants import UK, UK2026
 from .menu import vatable_revenue_share
@@ -34,6 +35,11 @@ class VatStrategy(str, Enum):
     NONE = "none"
     ABSORB = "absorb"
     REPRICE = "reprice"
+
+
+# Preferred name for the strategy in prose and new code. A module constant,
+# not an enum alias: an alias member defeats mypy's exhaustiveness narrowing.
+POST_LAUNCH_SURCHARGE = VatStrategy.REPRICE
 
 
 @dataclass(frozen=True, slots=True)

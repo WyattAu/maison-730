@@ -24,8 +24,8 @@ from __future__ import annotations
 
 import math
 import random
-from functools import lru_cache
 from dataclasses import dataclass, replace
+from functools import lru_cache
 
 from .calibration import Estimate, lognormal_params
 from .pnl import Scenario, compute
@@ -68,9 +68,13 @@ class MCResult:
 MC_HEADER = ["Scenario", "Mean", "P5", "P50", "P95", "P(loss)", "P(>£15k)", "Worst", "Best"]
 
 
-def _sample(base: Scenario, rng: random.Random, rev_mult: Estimate | None = None,
-            mu_sigma: tuple[float, float] | None = None,
-            roles55: tuple | None = None) -> Scenario:
+def _sample(
+    base: Scenario,
+    rng: random.Random,
+    rev_mult: Estimate | None = None,
+    mu_sigma: tuple[float, float] | None = None,
+    roles55: tuple | None = None,
+) -> Scenario:
     if rev_mult is not None:
         # Calibrated: Poisson-derived lognormal multiplier (docs/18).
         mu, sigma = mu_sigma if mu_sigma is not None else lognormal_params(rev_mult)

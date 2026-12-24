@@ -49,18 +49,27 @@ def test_changelog_reports_real_changes_across_git_history(tmp_path):
     from maison730.decision_db import KIND, changelog
 
     def git(*args):
-        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *args],
-                       cwd=tmp_path, check=True, capture_output=True)
+        subprocess.run(
+            ["git", "-c", "user.name=t", "-c", "user.email=t@t", *args], cwd=tmp_path, check=True, capture_output=True
+        )
 
     git("init", "-q")
     seed = tmp_path / "seed.json"
 
     def write(ebitda):
-        seed.write_text(json.dumps({
-            "fmt": "estate.data", "ver": 1, "kind": KIND, "updated_at": "x",
-            "data": {"decisions": [{"id": "D1", "ebitda_impact": ebitda,
-                                    "ev_impact": None, "status": "pending"}]},
-        }))
+        seed.write_text(
+            json.dumps(
+                {
+                    "fmt": "estate.data",
+                    "ver": 1,
+                    "kind": KIND,
+                    "updated_at": "x",
+                    "data": {
+                        "decisions": [{"id": "D1", "ebitda_impact": ebitda, "ev_impact": None, "status": "pending"}]
+                    },
+                }
+            )
+        )
         git("add", "seed.json")
         git("commit", "-q", "-m", str(ebitda))
 

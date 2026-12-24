@@ -75,7 +75,10 @@ CODE_MAP: list[tuple[str, str]] = [
     ("`tools/new_venture.py`", "scaffolds a new venture suite with the full rigor apparatus (docs/20)"),
     ("`maison730/`", "model package (listed below from the package itself)"),
     ("`tests/`", "pytest suite locking every headline figure, plus the docs and evidence invariants"),
-    ("`data/`", "estate.data seeds and evidence: suppliers, decisions, machines, number-lint baseline, raw iXBRL filings"),
+    (
+        "`data/`",
+        "estate.data seeds and evidence: suppliers, decisions, machines, number-lint baseline, raw iXBRL filings",
+    ),
 ]
 
 
@@ -83,12 +86,13 @@ def repomap_block() -> str:
     """The README repo map: doc rows from each H1, code rows curated here."""
     rows = []
     for p in sorted(Path("docs").glob("*.md")):
-        if p.name == "INDEX.md":
+        if p.name in ("INDEX.md", "dev-licences.md"):  # generated data, not a governed doc
             continue
         title = next((l[2:].strip() for l in p.read_text().splitlines() if l.startswith("# ")), p.stem)
         rows.append([f"`{p.as_posix()}`", title])
-    modules = ", ".join(m.stem for m in sorted(Path("maison730").glob("*.py"))
-                       if m.stem not in ("__init__", "__main__"))
+    modules = ", ".join(
+        m.stem for m in sorted(Path("maison730").glob("*.py")) if m.stem not in ("__init__", "__main__")
+    )
     for path, text in CODE_MAP:
         rows.append([path, f"{text}: {modules}" if path == "`maison730/`" else text])
     return fmt_table(rows, ["Path", "Contents"])
@@ -103,7 +107,7 @@ def manifest_block() -> str:
     """The docs index, generated from each doc's own control line (docs/24 #92)."""
     rows = []
     for p in sorted(Path("docs").glob("*.md")):
-        if p.name == "INDEX.md":
+        if p.name in ("INDEX.md", "dev-licences.md"):  # generated data, not a governed doc
             continue
         m = DOC_CONTROL.search(p.read_text())
         if not m:
@@ -115,8 +119,34 @@ def manifest_block() -> str:
     return fmt_table(rows, ["Doc", "Version", "Date", "Status", "Owner / checks"])
 
 
+def llms_block() -> str:
+    """llms.txt at the repo root: the canonical doc index for AI engines (#248)."""
+    lines = [
+        "# Maison 730",
+        "",
+        "> Financial model and decision support for a heritage police-box kiosk in Glasgow (prime hot chocolate). Every figure is model-computed or classified in the evidence register.",
+        "",
+        "## Docs",
+        "",
+    ]
+    for p in sorted(Path("docs").glob("*.md")):
+        if p.name in ("INDEX.md", "dev-licences.md"):  # generated data, not a governed doc
+            continue
+        title = next((l[2:].strip() for l in p.read_text().splitlines() if l.startswith("# ")), p.stem)
+        lines.append(f"- [{title}]({p.as_posix()})")
+    lines += [
+        "",
+        "## Key files",
+        "",
+        "- [LEDGER.md](LEDGER.md)",
+        "- [OPS.md](OPS.md)",
+        "- `python -m maison730 --section scale` prints the scaling numbers",
+    ]
+    return "\n".join(lines) + "\n"
+
+
 # Whole-file generated documents (no markers: the file is the block).
-GENERATED = {Path("docs/INDEX.md"): manifest_block}
+GENERATED = {Path("docs/INDEX.md"): manifest_block, Path("llms.txt"): llms_block}
 
 
 def _render_file(path: Path, wanted: dict[str, str]) -> tuple[str, list[str]]:

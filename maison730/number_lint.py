@@ -34,9 +34,7 @@ def register_figures() -> set[str]:
 
 
 def model_figures() -> set[str]:
-    out = subprocess.run(
-        [sys.executable, "-m", "maison730"], capture_output=True, text=True, check=True
-    ).stdout
+    out = subprocess.run([sys.executable, "-m", "maison730"], capture_output=True, text=True, check=True).stdout
     return set(NUM.findall(out))
 
 
@@ -77,10 +75,20 @@ def baseline() -> dict[str, int]:
 
 def write_baseline() -> dict[str, int]:
     counts = {k: len(v) for k, v in orphans().items()}
-    BASELINE.write_text(json.dumps({
-        "fmt": "estate.data", "ver": 1, "kind": "maison730.number_lint",
-        "updated_at": "2026-12-21T00:00:00Z", "data": {"counts": counts},
-    }, indent=2, sort_keys=True) + "\n")
+    BASELINE.write_text(
+        json.dumps(
+            {
+                "fmt": "estate.data",
+                "ver": 1,
+                "kind": "maison730.number_lint",
+                "updated_at": "2026-12-21T00:00:00Z",
+                "data": {"counts": counts},
+            },
+            indent=2,
+            sort_keys=True,
+        )
+        + "\n"
+    )
     return counts
 
 

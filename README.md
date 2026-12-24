@@ -19,6 +19,8 @@ The original plan claimed **~£27.2k/yr hands-off EBITDA (RTC 378%)**. A full CF
 
 Every table in `docs/` is emitted from the `maison730` Python package, and the prose figures are tracked by number-lint: a ratchet that lets unregistered £ figures shrink but never grow. Tests fail when either drifts.
 
+**Zero runtime dependencies, by policy.** `dependencies = []` in `pyproject.toml`: the model runs on the standard library alone, so it installs anywhere and cannot break on new upstream releases. Dev tools (pytest, mypy, ruff) live in the `dev` extra. A test scans every import and fails on anything outside the standard library, and `make licences` lists what the dev tools use.
+
 ```bash
 uv sync                        # or: pip install -e '.[dev]'
 uv run pytest                  # or: pytest - the full suite

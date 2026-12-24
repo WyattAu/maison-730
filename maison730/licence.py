@@ -28,8 +28,7 @@ from dataclasses import dataclass
 
 from .constants import UK
 from .pnl import TIERED_LEAD_BONUS, Role, Scenario, compute
-from .scenarios import SCENARIOS
-from .scenarios import BASE_HOURLY, VAT_ABSORB
+from .scenarios import BASE_HOURLY, SCENARIOS, VAT_ABSORB
 from .wages import loaded_hour
 
 # A-marked prior (upgrade: pre-app meeting). Keys = granted close hour.

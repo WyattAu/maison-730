@@ -1,0 +1,54 @@
+# Release on a version tag (#353). Builds the wheel and creates a Forgejo
+# release with it attached. Plain git and curl only (the act_runner lesson).
+name: release
+on:
+  push:
+    tags:
+      - 'v*'
+jobs:
+  release:
+    runs-on: docker-host
+    steps:
+      - name: checkout
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git -c http.extraHeader="Authorization: token ${TOKEN}" \
+            clone --depth 1 --branch "${GITHUB_REF_NAME}" \
+            "${GITHUB_SERVER_URL:-https://forgejo.wyattau.com}/${GITHUB_REPOSITORY}.git" .
+      - name: build
+        run: |
+          if command -v uv >/dev/null 2>&1; then
+            uv build --wheel --out-dir dist
+          else
+            python3 -m venv .venv && .venv/bin/pip install -q build && .venv/bin/python -m build --wheel --outdir dist
+          fi
+          ls dist/
+      - name: create release and upload the wheel
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, urllib.request
+
+          server = os.environ.get("GITHUB_SERVER_URL", "https://forgejo.wyattau.com")
+          repo = os.environ["GITHUB_REPOSITORY"]
+          tag = os.environ["GITHUB_REF_NAME"]
+          token = os.environ["TOKEN"]
+          headers = {"Authorization": f"token {token}", "Content-Type": "application/json"}
+
+          def call(method, url, data=None, ctype=None):
+              req = urllib.request.Request(url, data=data, method=method,
+                                           headers={**headers, **({"Content-Type": ctype} if ctype else {})})
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  return json.loads(r.read() or b"{}")
+
+          rel = call("POST", f"{server}/api/v1/repos/{repo}/releases",
+                     json.dumps({"tag_name": tag, "name": tag, "body": f"Release {tag}."}).encode())
+          for wheel in glob.glob("dist/*.whl"):
+              with open(wheel, "rb") as fh:
+                  payload = fh.read()
+              name = os.path.basename(wheel)
+              call("POST", f"{rel['assets_url']}?name={name}", payload, "application/octet-stream")
+              print(f"uploaded {name}")
+          PY

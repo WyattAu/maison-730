@@ -139,8 +139,10 @@ def scale_section(md: bool) -> None:
 
     print(f"optimised unit (no evening, two extra nights at 60%): £{_with_late_nights(2).ebitda:,.0f}")
     c = chain(25)
-    print(f"25 units at the conservative unit: net £{c.net:,.0f}/yr, "
-          f"capital £{c.capital:,.0f}" + f"; payback {c.payback_years:.1f}y")
+    print(
+        f"25 units at the conservative unit: net £{c.net:,.0f}/yr, "
+        f"capital £{c.capital:,.0f}" + f"; payback {c.payback_years:.1f}y"
+    )
     print()
 
 

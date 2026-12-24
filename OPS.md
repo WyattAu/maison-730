@@ -25,6 +25,10 @@ automatically. Without the lease, a push fails even when credentials are fine.
 `make check-full` adds the coverage floor and the number-lint report. `make`
 alone prints help.
 
+## CI
+
+`.forgejo/workflows/ci.yml` runs `make check` on the estate runners (fast gate on push, coverage and number-lint nightly). `.forgejo/workflows/release.yml` builds a wheel on a `v*` tag.
+
 ## Workflow constraint
 
 The act_runner's actions layer can fail at container setup, so Forgejo workflows

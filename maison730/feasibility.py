@@ -9,6 +9,7 @@ Validation: tests/break_even via bisection against pnl.compute().
 from __future__ import annotations
 
 from dataclasses import dataclass, replace
+from functools import lru_cache
 
 from .constants import UK, UK2026
 from .menu import vatable_revenue_share
@@ -43,11 +44,15 @@ def _be(s: Scenario, u: UK2026) -> float:
     return intercept / slope
 
 
+@lru_cache(maxsize=256)
+def _break_even_cached(s: Scenario, u: UK2026) -> float:
+    return _be(replace(s, bonus=NO_BONUS), u)
+
+
 def break_even(s: Scenario, u: UK2026 = UK) -> float:
-    s_nb = replace(s, bonus=NO_BONUS)
-    if s_nb.vat.strategy is VatStrategy.NONE and s_nb.revenue > u.vat_registration_threshold:
+    if s.vat.strategy is VatStrategy.NONE and s.revenue > u.vat_registration_threshold:
         raise ValueError("NONE strategy above VAT threshold has no lawful break-even")
-    return _be(s_nb, u)
+    return _break_even_cached(s, u)
 
 
 def margin_of_safety(s: Scenario, u: UK2026 = UK) -> float:

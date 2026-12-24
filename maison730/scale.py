@@ -76,9 +76,11 @@ def _unit(name: str, ebitda: float, wages: float, revenue: float) -> Unit:
 def units() -> list[Unit]:
     """The three staffing readings of the same site."""
     out = []
-    for key, label in (("R-signature-120k", "owner works the evenings"),
-                       ("R-evening-staffed", "paid evening cover"),
-                       ("R-no-evening", "evening trade dropped")):
+    for key, label in (
+        ("R-signature-120k", "owner works the evenings"),
+        ("R-evening-staffed", "paid evening cover"),
+        ("R-no-evening", "evening trade dropped"),
+    ):
         r = compute(ALL[key])
         out.append(_unit(label, r.ebitda, r.wages, r.revenue))
     return out
@@ -95,22 +97,27 @@ def _with_late_nights(extra: int, night_yield: float = NIGHT_YIELD):
     base = EVENING_SCENARIOS["R-no-evening"]
     assert base.roles is not None  # the scalable unit is role-based
     per_night_rev = PLAN_REVENUE * LATE_SHARE / 2 * night_yield
-    roles = tuple(replace(r, hours=r.hours + 7.5 * extra if r.name == "senior-crew" else r.hours)
-                  for r in base.roles)
-    return compute(replace(base, name=f"scale+{extra}late",
-                           revenue=base.revenue + extra * per_night_rev, roles=roles))
+    roles = tuple(replace(r, hours=r.hours + 7.5 * extra if r.name == "senior-crew" else r.hours) for r in base.roles)
+    return compute(replace(base, name=f"scale+{extra}late", revenue=base.revenue + extra * per_night_rev, roles=roles))
 
 
 def levers() -> list[Lever]:
     """Ranked by marginal annual EBITDA on the scalable unit (paid staff)."""
     base = compute(EVENING_SCENARIOS["R-no-evening"]).ebitda
     out = [
-        Lever("two extra late nights", _with_late_nights(2).ebitda - base,
-              "at 60% night yield; +15,187 at full yield, -2,257 at 40%"),
-        Lever("drop the evening trade", base - compute(EVENING_SCENARIOS["R-evening-staffed"]).ebitda,
-              "vs paid evening cover"),
-        Lever("classic chaud +£0.50", ebitda_delta(PLAN_REVENUE, CHAUD_UP, -0.8),
-              "at elasticity -0.8; break-even -1.13"),
+        Lever(
+            "two extra late nights",
+            _with_late_nights(2).ebitda - base,
+            "at 60% night yield; +15,187 at full yield, -2,257 at 40%",
+        ),
+        Lever(
+            "drop the evening trade",
+            base - compute(EVENING_SCENARIOS["R-evening-staffed"]).ebitda,
+            "vs paid evening cover",
+        ),
+        Lever(
+            "classic chaud +£0.50", ebitda_delta(PLAN_REVENUE, CHAUD_UP, -0.8), "at elasticity -0.8; break-even -1.13"
+        ),
         Lever("rent -£1,000/yr", 1_000.0, "linear: every pound of rent is a pound of EBITDA"),
     ]
     return sorted(out, key=lambda l: l.delta, reverse=True)
@@ -123,12 +130,12 @@ def chain(units: int, central_cost: float = 36_000.0, capex_per_unit: float = 15
     capex_per_unit is fit-out £7,200 plus deposit and working capital.
     """
     per = _with_late_nights(2).ebitda  # the optimised unit: late nights, no evening
-    return Chain(units=units, ebitda_per_unit=per, central_cost=central_cost,
-                 capex_per_unit=capex_per_unit)
+    return Chain(units=units, ebitda_per_unit=per, central_cost=central_cost, capex_per_unit=capex_per_unit)
 
 
-def franchise(units: int, royalty_pct: float = 0.08, supply_margin_pct: float = 0.06,
-              revenue_per_unit: float = 146_400.0) -> float:
+def franchise(
+    units: int, royalty_pct: float = 0.08, supply_margin_pct: float = 0.06, revenue_per_unit: float = 146_400.0
+) -> float:
     """Asset-light annual income: royalty plus supply-chain margin per unit."""
     return units * revenue_per_unit * (royalty_pct + supply_margin_pct)
 
@@ -146,8 +153,9 @@ class Portfolio:
     worst: float
 
 
-def portfolio(units: int = 25, draws: int = 10_000, seed: int = 730,
-              common_sd: float = 0.30, idio_sd: float = 0.25) -> Portfolio:
+def portfolio(
+    units: int = 25, draws: int = 10_000, seed: int = 730, common_sd: float = 0.30, idio_sd: float = 0.25
+) -> Portfolio:
     """Monte Carlo over a chain where every unit shares a common shock.
 
     Each unit's EBITDA = base x (1 + common + idiosyncratic), with the
@@ -165,5 +173,12 @@ def portfolio(units: int = 25, draws: int = 10_000, seed: int = 730,
     def pct(p: float) -> float:
         return totals[min(draws - 1, round(p * (draws - 1)))]
 
-    return Portfolio(units=units, draws=draws, mean=sum(totals) / draws, p5=pct(0.05),
-                     p50=pct(0.5), p_loss=sum(1 for x in totals if x < 0) / draws, worst=totals[0])
+    return Portfolio(
+        units=units,
+        draws=draws,
+        mean=sum(totals) / draws,
+        p5=pct(0.05),
+        p50=pct(0.5),
+        p_loss=sum(1 for x in totals if x < 0) / draws,
+        worst=totals[0],
+    )

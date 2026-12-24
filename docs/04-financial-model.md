@@ -136,3 +136,11 @@ Tiered on **annual pre-bonus profit** (post-waste, post-VAT, paid quarterly): **
 2. **VAT strategy choice (±£10k)**: the single biggest lever; decide before pricing.
 3. **Rent**: every £500/yr saved = +£500 straight to EBITDA (7% of the best case).
 4. **Wage floor discipline**: under-21 early-shift staff save the NI component; late shifts need adults for safety/licensing optics.
+
+## Model warnings registry
+
+`compute()` warnings are part of the evidence, not console noise. A test collects every scenario's warnings and fails on any that is not listed here.
+
+| Warning | Scenarios | Meaning |
+|---|---|---|
+| (none, Dec 2026) | all | every scenario currently computes without warnings; a new warning must be added here with its meaning before it can ship |

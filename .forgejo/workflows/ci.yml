@@ -24,12 +24,16 @@ jobs:
             clone --depth 1 "${GITHUB_SERVER_URL:-https://forgejo.wyattau.com}/${GITHUB_REPOSITORY}.git" .
       - name: gate
         run: |
-          if ! python3 -m venv .venv 2>/dev/null; then
-            apt-get update -qq && apt-get install -y -qq python3-venv
-            python3 -m venv .venv
+          if command -v uv >/dev/null 2>&1; then
+            uv sync --extra dev --frozen
+          else
+            if ! python3 -m venv .venv 2>/dev/null; then
+              apt-get update -qq && apt-get install -y -qq python3-venv
+              python3 -m venv .venv
+            fi
+            .venv/bin/pip install -q --upgrade pip
+            .venv/bin/pip install -q -e '.[dev]'
           fi
-          .venv/bin/pip install -q --upgrade pip
-          .venv/bin/pip install -q -e '.[dev]'
           make check
       - name: full gate (nightly only)
         if: ${{ github.event_name == 'schedule' }}

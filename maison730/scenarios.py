@@ -231,4 +231,5 @@ def run_all() -> list:
 def find(name: str) -> Scenario:
     return SCENARIOS[name]
 
+
 SCENARIOS.update(EVENING_SCENARIOS)
