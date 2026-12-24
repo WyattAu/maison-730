@@ -32,6 +32,7 @@ class Unit:
     ebitda: float
     wages: float
     labour_ratio: float
+    currency: str = "GBP"
 
 
 @dataclass(frozen=True, slots=True)
@@ -51,6 +52,7 @@ class Chain:
     ebitda_per_unit: float
     central_cost: float
     capex_per_unit: float
+    currency: str = "GBP"
 
     @property
     def gross(self) -> float:

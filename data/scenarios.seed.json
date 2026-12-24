@@ -1,0 +1,1471 @@
+{
+  "data": {
+    "scenarios": {
+      "A-day-only": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.3,
+        "contingency_pct": 0.1,
+        "description": "Thu-Sun daytime only (original Model A)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": 30.0,
+        "name": "A-day-only",
+        "revenue": 60600,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "none"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "B-full-four-day": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.3,
+        "contingency_pct": 0.1,
+        "description": "Full 4-day + evening, 69 staff-hrs (original Model B)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": 69.0,
+        "name": "B-full-four-day",
+        "revenue": 137600,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "C-surgical-26pct": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.26,
+        "contingency_pct": 0.1,
+        "description": "Model C with the 26% COGS trade engineering applied",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "C-surgical-26pct",
+        "revenue": 105250,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "C-surgical-30pct": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.3,
+        "contingency_pct": 0.1,
+        "description": "Surgical 45h/wk at 30% COGS (original Model C)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "C-surgical-30pct",
+        "revenue": 105250,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-absorb-115k": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.26,
+        "contingency_pct": 0.1,
+        "description": "Refined plan as proposed (\u00a3115k, tiered bonus) with VAT absorbed",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-absorb-115k",
+        "revenue": 115000,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-cap-88k": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.265,
+        "contingency_pct": 0.1,
+        "description": "VAT-capped: hold revenue under \u00a390k, trimmed daytime",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-cap-88k",
+        "revenue": 88000,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 4.0,
+            "name": "Thu day 11:00-15:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Fri day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.0,
+            "name": "Sat day 10:30-16:30",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 5.0,
+            "name": "Sun 10:30-15:30",
+            "staff": 1
+          },
+          {
+            "hours": 4.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "none"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-cap-88k-ea": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.265,
+        "contingency_pct": 0.1,
+        "description": "VAT-capped + Employment Allowance (standalone company case)",
+        "employment_allowance": true,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-cap-88k-ea",
+        "revenue": 88000,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 4.0,
+            "name": "Thu day 11:00-15:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Fri day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.0,
+            "name": "Sat day 10:30-16:30",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 5.0,
+            "name": "Sun 10:30-15:30",
+            "staff": 1
+          },
+          {
+            "hours": 4.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "none"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-cap-88k-ea-y2": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.265,
+        "contingency_pct": 0.1,
+        "description": "Year 2 (from 1 Apr 2027): NLW \u00a313.21 drag, wages +3.9%",
+        "employment_allowance": true,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-cap-88k-ea-y2",
+        "revenue": 88000,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 4.0,
+            "name": "Thu day 11:00-15:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Fri day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.0,
+            "name": "Sat day 10:30-16:30",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 5.0,
+            "name": "Sun 10:30-15:30",
+            "staff": 1
+          },
+          {
+            "hours": 4.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "none"
+          }
+        },
+        "wage_index": 1.039,
+        "weeks": 50
+      },
+      "R-cap-88k-stress": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.265,
+        "contingency_pct": 0.1,
+        "description": "VAT-capped at -20% revenue (wet-summer downside)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-cap-88k-stress",
+        "revenue": 70400,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 4.0,
+            "name": "Thu day 11:00-15:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Fri day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.0,
+            "name": "Sat day 10:30-16:30",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 5.0,
+            "name": "Sun 10:30-15:30",
+            "staff": 1
+          },
+          {
+            "hours": 4.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "none"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-daily-19h": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.27,
+        "contingency_pct": 0.1,
+        "description": "7 days, 07:30-03:00 daily: demand-capped revenue vs full staffing (refuted proposal)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": 192.5,
+        "name": "R-daily-19h",
+        "revenue": 150000,
+        "roles": [
+          {
+            "base_hourly": 15.0,
+            "hours": 80.5,
+            "name": "day-crew-all-week",
+            "under_21": true
+          },
+          {
+            "base_hourly": 15.5,
+            "hours": 112.0,
+            "name": "night-crew-all-week",
+            "under_21": false
+          }
+        ],
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-evening-staffed": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.26,
+        "contingency_pct": 0.1,
+        "description": "READING A: staff the booked evening (senior role 32.5h = late+prep+evening)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-evening-staffed",
+        "revenue": 120000,
+        "roles": [
+          {
+            "base_hourly": 15.0,
+            "hours": 25.0,
+            "name": "day-crew",
+            "under_21": true
+          },
+          {
+            "base_hourly": 15.5,
+            "hours": 32.5,
+            "name": "senior-crew",
+            "under_21": false
+          }
+        ],
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-midnight-clip": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.265,
+        "contingency_pct": 0.1,
+        "description": "Licensing downside: late window clipped to 23:15-00:30 (536 GWR precedent)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": 29.0,
+        "name": "R-midnight-clip",
+        "revenue": 62200,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "none"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-monwed-full": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.265,
+        "contingency_pct": 0.1,
+        "description": "7-day mornings PLUS Mon-Wed full day (third rung: needs ~24/day Mon-Wed)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": 84.0,
+        "name": "R-monwed-full",
+        "revenue": 170000,
+        "roles": [
+          {
+            "base_hourly": 15.0,
+            "hours": 64.0,
+            "name": "day-crew-extended",
+            "under_21": true
+          },
+          {
+            "base_hourly": 15.5,
+            "hours": 20.0,
+            "name": "senior-crew",
+            "under_21": false
+          }
+        ],
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-morning-7day": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.265,
+        "contingency_pct": 0.1,
+        "description": "7-day mornings: 07:30 open every day, full offer Thu-Sun (+22.5h/wk, conservative)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-morning-7day",
+        "revenue": 147000,
+        "roles": [
+          {
+            "base_hourly": 15.0,
+            "hours": 47.5,
+            "name": "morning-day-crew",
+            "under_21": true
+          },
+          {
+            "base_hourly": 15.5,
+            "hours": 20.0,
+            "name": "senior-crew",
+            "under_21": false
+          }
+        ],
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-morning-pilot": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.265,
+        "contingency_pct": 0.1,
+        "description": "PILOT: 07:30-10:30 Thu-Sun morning window added (+12h/wk, conservative demand)",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-morning-pilot",
+        "revenue": 135000,
+        "roles": [
+          {
+            "base_hourly": 15.0,
+            "hours": 37.0,
+            "name": "morning+day-crew",
+            "under_21": true
+          },
+          {
+            "base_hourly": 15.5,
+            "hours": 20.0,
+            "name": "senior-crew",
+            "under_21": false
+          }
+        ],
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-no-evening": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.26,
+        "contingency_pct": 0.1,
+        "description": "READING B: drop the evening trade (12% of revenue) and keep the roster",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-no-evening",
+        "revenue": 105600,
+        "roles": [
+          {
+            "base_hourly": 15.0,
+            "hours": 25.0,
+            "name": "day-crew",
+            "under_21": true
+          },
+          {
+            "base_hourly": 15.5,
+            "hours": 20.0,
+            "name": "senior-crew",
+            "under_21": false
+          }
+        ],
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-reprice-115k": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.26,
+        "contingency_pct": 0.1,
+        "description": "VAT-registered with +20% on VATable items, 8% demand haircut",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-reprice-115k",
+        "revenue": 115000,
+        "roles": null,
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "reprice"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      },
+      "R-signature-120k": {
+        "base_hourly": 15.0,
+        "bonus": {
+          "ni_grossup": 0.15,
+          "tiers": [
+            [
+              15000.0,
+              0.05
+            ],
+            [
+              Infinity,
+              0.12
+            ]
+          ]
+        },
+        "capex": 7200.0,
+        "card_fee_pct": 0.017,
+        "cogs_pct": 0.26,
+        "contingency_pct": 0.1,
+        "description": "PLAN OF RECORD: signature-tier launch pricing, VAT priced in, two-role payroll",
+        "employment_allowance": false,
+        "fixed_overheads": 14300.0,
+        "hours": null,
+        "name": "R-signature-120k",
+        "revenue": 120000,
+        "roles": [
+          {
+            "base_hourly": 15.0,
+            "hours": 25.0,
+            "name": "day-crew",
+            "under_21": true
+          },
+          {
+            "base_hourly": 15.5,
+            "hours": 20.0,
+            "name": "senior-crew",
+            "under_21": false
+          }
+        ],
+        "roster": [
+          {
+            "hours": 5.0,
+            "name": "Thu day 11:00-16:00",
+            "staff": 1
+          },
+          {
+            "hours": 6.0,
+            "name": "Fri day 11:00-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Fri late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 7.5,
+            "name": "Sat day 10:30-18:00",
+            "staff": 1
+          },
+          {
+            "hours": 3.75,
+            "name": "Sat late 23:15-03:00",
+            "staff": 2
+          },
+          {
+            "hours": 6.5,
+            "name": "Sun 10:30-17:00",
+            "staff": 1
+          },
+          {
+            "hours": 5.0,
+            "name": "Prep / restock / deep clean",
+            "staff": 1
+          }
+        ],
+        "under_21": false,
+        "vat": {
+          "cogs_vatable_share": 0.65,
+          "demand_haircut": 0.08,
+          "overhead_vatable_share": 0.4,
+          "reprice_factor": 1.2,
+          "strategy": {
+            "__enum__": "VatStrategy",
+            "value": "absorb"
+          }
+        },
+        "wage_index": 1.0,
+        "weeks": 50
+      }
+    }
+  },
+  "fmt": "estate.data",
+  "kind": "maison730.scenarios",
+  "updated_at": "2026-12-24T01:04:57Z",
+  "ver": 1
+}

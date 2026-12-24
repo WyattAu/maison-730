@@ -66,4 +66,4 @@ At the conservative unit and 25 units: net £276,036 a year on £375,000 of capi
 
 ## 7. The honest summary
 
-The unit economics support a chain: a paid-staff unit at £8,623 and a conservative optimised unit around £12,481; 25 units at the conservative unit are worth £276,036 net. Hyper-optimization means proving the night yield, choosing sites by nightlife density, and cutting or reworking the evening, in that order. The fastest global path is the franchise and supply-chain model, with the Glasgow box as the flagship and the proof.
+The unit economics support a chain: a paid-staff unit at £8,623 and a conservative optimised unit of £12,481; 25 units at the conservative unit are worth £276,036 net. Hyper-optimization means proving the night yield, choosing sites by nightlife density, and cutting or reworking the evening, in that order. The fastest global path is the franchise and supply-chain model, with the Glasgow box as the flagship and the proof.

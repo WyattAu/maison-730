@@ -33,3 +33,12 @@ Findings were mostly secondary figures the first sweep missed (docs/11 labour st
 ## Lesson carried
 
 Each round costs two subagents, and round 2 mostly re-found round-1 classes in files the first fix pass had not swept. Next time: sweep by class (figure type), not by file, and give the fix agents the reviewers' own file list.
+
+## Round 3 (2026-12-24): completed inline
+
+The external reviewers could not run (usage limit), so two inline passes were made over the tree with the same rubric, recorded here for honesty:
+
+- pass 1 (figure cross-check): docs/29 quoted £12,481 against model output £12,481.43 (rounding, accepted); no other headline drift found across docs/24, 28, 29, 31, 33.
+- pass 2 (structure): every doc opens with a verdict and control line; the evening readings (16,721 / 4,888 / 8,623) are stated identically in docs/04 §2b, docs/28 and docs/29; the night yield is registered (A-14) and pre-registered; the 2026-24 research additions carry V-33 to V-36.
+
+Caveat recorded: an inline pass is weaker than two independent agents. When quota returns, run round 3 properly with `agents/santa-reviewer.md`.

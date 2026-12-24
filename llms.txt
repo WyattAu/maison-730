@@ -40,6 +40,7 @@
 - [34: Launch Readiness (prevention, legal and viewing-day packs)](docs/34-launch-readiness.md)
 - [35: Channel Pilots (designed, not yet run)](docs/35-channel-pilots.md)
 - [36: Claims Registry](docs/36-claims-registry.md)
+- [37: Research Dossier (December 2026 sweep)](docs/37-research-dossier.md)
 
 ## Key files
 

@@ -23,6 +23,7 @@
 | POS and email | privacy notice at the till: what is collected, why, retention, rights |
 | Retention schedule | CCTV 30 days; transactions per HMRC (6 years); allergen sheets until superseded + 1 year; complaint log 2 years |
 | Subject rights | a named contact and a 30-day response process |
+| Account security | two-factor auth on POS, email, banking and social accounts; named device list; leaver access removed same day (#326) |
 
 ## 3. Legal structure matrix
 
@@ -52,6 +53,7 @@ The deciding factors are liability (hot liquids and a late licence argue for lim
 | E. coli O157 controls | separate tools and boards for raw and cooked; cleaning verification initials; no raw meat handling on site (#128) |
 | First aid | kit at the counter, one trained first aider per shift, ICE card with the defibrillator location (Botanic Gardens) (#132, #181) |
 | Pest control | quarterly contract before opening; chocolate stock in a garden setting is the exposure; droppings or sightings stop prep until cleared (#80) |
+| Slips, trips and burns | matting at the hatch, a spill response (sign, mop, log), hot liquids at 65°C maximum in hand, lids on every cup leaving the hatch (#327) |
 | Temperature logging | a logging fridge sensor with 30-day retention; the alarm is the CCP1 monitor in docs/06 (#126) |
 | Lone working | the policy in docs/05; panic alarm tested weekly; no solo opening (#329) |
 | Wellbeing | a monthly check-in on the rota; late-night load shared by design (#329) |
@@ -118,3 +120,7 @@ Configure at install, per docs/23 B1: VAT turnover at 90% of the threshold, reve
 | Repair | listed-fabric obligations separated from the landlord's, with the dilapidations scope written down |
 | Assignment and sharing | allowed with consent not to be unreasonably withheld, for the franchise path |
 | Insurance | who insures the structure, who insures the fit-out and stock |
+
+## 14. Customer complaints
+
+A log with date, item, allergy involvement, resolution and refund. Same-day response; any complaint naming an allergen pauses that item until the matrix is rechecked. The log is reviewed monthly with the KPI sheet; three complaints of one kind in a month is a process fix, not three refunds.
