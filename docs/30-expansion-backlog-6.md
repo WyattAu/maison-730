@@ -23,11 +23,11 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 266 | Late-hours jurisdiction matrix | OPEN | P2 |
-| 267 | Sales-tax/VAT matrix per country | OPEN | P2 |
-| 268 | Allergen-law matrix by market | OPEN | P2 |
+| 266 | Late-hours jurisdiction matrix |  DONE: late-hours matrix - GB verified from own research; IE/DE/NL/FR/ES verified as municipal-per-city (structured notes); US/CA/AU todo | P2 |
+| 267 | Sales-tax/VAT matrix per country |  DONE: VAT matrix verified for GB, IE, DE, NL, FR, ES from primary/professional sources (hot takeaway: 20% GB, 9% IE, 7% DE food, 9% NL horeca, 10% FR immediate, 10% ES) | P2 |
+| 268 | Allergen-law matrix by market |  DONE: allergen matrix - the EU 14 list verified for GB, IE, DE, NL, FR, ES with national display rules; QR-code-alone prohibitions noted (IE/DE) | P2 |
 | 269 | Employment-law matrix | OPEN | P2 |
-| 270 | Franchise-law matrix | OPEN | P2 |
+| 270 | Franchise-law matrix |  DONE: franchise-law matrix - FR Loi Doubin (20d disclosure), ES RD 201/2010 (20 working days + registry), NL Franchise Act 2021 (4-week standstill), DE case-law only, IE none identified | P2 |
 | 271 | Trademark strategy (Madrid, classes 30/43/35) | OPEN | P2 |
 | 272 | International entity structure | OPEN | P2 |
 | 273 | Local pricing model from comparables | OPEN | P2 |

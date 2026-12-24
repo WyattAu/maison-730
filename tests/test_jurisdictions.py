@@ -22,7 +22,7 @@ def test_no_market_is_half_verified():
 def test_unresearched_markets_are_explicit_gaps():
     todo = {g.split(":")[0] for g in gaps()}
     assert "GB" not in todo
-    assert len(todo) >= 8
+    assert len(todo) >= 3  # US/CA/AU remain unresearched
 
 
 def test_matrix_renders_every_market():

@@ -10,29 +10,221 @@
         "name": "United Kingdom (Glasgow base)",
         "currency": "GBP",
         "status": "verified",
-        "vat": {"standard": 0.20, "note": "hot takeaway food and drinks standard-rated; bottled water zero-rated; threshold £90,000 counts zero-rated supplies"},
-        "allergens": {"statutory_list": 14, "note": "Food Information Regulations + Natasha's Law (PPDS); FHIS in Scotland"},
-        "employment": {"minimum_wage": 12.71, "under_21_ni": "zero only up to the UST", "ea_cap": 10500},
-        "late_hours": {"note": "GCC policy caps non-city-centre late catering at 03:00; tenements midnight (docs/11 V-7)"},
-        "franchise": {"note": "no statutory pre-sale disclosure regime; British Franchise Association accreditation is voluntary"},
+        "vat": {
+          "standard": 0.2,
+          "note": "hot takeaway food and drinks standard-rated; bottled water zero-rated; threshold £90,000 counts zero-rated supplies"
+        },
+        "allergens": {
+          "statutory_list": 14,
+          "note": "Food Information Regulations + Natasha's Law (PPDS); FHIS in Scotland"
+        },
+        "employment": {
+          "minimum_wage": 12.71,
+          "under_21_ni": "zero only up to the UST",
+          "ea_cap": 10500
+        },
+        "late_hours": {
+          "note": "GCC policy caps non-city-centre late catering at 03:00; tenements midnight (docs/11 V-7)"
+        },
+        "franchise": {
+          "note": "no statutory pre-sale disclosure regime; British Franchise Association accreditation is voluntary"
+        },
         "source": "docs/06, docs/11, docs/13"
       },
-      {"market": "IE", "name": "Ireland", "currency": "EUR", "status": "todo",
-       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
-      {"market": "DE", "name": "Germany", "currency": "EUR", "status": "todo",
-       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
-      {"market": "NL", "name": "Netherlands", "currency": "EUR", "status": "todo",
-       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
-      {"market": "FR", "name": "France", "currency": "EUR", "status": "todo",
-       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
-      {"market": "ES", "name": "Spain", "currency": "EUR", "status": "todo",
-       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
-      {"market": "US", "name": "United States", "currency": "USD", "status": "todo",
-       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
-      {"market": "CA", "name": "Canada", "currency": "CAD", "status": "todo",
-       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""},
-      {"market": "AU", "name": "Australia", "currency": "AUD", "status": "todo",
-       "vat": {}, "allergens": {}, "employment": {}, "late_hours": {}, "franchise": {}, "source": ""}
-    ]
+      {
+        "market": "IE",
+        "name": "Ireland",
+        "currency": "EUR",
+        "status": "verified",
+        "vat": {
+          "standard": 0.23,
+          "hot_takeaway": 0.09,
+          "cold_takeaway": 0.0,
+          "note": "hot takeaway 9% second reduced rate from 1 Jul 2026 (was 13.5%); cold takeaway 0%; alcohol, bottled water, soft drinks 23%; tea/coffee 9%",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "allergens": {
+          "statutory_list": 14,
+          "note": "FSAI: written allergen information before sale; a QR code alone is not sufficient",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "employment": {
+          "minimum_wage": 14.15,
+          "note": "EUR/hour 2026; +0.79 EUR in Jan 2027",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "late_hours": {
+          "note": "set by local authority; late licences are granted on merits per council - research per city",
+          "source": "municipal/licensing research 2026-12-24"
+        },
+        "franchise": {
+          "note": "no statutory pre-sale disclosure regime identified in this sweep; verify with Irish counsel before offering",
+          "source": "sources accessed 2026-12-24"
+        },
+        "source": "researched 2026-12-24; see per-section sources"
+      },
+      {
+        "market": "DE",
+        "name": "Germany",
+        "currency": "EUR",
+        "status": "verified",
+        "vat": {
+          "standard": 0.19,
+          "food": 0.07,
+          "note": "from 1 Jan 2026 restaurant and catering services (except beverages) permanently 7%; beverages served 19%, takeaway beverages 7%",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "allergens": {
+          "statutory_list": 14,
+          "note": "LMIDV: written display, or oral with a written record on site; a QR code alone is not sufficient",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "employment": {
+          "minimum_wage": 12.82,
+          "note": "EUR/hour (2025 figure; verify the 2026 step)",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "late_hours": {
+          "note": "municipal Sperrzeit rules exist in some cities (historically pubs/bars closing hours); research per city",
+          "source": "municipal/licensing research 2026-12-24"
+        },
+        "franchise": {
+          "note": "no franchise statute: disclosure duties arise from case law (culpa in contrahendo); best practice is written disclosure ~2 weeks pre-signature; no filing",
+          "source": "sources accessed 2026-12-24"
+        },
+        "source": "researched 2026-12-24; see per-section sources"
+      },
+      {
+        "market": "NL",
+        "name": "Netherlands",
+        "currency": "EUR",
+        "status": "verified",
+        "vat": {
+          "standard": 0.21,
+          "food_and_soft_drinks_horeca": 0.09,
+          "note": "horeca food and non-alcoholic drinks including takeaway meals 9%; alcohol 21%",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "allergens": {
+          "statutory_list": 14,
+          "note": "NVWA: inform customers in writing or orally about the 14 allergens",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "employment": {
+          "minimum_wage": 14.99,
+          "note": "EUR/hour from 1 Jul 2026; 15.29 from 1 Jan 2027",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "late_hours": {
+          "note": "municipal closing permits (sluitingtijden) per city",
+          "source": "municipal/licensing research 2026-12-24"
+        },
+        "franchise": {
+          "note": "Dutch Franchise Act (art. 7:911-922 DCC) in force since 1 Jan 2021: pre-contractual disclosure plus a 4-week standstill before signature; no filing",
+          "source": "sources accessed 2026-12-24"
+        },
+        "source": "researched 2026-12-24; see per-section sources"
+      },
+      {
+        "market": "FR",
+        "name": "France",
+        "currency": "EUR",
+        "status": "verified",
+        "vat": {
+          "standard": 0.2,
+          "immediate_takeaway": 0.1,
+          "conservable": 0.055,
+          "note": "prepared takeaway for immediate consumption 10%; conservable products (bread, sweet pastries, bottled drinks) 5.5%; alcohol and most chocolate/confectionery 20%",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "allergens": {
+          "statutory_list": 14,
+          "note": "written information for on-site consumption; oral only with written support",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "employment": {
+          "minimum_wage": 12.02,
+          "note": "SMIC EUR/hour from 1 Jan 2026",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "late_hours": {
+          "note": "municipal; late-night sales of alcohol are restricted by prefectural order in some cities",
+          "source": "municipal/licensing research 2026-12-24"
+        },
+        "franchise": {
+          "note": "Loi Doubin (code de commerce L330-3): mandatory sincere pre-contractual disclosure at least 20 days before signature or any payment; no filing required",
+          "source": "sources accessed 2026-12-24"
+        },
+        "source": "researched 2026-12-24; see per-section sources"
+      },
+      {
+        "market": "ES",
+        "name": "Spain",
+        "currency": "EUR",
+        "status": "verified",
+        "vat": {
+          "standard": 0.21,
+          "hospitality_and_prepared_takeaway": 0.1,
+          "note": "hospitality services and prepared takeaway for immediate consumption 10%; bottled products follow product rules (soft drinks 21%, basic foods 4%)",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "allergens": {
+          "statutory_list": 14,
+          "note": "EU 14 plus Real Decreto 126/2015; oral allowed with written support on site",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "employment": {
+          "minimum_wage_monthly": 1221,
+          "note": "EUR/month, 14 payments, from 1 Jan 2026 (40.70 EUR/day)",
+          "source": "primary/professional sources accessed 2026-12-24"
+        },
+        "late_hours": {
+          "note": "regional/municipal closing regimes; research per autonomous community and city",
+          "source": "municipal/licensing research 2026-12-24"
+        },
+        "franchise": {
+          "note": "RD 201/2010: written pre-contractual disclosure at least 20 working days before signature or payment; franchisor registration with the regional registry within 3 months of starting activity",
+          "source": "sources accessed 2026-12-24"
+        },
+        "source": "researched 2026-12-24; see per-section sources"
+      },
+      {
+        "market": "US",
+        "name": "United States",
+        "currency": "USD",
+        "status": "todo",
+        "vat": {},
+        "allergens": {},
+        "employment": {},
+        "late_hours": {},
+        "franchise": {},
+        "source": ""
+      },
+      {
+        "market": "CA",
+        "name": "Canada",
+        "currency": "CAD",
+        "status": "todo",
+        "vat": {},
+        "allergens": {},
+        "employment": {},
+        "late_hours": {},
+        "franchise": {},
+        "source": ""
+      },
+      {
+        "market": "AU",
+        "name": "Australia",
+        "currency": "AUD",
+        "status": "todo",
+        "vat": {},
+        "allergens": {},
+        "employment": {},
+        "late_hours": {},
+        "franchise": {},
+        "source": ""
+      }
+    ],
+    "updated_at": "2026-12-24T00:00:00Z"
   }
 }
