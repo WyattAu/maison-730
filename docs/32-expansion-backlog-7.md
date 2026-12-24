@@ -63,7 +63,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 341 | Doc-control headers with a git-derived date check | OPEN | P2 |
+| 341 | Doc-control headers with a git-derived date check | PARTIAL: grammar test now also validates the stamp date (parseable, not future) and version form | P2 |
 | 342 | Claims registry: marketing claim -> evidence row | DONE: docs/36-claims-registry.md | P2 |
 | 343 | Traceback-mining into a regression corpus | OPEN | P3 |
 | 344 | Auto-collect compute() warnings into the register | DONE: warnings registry test + docs/04 section (none today) | P3 |
@@ -74,8 +74,8 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 347 | Monthly standards-dist refresh | OPEN | P2 |
-| 348 | Query the estate meta-graph before building anything new | OPEN | P3 |
+| 347 | Monthly standards-dist refresh | DONE: standards-dist pulled and rebuilt to current pins (local commit; push pending) | P2 |
+| 348 | Query the estate meta-graph before building anything new | PARTIAL: meta-graph queried - it has no maison-730 node yet; registering is estate-registries work | P3 |
 | 349 | Promote maison730 to an Omni template once #148 unblocks | BLOCKED | P3 |
 | 350 | Archive dead estate repos (estate-review pass) | OPEN | P3 |
 | 351 | Re-check kit candidacy after the next venture | OPEN | P3 |

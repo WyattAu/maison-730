@@ -13,5 +13,5 @@ unblock condition if it is blocked.
 | Q1 | Count one Thursday late night (night yield) | docs/pre-registrations/2026-12-23-night-yield.md | orders + ticket recorded as an observation set; A-14 re-rated | a trading unit |
 | Q2 | Licensing pre-app meeting | docs/07 Gate 1 script; docs/15 licence ladder | officer's position recorded; prior replaced | lease enquiry answered |
 | Q3 | Eight jurisdiction matrices | maison730/jurisdictions.py gaps | verified rows with primary sources, or an explicit decision not to enter | research time |
-| Q4 | Branch protection on main | Forgejo API (ops notes) | CI run required on main | forge reachable |
-| Q5 | Publish: push the pending commits | git status | origin/main equals local HEAD | forge reachable |
+| Q4 | Branch protection on main | Forgejo API (ops notes) | DONE 2026-12-24: main requires the check context; owner whitelisted for direct pushes | - |
+| Q5 | Publish: push the pending commits | git status | DONE 2026-12-24: push-verified on Forgejo and GitHub mirror in sync | - |

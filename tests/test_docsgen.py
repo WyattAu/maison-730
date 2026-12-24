@@ -50,7 +50,13 @@ def test_doc_control_grammar():
             continue
         m = docsgen.DOC_CONTROL.search(p.read_text())
         assert m, f"{p}: no Doc control line"
-        status = [x.strip() for x in m.group("body").split(",")][2]
+        parts = [x.strip() for x in m.group("body").split(",")]
+        import datetime as _dt
+
+        stamp = _dt.date.fromisoformat(parts[1])
+        assert stamp <= _dt.date.today(), f"{p}: doc-control date {stamp} is in the future"
+        assert parts[0].startswith("v"), f"{p}: version stamp must start with v"
+        status = parts[2]
         head = status.split(" ")[0].split("(")[0]
         assert head in ALLOWED_STATUS, f"{p}: status {status!r} not in {ALLOWED_STATUS}"
         if head == "SUPERSEDED":
