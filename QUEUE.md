@@ -8,6 +8,8 @@ unblock condition if it is blocked.
 
 ## Open
 
+| Q6 | Restore git SSH access to services01 (the id_ed25519_forgejo key is no longer authorised: Permission denied publickey on 192.168.0.136:2222) | owner adds the key in Forgejo user settings, or re-points the ssh alias | git ls-remote forgejo lists refs | owner action on the forge |
+
 | # | Item | Inputs | Done means | Blocked on |
 |---|---|---|---|---|
 | Q1 | Count one Thursday late night (night yield) | docs/pre-registrations/2026-12-23-night-yield.md | orders + ticket recorded as an observation set; A-14 re-rated | a trading unit |
