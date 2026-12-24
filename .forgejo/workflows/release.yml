@@ -1,5 +1,6 @@
 # Release on a version tag (#353). Builds the wheel and creates a Forgejo
-# release with it attached. Plain git and curl only (the act_runner lesson).
+# release with it attached. uv-first (the venv path needs python3-venv,
+# which the act container lacks); plain git and curl only.
 name: release
 on:
   push:
@@ -21,7 +22,13 @@ jobs:
           if command -v uv >/dev/null 2>&1; then
             uv build --wheel --out-dir dist
           else
-            python3 -m venv .venv && .venv/bin/pip install -q build && .venv/bin/python -m build --wheel --outdir dist
+            if ! python3 -m venv .venv 2>/dev/null; then
+              apt-get update -qq && apt-get install -y -qq python3-venv
+              python3 -m venv .venv
+            fi
+            .venv/bin/pip install -q --upgrade pip
+            .venv/bin/pip install -q build
+            .venv/bin/python -m build --wheel --outdir dist
           fi
           ls dist/
       - name: create release and upload the wheel
