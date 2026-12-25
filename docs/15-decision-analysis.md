@@ -113,3 +113,7 @@ Current top of the report:
 | D14 aggregator entry | exogenous trigger | n/a | n/a | A |
 
 The two rows worth staring at: **D13 is the largest single number in the suite** (the veg claim decision is worth 19k/yr), and **D1/D2 are each worth more than the entire fit-out budget annually** but rest on A-level evidence doors (the lease reply and the pre-app meeting).
+
+## 6. The LHC process, verified (2026-12-24)
+
+The Glasgow guidance page confirms the mechanics behind the ladder: any premises selling food between 23:00 and 05:00 needs a Late Hours Catering Licence; a grant runs 3 years; policies are 04:00 city centre, 03:00 outwith the centre and midnight in tenements; applications get a 28-day consultation (Police Scotland, Environmental Health, Planning, councillors and the community council are notified) plus a 21-day site notice; straightforward applications are granted without a committee hearing in 3-4 months. Practical reading: the application should go in only once the premises can pass an Environmental Health inspection, and the community council receives notice automatically, which is why the introduction in docs/34 §9 happens before, not after.

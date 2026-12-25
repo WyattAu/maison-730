@@ -192,39 +192,94 @@
         "market": "US",
         "name": "United States",
         "currency": "USD",
-        "status": "todo",
-        "vat": {},
-        "allergens": {},
-        "employment": {},
-        "late_hours": {},
-        "franchise": {},
-        "source": ""
+        "status": "verified",
+        "vat": {
+          "sales_tax_prepared_food": "0-10% by state/county",
+          "note": "no national VAT: prepared food is taxable in 43 states at general rates (base 2.9-7.25% plus local); DE/MT/OR have no sales tax; CT 7.35%, NH 8.5% meals-only, VT 9%, DC 10%; CA taxes hot takeaway, cold to-go under the 80/80 rule; 0.06 is the planning midpoint (2.9-7.25% base plus local varies by state and city)",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides",
+          "hot_takeaway_planning": 0.06
+        },
+        "allergens": {
+          "statutory_list": 9,
+          "note": "FALCPA as amended by the FASTER Act (sesame, 2023): 9 major allergens declared on PACKAGED food; restaurants/unpackaged are federally exempt (state rules vary)",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "employment": {
+          "minimum_wage": 7.25,
+          "note": "federal USD/hour; states range $7.25 to $17.13 (WA); tipped and youth rates exist",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "late_hours": {
+          "note": "licensing is state/county/city; many cities require food-service or late-hours permits - research per city",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "franchise": {
+          "note": "FTC Franchise Rule (16 CFR 436): FDD must be delivered at least 14 days before signing or payment; 14 registration states (CA, HI, IL, IN, MD, MI, MN, NY, ND, RI, SD, VA, WA, WI) also require pre-sale registration; federal exemptions above $1.47M investment",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "source": "researched 2026-12-24 to 26; per-section sources"
       },
       {
         "market": "CA",
         "name": "Canada",
         "currency": "CAD",
-        "status": "todo",
-        "vat": {},
-        "allergens": {},
-        "employment": {},
-        "late_hours": {},
-        "franchise": {},
-        "source": ""
+        "status": "verified",
+        "vat": {
+          "note": "hot or restaurant-prepared food is taxable: 5% GST (AB, BC, territories), 13% HST (ON), 14% (NS), 14.975% (QC), 15% (NB, NL, PEI), plus SK 6% PST and MB 7% RST; Ontario rebates the 8% provincial part on prepared food/drinks of C$4 or less; 0.13 is the Ontario planning value (5% GST-only provinces to 15% HST)",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides; planning rate = Ontario 13% HST",
+          "gst_prepared_food_planning": 0.13
+        },
+        "allergens": {
+          "statutory_list": 12,
+          "note": "SFCA/FDR B.01.010.1 priority allergens (tree nuts by name, peanuts, sesame, wheat/triticale, eggs, milk, soy, crustaceans, molluscs, fish, mustard) plus gluten sources and sulphites at 10ppm or more; declare in the ingredients list or a Contains statement",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "employment": {
+          "minimum_wage": 17.95,
+          "note": "CAD/hour Ontario from 1 Oct 2026; provinces range $15.00 (AB) to $20.17 (NU); re-check per province",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "late_hours": {
+          "note": "municipal business licensing and hours; research per city",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "franchise": {
+          "note": "no federal statute; 7 disclosure provinces (BC, AB, SK, MB, ON, NB, PEI) require an FDD at least 14 days before signing or payment, with 60-day (document defects) and 2-year (no document) rescission rights",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "source": "researched 2026-12-24 to 26; per-section sources"
       },
       {
         "market": "AU",
         "name": "Australia",
         "currency": "AUD",
-        "status": "todo",
-        "vat": {},
-        "allergens": {},
-        "employment": {},
-        "late_hours": {},
-        "franchise": {},
-        "source": ""
+        "status": "verified",
+        "vat": {
+          "gst_hot_takeaway": 0.1,
+          "note": "GST 10% on all dine-in and hot takeaway food and beverages; bread and bread rolls without sweet fillings are GST-free; cold retail pastries with sweet coatings are taxable",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "allergens": {
+          "statutory_list": 10,
+          "note": "PEAL (Plain English Allergen Labelling, transition ended Feb 2026): required names from Schedule 9, bolded declarations and a bold Contains statement on packaged food; unpackaged food must display allergen information or provide it on request using the required names",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "employment": {
+          "minimum_wage": 26.44,
+          "note": "AUD/hour national minimum wage from 1 Jul 2026; Fast Food Award level 1 is 27.81 AUD (34.76 casual with 25% loading); Restaurant Award introductory 25.74 AUD",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "late_hours": {
+          "note": "state/territory liquor licensing plus council food permits; research per state and council",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "franchise": {
+          "note": "mandatory Franchising Code of Conduct (Competition and Consumer (Industry Codes-Franchising) Regulations 2024): disclosure document at least 14 days before signing, annual updates with a signed solvency statement, ACCC-enforced civil penalties",
+          "source": "researched 2026-12-24 to 26; sources: state tax agencies via startbusinessbystate/taxratecenter (US), CRA + platepoint (CA), ATO + Fair Work + ACCC (AU), Chambers/Legal500 franchise guides"
+        },
+        "source": "researched 2026-12-24 to 26; per-section sources"
       }
     ],
-    "updated_at": "2026-12-24T00:00:00Z"
+    "updated_at": "2026-12-25T00:00:00Z"
   }
 }

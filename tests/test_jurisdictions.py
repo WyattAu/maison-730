@@ -24,7 +24,7 @@ def test_no_market_is_half_verified():
 def test_unresearched_markets_are_explicit_gaps():
     todo = {g.split(":")[0] for g in gaps()}
     assert "GB" not in todo
-    assert len(todo) >= 3  # US/CA/AU remain unresearched
+    assert not todo, 'every seeded market should be fully researched now'
 
 
 def test_matrix_renders_every_market():
@@ -58,8 +58,8 @@ def test_jurisdiction_constants_expose_verified_markets():
 def test_every_verified_market_has_a_usable_rate():
     from maison730.jurisdiction_constants import CACHED
 
-    verified = {k: v for k, v in CACHED.items() if k in ("GB", "IE", "DE", "NL", "FR", "ES")}
-    assert len(verified) == 6
+    verified = {k: v for k, v in CACHED.items()}
+    assert len(verified) == 9
     for m in verified.values():
         assert 0 <= m.hot_takeaway_vat <= 0.30
         assert m.late_hours_note

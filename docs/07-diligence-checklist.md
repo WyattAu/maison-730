@@ -62,3 +62,5 @@
 | Cat B listing LB32515 | Historic Environment Scotland portal |
 | SBBS 100% relief conditions | mygov.scot; LGF circular 7/2026 |
 | PPDS/Natasha's Law scope | gov.uk PPDS guidance; FSS business guidance |
+
+Pre-app route (verified 2026-12-24): process guidance via glasgow.gov.uk "Guidance for Late Hours Catering Licence"; questions through the Licensing Enquiry Form (licensingenquiries@glasgow.gov.uk, 14 working day response). The team answers process questions, not legal strategy. Note: the application requires the premises to be inspectable by Environmental Health, so the LHC application follows the lease, not the enquiry.

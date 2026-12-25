@@ -31,15 +31,13 @@ class Jurisdiction:
 
 def _hot_takeaway_rate(m: dict) -> float:
     vat = m["vat"]
-    for key in ("hot_takeaway", "hospitality_and_prepared_takeaway", "immediate_takeaway"):
+    for key in ("hot_takeaway", "hospitality_and_prepared_takeaway", "immediate_takeaway",
+                "gst_hot_takeaway", "hot_takeaway_planning", "sales_tax_prepared_food", "gst_hst_prepared_food", "gst_prepared_food_planning",
+                "food_and_soft_drinks_horeca", "food"):
         if key in vat:
             return float(vat[key])
     if m["market"] == "GB":
         return float(vat["standard"])
-    if m["market"] == "NL":
-        return float(vat["food_and_soft_drinks_horeca"])
-    if m["market"] == "DE":
-        return float(vat["food"])
     raise KeyError(f"{m['market']}: no verified hot-takeaway VAT rate")
 
 
@@ -67,7 +65,7 @@ def load_jurisdictions(path: str | Path = SEED) -> dict[str, Jurisdiction]:
     return out
 
 
-CACHED = load_jurisdictions()
+CACHED = load_jurisdictions()  # refresh this module-level cache by re-importing
 
 
 def jurisdiction(market: str = "GB") -> Jurisdiction:
