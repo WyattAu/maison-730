@@ -159,3 +159,22 @@ python -m maison730.supplier_db queue    # what is still n/f
 ```
 
 **How the sample size grows** (the queue is the answer to "n=1 is too small"): each target is a named action (trade quote, account open, first invoice). New evidence enters by editing the seed (or inserting into the DB), then `score` re-ranks. The reliability dimension stays A until trial orders and month-1 delivery logs exist; the register tracks it as such.
+
+## Machine decision (Dec 2026 sample, 19 listings)
+
+Ranked by condition-adjusted EV (score = condition multiplier incl. warranty and shipping / price; `tools/machine_rank.py`):
+
+| Press | Price | Why |
+|---|---:|---|
+| **BUY: Buffalo DM902 twin ribbed** | **£175** | trade dealer, tested, 14-day returns, ships, 2900W on a 13A plug, RRP £360; ribbed plates give the croque its marks |
+| Runner-up: Buffalo FC384 twin flat + timers | £195 | same dealer; flat plates clean easier but lose the grill marks |
+| Rejected: £99.50 generic "new" | £99.50 | top score, unknown maker: a 5-8 year service life from an unbranded press is the risk the score cannot see |
+| Rejected: £129.99 FC384 private | £129.99 | collection-only in London, untested, no returns |
+
+| Dispenser | Price | Why |
+|---|---:|---|
+| **BUY: Adexa CH10L new** | **£194** | cheapest, new, confirms the supplier DB pick |
+| Backup: Quattro 10L graded 1 | £201.44 | 12-month parts warranty; buy on first failure, don't hold stock |
+| Considered: Sephra TS-4000-BP | £240 ex | brand standard in chocolate shops, 3-month parts, £46 premium over new Adexa |
+
+Phase-1 machine spend: £369 (press + dispenser) against the £2,200 line in docs/05, and against docs/11's £4,500-£5,500 realistic fit-out. Sample: 19 listings across eBay, trade dealers and Gumtree.

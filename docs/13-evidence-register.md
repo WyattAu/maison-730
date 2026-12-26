@@ -66,6 +66,7 @@
 | D-11 | Decision EVs: D3 signature tier +£5,172 over absorbing VAT; D2 licence levers +£2,082; D13 vegetarian claim at retail cheese −£19,310 | `decisions.py`, `tests/test_decision_registry.py` |
 | D-12 | Fit-out: £7,200 ceiling (phase 1 £6,400 + £800 dispenser; spare press from contingency); realistic total £4,500 to £5,500 | docs/17; docs/11 §9 |
 | D-13 | Weather backtest distribution over the last 365 days (Open-Meteo archive, Glasgow) | data/weather-backtest.json; tools/weather_backtest.py |
+| D-14 | Machine picks and sample prices: press Buffalo DM902 £175, runner-up FC384 flat £195, rejected generic new £99.50 and private FC384 £129.99; dispenser Adexa CH10L new £194, backup Quattro graded £201.44, Sephra considered £240 ex VAT; phase-1 machine spend £369 against the £2,200 list | tools/machine_rank.py; docs/22 machine decision (Dec 2026) |
 
 ## ASSUMED (marked; each carries its upgrade measurement)
 

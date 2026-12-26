@@ -29,7 +29,17 @@ from . import estate_data
 
 KIND = "maison730.machine-samples"
 
-CONDITION = {"new": 1.00, "refurbished": 0.85, "used": 0.65, "faulty": 0.30}
+CONDITION = {
+    "new": 1.00,
+    "graded": 0.90,
+    "refurb": 0.85,
+    "refurbished": 0.85,  # alias
+    "used-tested": 0.75,  # trade dealer: tested working, 14-day returns
+    "used-once": 0.70,
+    "used": 0.65,
+    "fair": 0.45,
+    "faulty": 0.30,
+}
 SPEC = {"full": 1.0, "partial": 0.7, "unknown": 0.4}
 
 WEIGHTS = {"value": 0.40, "condition": 0.30, "brand": 0.20, "spec": 0.10}
