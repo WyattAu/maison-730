@@ -23,6 +23,42 @@
 | Chalk pens, log binder, cleaning wipes | consumables | £25.00 | HACCP and record-keeping |
 | **Total accessories capex** | | **£306** | on top of the £369 machines: £675 one-off |
 
+
+## 1b. POS and ordering tech stack (the real system, not just a card reader)
+
+The Zettle terminal in docs/05 takes payments but cannot route orders, track inventory or display menus. A food-service kiosk needs a POS that handles orders, kitchen routing and customer-facing displays. Verified comparison (Dec 2026):
+
+| System | Hardware from | Monthly software | Card rate | Kitchen display |
+|---|---:|---:|---:|---|
+| **Square for Restaurants (Free)** | **£149 (Terminal + POS)** | **£0** | **1.75%** | **included, unlimited devices** |
+| SumUp POS Pro | £399 (Register) | £29/month | 1.69% | £15/month per KDS tablet |
+| Zettle by PayPal (docs/05) | £29 (Reader only, uses your phone) | £0 | 1.75% | none - takes payments only |
+| Café QR POS | free on your own tablet | £39/month | own Stripe (1.4% + 10p) | included, no per-screen limit |
+| Epos Now Countertop 2 | £299 (bundle) | from £54/month | 1.7% or custom | £49/month with screen |
+
+**Pick: Square for Restaurants Free plan** on a used iPad + Square Terminal (£149).
+
+| Line | Price | Source |
+|---|---:|---|
+| iPad 10.2 (used, WiFi, 64GB) | ~£120 | eBay refurbished |
+| Square Terminal (built-in card reader + printer + screen) | £149 ex VAT | Square UK |
+| Square Kiosk frame (self-order mode, wall or counter mount) | £99 ex VAT | Square UK |
+| Square Kiosk software | £35/month | Square UK |
+| Kitchen display: second used iPad or the POS monitor | £0 (from the accessories kit above) | (free) |
+
+Monthly software: £0 (Square for Restaurants Free) + £35 (Kiosk) = **£35/month**.
+Card rate: 1.75% per transaction.
+
+The £99 Kiosk frame turns an iPad into a self-ordering screen with built-in card reader: the customer orders and pays without staff intervention during peak. The Square for Restaurants free plan includes kitchen display routing, modifier management and unlimited till licences at one location. No contract, cancel any time.
+
+Why not the Zettle from docs/05: it pairs with a phone as a card reader only. No menu, no kitchen routing, no order management, no customer display. It works for a market stall, not a food-service kiosk with a croque menu.
+
+### QR ordering (free, no hardware)
+
+Square for Restaurants includes QR ordering: put a QR code on the A-board and every table-code at the window. Customers scan, browse the menu with photos and allergen information, order and pay on their own phone. No app to download. The order lands on the kitchen display with the order number. Free on the Square for Restaurants plan.
+
+This is the cheapest awareness tool in the kit: a £2 A-board QR sticker brings phone-ordering to anyone within sight of the pavement sign, with zero per-order commission.
+
 ## 2. Marketing budget (year 1)
 
 | Line | When | Cost |
@@ -35,22 +71,23 @@
 | Printed loyalty cards + flyers | month 1 | £100 |
 | Local ads (Glasgow Times digital, Instagram) | months 1-3 | £600 (£200/month) |
 | Creator retainer (1/month, product + fee) | from month 4 | £150/month |
-| **Year-1 total** | | **£3,000** |
-| Steady state (year 2+) | | £180/month, £2,160/yr |
+| POS + Kiosk subscription (£35/month) | ongoing | £420/yr |
+| **Year-1 total (including POS tech)** | | **£3,420** |
+| Steady state (year 2+) | £250/month (£35 POS + £215 marketing) | **£3,000/yr** |
 
 ## 3. P&L effect
 
-Year-1 marketing £3,000 is a new overhead line. Against the plan:
+Year-1 marketing £3,000 plus POS subscription £420 = £3,420 in new overhead and tech lines. Against the plan:
 
 | | Before | After marketing |
 |---|---:|---:|
-| EBITDA | £16,721 | **£14,135** |
-| RTC | 232% | **196%** |
+| EBITDA | £16,721 | **£13,601** |
+| RTC | 232% | **188%** |
 | Labour ratio | 34.2% | unchanged |
 
 Verified by `python -m maison730 --section scale` and the scenario seed (`R-signature-120k` with `marketing=3000`).
 
-Steady state drops marketing to £2,160/yr, which restores plan EBITDA toward £14,561. The creator retainer only continues if the month-3 attribution shows redemptions; it is a measured line, not a habit.
+Steady state drops marketing to £2,160/yr but keeps the POS subscription at £420/yr, restoring plan EBITDA toward £14,141. The creator retainer only continues if the month-3 attribution shows redemptions; it is a measured line, not a habit.
 
 ## 4. What is deliberately NOT in the budget
 

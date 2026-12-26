@@ -68,6 +68,8 @@
 | D-13 | Weather backtest distribution over the last 365 days (Open-Meteo archive, Glasgow) | data/weather-backtest.json; tools/weather_backtest.py |
 | D-14 | Machine picks and sample prices: press Buffalo DM902 £175, runner-up FC384 flat £195, rejected generic new £99.50 and private FC384 £129.99; dispenser Adexa CH10L new £194, backup Quattro graded £201.44, Sephra considered £240 ex VAT; phase-1 machine spend £369 against the £2,200 list | tools/machine_rank.py; docs/22 machine decision (Dec 2026) |
 | D-15 | Marketing £3,000 year 1, £2,160/yr steady; accessories capex £306; post-marketing EBITDA £14,135 (RTC 196%), steady-state £14,561 | docs/38; scenario `R-signature-120k` with marketing=3000; tools/machine_rank.py |
+| D-16 | POS + ordering tech: Square for Restaurants Free on used iPad £120 + Square Terminal £149 + Kiosk frame £99 = £368 capex; £35/month Kiosk software; card rate 1.75%; QR ordering free. Replaces Zettle £150 from docs/05 (Zettle is payments-only, no order routing) | docs/38 §1b; Square UK pricing, MobileTransaction comparison (accessed 2026-12-25) |
+| D-17 | Marketing budget: £3,000 year 1 (brand £350, photography £250, creators £400, launch £200, loyalty £100, ads £600, retainer £1,100); steady state £2,160/yr. Plan EBITDA drops to £13,601 year 1 (with £420 POS), recovering to £14,141 steady state | docs/38 §2-3 |
 
 ## ASSUMED (marked; each carries its upgrade measurement)
 

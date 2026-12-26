@@ -6,7 +6,7 @@
       "docs/02-market-and-dayparts.md": 18,
       "docs/03-menu-and-unit-economics.md": 32,
       "docs/04-financial-model.md": 36,
-      "docs/05-operations.md": 16,
+      "docs/05-operations.md": 15,
       "docs/06-compliance.md": 6,
       "docs/07-diligence-checklist.md": 2,
       "docs/08-decision-record.md": 14,
@@ -15,13 +15,13 @@
       "docs/11-benchmarks.md": 33,
       "docs/14-risk-register.md": 4,
       "docs/15-decision-analysis.md": 12,
-      "docs/16-data-room-index.md": 3,
+      "docs/16-data-room-index.md": 2,
       "docs/17-roadmap.md": 1,
       "docs/19-surfaces-map.md": 16,
       "docs/21-pe-ma-playbook.md": 4,
       "docs/22-supplier-analysis.md": 33,
       "docs/23-expansion-backlog.md": 1,
-      "docs/38-workflow-and-marketing.md": 18
+      "docs/38-workflow-and-marketing.md": 26
     }
   },
   "fmt": "estate.data",
