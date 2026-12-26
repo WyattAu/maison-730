@@ -41,9 +41,11 @@ The deciding factors are liability (hot liquids and a late licence argue for lim
 
 | Item | Action |
 |---|---|
-| Trademark search | UKIPO search for "Maison 730" in classes 30 (hot chocolate), 43 (café services), 35 (retail); file via Madrid for overseas (#271) |
+| Trademark search | UKIPO search returns no marks for "Maison 730" (V-38); file online £205 + £60/class (3 classes = £325) |
+| Domains | maison730.co.uk and maison730.com verified unregistered 2026-12-24 (V-32); register both before any announcement (#79) |
 | Domains | check and register the .co.uk and .com before any announcement (#79) |
 | Social handles | claim the same handle on Instagram, TikTok and X on the same day |
+| Website | site/index.html is a single-page site with LocalBusiness JSON-LD; host on Forgejo Pages or GitHub Pages (free) once the domain is registered |
 
 ## 5. Hygiene, safety and welfare
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+  <rect width="600" height="200" fill="#1B2838"/>
+  <text x="300" y="80" text-anchor="middle"
+        font-family="Playfair Display, Georgia, serif"
+        font-size="52" font-weight="700" fill="#F5F0E8"
+        letter-spacing="3">Maison 730</text>
+  <line x1="180" y1="105" x2="420" y2="105" stroke="#B87333" stroke-width="2.5"/>
+  <text x="300" y="140" text-anchor="middle"
+        font-family="Work Sans, Helvetica, sans-serif"
+        font-size="18" font-weight="500" fill="#B87333"
+        letter-spacing="4">HOT CHOCOLATE + CROQUES</text>
+  <text x="300" y="175" text-anchor="middle"
+        font-family="Work Sans, Helvetica, sans-serif"
+        font-size="12" fill="#F5F0E8" opacity="0.6"
+        letter-spacing="1">730 GREAT WESTERN ROAD</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#1B2838"/>
+  <text x="200" y="170" text-anchor="middle"
+        font-family="Playfair Display, Georgia, serif"
+        font-size="56" font-weight="700" fill="#F5F0E8"
+        letter-spacing="2">Maison</text>
+  <text x="200" y="250" text-anchor="middle"
+        font-family="Playfair Display, Georgia, serif"
+        font-size="72" font-weight="700" fill="#B87333"
+        letter-spacing="4">730</text>
+  <line x1="130" y1="280" x2="270" y2="280" stroke="#F5F0E8" stroke-width="1.5"/>
+  <text x="200" y="310" text-anchor="middle"
+        font-family="Work Sans, Helvetica, sans-serif"
+        font-size="12" fill="#F5F0E8" opacity="0.6"
+        letter-spacing="2">HOT CHOCOLATE</text>
+</svg>
