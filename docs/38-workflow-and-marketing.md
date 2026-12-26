@@ -99,3 +99,19 @@ No TV, no radio, no print newspaper ads, no paid Google Ads at launch (organic m
 - The A-board and the speakers are awareness assets that work every trading hour without staff time.
 - The creator pilot is an experiment with a measured outcome (codes redeemed), not a habit (docs/33 refinement 9).
 - The reserve rule (docs/04) already covers the downside; the marketing line is spend that stops the moment the data says it does not pay.
+
+## 6. Kiln engine as the backend
+
+The Square for Restaurants free plan handles the counter; the Kiln ecom-engine (`forgejo.wyattau.com/Kiln/ecom-engine`, 21 crates, 59K lines, Lean 4 spec) is the long-term backend for the chain. It already has:
+
+- Orders and payments (type-safe state machine, fixed-point money)
+- Loyalty ledger (`PointsLedger`, Lean-spec'd with property tests)
+- Multi-tenant brand config (Maison 730 configured: `brands/maison730.json`)
+- Product catalogue (10 SKUs registered: `brands/maison730-products.json`)
+- Stock tracking, fulfilment, notifications, import pipeline
+- MCP server for AI integration
+- Promotion engine (1,078 lines - needs a Lean spec before live use)
+
+**Integration plan**: run Square for the physical counter (it handles card reader and kitchen display for £0/month), and the Kiln engine for the website, gift cards, creator payouts and the chain's shared loyalty ledger. The Kiln engine's `ecom-http` crate serves the API; the `ecom-mcp` crate enables AI-agent integration.
+
+The promotions spec (docs/32 #11) must be written before configuring any live promotions on the Kiln engine: promotion stacking, exclusion and priority are the kind of rules that need kernel checking.
