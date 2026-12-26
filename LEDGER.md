@@ -2,7 +2,7 @@
 
 Append-only session state (docs/30 #305). Resume from the top block, never from memory.
 
-## Resume block (2026-12-23)
+## Resume block (2026-12-26)
 
 | Field | Value |
 |---|---|
@@ -13,7 +13,7 @@ Append-only session state (docs/30 #305). Resume from the top block, never from 
 | Repo location | `~/dev/src/forgejo.wyattau.com/wyatt_admin/maison-730` (estate convention; moved 23 Dec from `~/dev/maison-730`) |
 | Forge | forgejo.wyattau.com (services01): CI workflow green; pushes intermittent, retry `git push origin main` |
 | Open owner decisions | evening-hours reading; lease/licence reply from Macphail (chase 28 Dec phone, 4 Jan written) |
-| Next actions | push the last local commit; count a Thursday night; licensing pre-app; 8 jurisdiction matrices (GB verified only) |
+| Next actions | push done (all remotes synced); count a Thursday night; licensing pre-app; late-hours per-city research done for 5 EU markets |
 
 ## Log
 
@@ -24,3 +24,8 @@ Append-only session state (docs/30 #305). Resume from the top block, never from 
 | 2026-12-22 | CI server-side: run 98432 SUCCESS (clone auth + venv bootstrap fixed by honest iteration) | .forgejo/workflows/ci.yml |
 | 2026-12-23 | docs/28 business review; docs/29 scaling strategy; docs/30 wave VI; docs/31 franchise pack | commits 284d9b8..f317b88 |
 | 2026-12-23 | Jurisdiction matrices: GB verified, 8 markets explicit TODOs; correlated portfolio model | maison730/jurisdictions.py, scale.portfolio |
+
+| Date | Milestone | Evidence |
+|---|---|---|
+| 2026-12-24/25 | Backlogs VII (docs/32) executed; repo moved to estate layout; US/CA/AU matrices verified; jurisdiction_constants.py; v0.1.0 released with wheel | commits 15f505f..e140a62 |
+| 2026-12-25/26 | EU late-hours licensing verified (Dublin SEO, Berlin Sperrzeit abolished, Amsterdam fastfood category, Paris food unrestricted); docs/37 dossier | commit 706ba13; V-40 |
