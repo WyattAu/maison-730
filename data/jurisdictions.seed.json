@@ -54,8 +54,8 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "set by local authority; late licences are granted on merits per council - research per city",
-          "source": "municipal/licensing research 2026-12-24"
+          "note": "Dublin: pubs close 23:30 Mon-Thu, 00:30 Fri/Sat, 23:00 Sun; late venues need a Special Exemption Order per night (EUR 205 court fee) granting service to 02:30 (01:00 Sun); Sale of Alcohol Bill 2022 stalled - late food trading aligns to SEO-timed venues; Garda notified 48h before each application",
+          "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
           "note": "no statutory pre-sale disclosure regime identified in this sweep; verify with Irish counsel before offering",
@@ -85,8 +85,8 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "municipal Sperrzeit rules exist in some cities (historically pubs/bars closing hours); research per city",
-          "source": "municipal/licensing research 2026-12-24"
+          "note": "Berlin: the new Berliner Gaststaettengesetz (in force 8 Jan 2027) abolishes the Sperrzeit entirely - food businesses have NO mandatory closing time; noise-immission law still applies. The most permissive late-hours market in the matrix; check equivalent Landesrecht for other cities",
+          "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
           "note": "no franchise statute: disclosure duties arise from case law (culpa in contrahendo); best practice is written disclosure ~2 weeks pre-signature; no filing",
@@ -116,8 +116,8 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "municipal closing permits (sluitingtijden) per city",
-          "source": "municipal/licensing research 2026-12-24"
+          "note": "Amsterdam Horecabeleid 2025 (new locations immediately; existing via omgevingsplan by 2029): fastfood category closes 01:00 weekday, 02:00 weekend; regular horeca same; zware horeca (nightclubs) 04:00/05:00; a maatwerkontheffing (custom exemption, business plan + safety plan required) can extend hours; 5 annual event exemptions for fastfood",
+          "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
           "note": "Dutch Franchise Act (art. 7:911-922 DCC) in force since 1 Jan 2021: pre-contractual disclosure plus a 4-week standstill before signature; no filing",
@@ -148,8 +148,8 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "municipal; late-night sales of alcohol are restricted by prefectural order in some cities",
-          "source": "municipal/licensing research 2026-12-24"
+          "note": "Paris: food-only service is not subject to the alcohol licensing regime (debit de boissons restricts alcohol, not food); late food service is generally unrestricted nationally but mayors hold police powers over hours and can restrict takeaway alcohol 20:00-08:00; municipal noise rules apply",
+          "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
           "note": "Loi Doubin (code de commerce L330-3): mandatory sincere pre-contractual disclosure at least 20 days before signature or any payment; no filing required",
@@ -179,8 +179,8 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "regional/municipal closing regimes; research per autonomous community and city",
-          "source": "municipal/licensing research 2026-12-24"
+          "note": "regional/municipal closing regimes; late food is common in Barcelona and Madrid (kiosks trade to 03:00-05:00 in nightlife districts); research per autonomous community and council",
+          "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
           "note": "RD 201/2010: written pre-contractual disclosure at least 20 working days before signature or payment; franchisor registration with the regional registry within 3 months of starting activity",
@@ -280,6 +280,6 @@
         "source": "researched 2026-12-24 to 26; per-section sources"
       }
     ],
-    "updated_at": "2026-12-25T00:00:00Z"
+    "updated_at": "2026-12-26T00:00:00Z"
   }
 }

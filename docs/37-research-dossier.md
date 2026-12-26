@@ -35,3 +35,16 @@ Active, SIC 68209 (letting of own or leased real estate), one average employee, 
 | OSM POI density (Overpass) | two query forms | 406 from their edge; retry from another network or the phone |
 | NAS snapshot drill | SSH read-only snapshot list | permission denied: the NAS key was rotated in the storage-only move |
 | Forgejo Pages | app.ini on services01 | no [pages] section: not enabled; needs an owner-approved restart window |
+
+## Late-hours licensing by replication market (Dec 2026)
+
+| Market | Late food trading | Source |
+|---|---|---|
+| GB/Glasgow | 03:00 policy cap outwith centre; grant-based, 3-year | V-7, docs/15 |
+| IE/Dublin | SEO per night, EUR 205 court fee, to 02:30; reform stalled | V-40 |
+| DE/Berlin | No closing restriction from 8 Jan 2027 (Sperrzeit abolished) | V-40 |
+| NL/Amsterdam | Fastfood category 01:00/02:00; custom exemption possible | V-40 |
+| FR/Paris | Food-only late service unrestricted; alcohol licences restricted | V-40 |
+| ES | Regional/municipal; late kiosks common in nightlife districts | V-40 |
+
+Read: Berlin and Paris are the permissive late-food markets; Dublin and Amsterdam constrain hours by category and per-night permission. The scaling order follows the licence: Berlin first, Paris second, Dublin via franchise only.
