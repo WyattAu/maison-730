@@ -54,7 +54,7 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "Dublin: pubs close 23:30 Mon-Thu, 00:30 Fri/Sat, 23:00 Sun; late venues need a Special Exemption Order per night (EUR 205 court fee) granting service to 02:30 (01:00 Sun); Sale of Alcohol Bill 2022 stalled - late food trading aligns to SEO-timed venues; Garda notified 48h before each application",
+          "note": "Late Hours Catering Licence from the council needed for food past 23:00. Alcohol past ordinary hours needs a Special Exemption Order per night (EUR 205 court fee, cap 02:30 or 01:00 Sun). The per-night cost is the franchise barrier. Sale of Alcohol Bill 2022 stalled.",
           "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
@@ -85,7 +85,7 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "Berlin: the new Berliner Gaststaettengesetz (in force 8 Jan 2027) abolishes the Sperrzeit entirely - food businesses have NO mandatory closing time; noise-immission law still applies. The most permissive late-hours market in the matrix; check equivalent Landesrecht for other cities",
+          "note": "Berlin: Sperrzeit abolished by the new Berliner Gaststaettengesetz (in force 8 Jan 2027). Food businesses have NO mandatory closing time; noise-immission law still applies. Most permissive late-hours market in the matrix.",
           "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
@@ -116,7 +116,7 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "Amsterdam Horecabeleid 2025 (new locations immediately; existing via omgevingsplan by 2029): fastfood category closes 01:00 weekday, 02:00 weekend; regular horeca same; zware horeca (nightclubs) 04:00/05:00; a maatwerkontheffing (custom exemption, business plan + safety plan required) can extend hours; 5 annual event exemptions for fastfood",
+          "note": "Amsterdam Horecabeleid 2025: fastfood category closes 01:00 weekday / 02:00 weekend; a maatwerkontheffing (custom exemption) requires a business plan and safety plan; 5 annual event exemptions.",
           "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
@@ -148,7 +148,7 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "Paris: food-only service is not subject to the alcohol licensing regime (debit de boissons restricts alcohol, not food); late food service is generally unrestricted nationally but mayors hold police powers over hours and can restrict takeaway alcohol 20:00-08:00; municipal noise rules apply",
+          "note": "Food-only service is not subject to alcohol licensing; late food service is generally unrestricted; mayors hold police powers over hours and takeaway alcohol 20:00-08:00; municipal noise rules apply.",
           "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {
@@ -179,7 +179,7 @@
           "source": "primary/professional sources accessed 2026-12-24"
         },
         "late_hours": {
-          "note": "regional/municipal closing regimes; late food is common in Barcelona and Madrid (kiosks trade to 03:00-05:00 in nightlife districts); research per autonomous community and council",
+          "note": "Regional/municipal closing; late kiosks common to 03:00-05:00 in nightlife districts. Research per autonomous community and council.",
           "source": "verified 2026-12-26 from statutory and municipal sources; see docs/37"
         },
         "franchise": {

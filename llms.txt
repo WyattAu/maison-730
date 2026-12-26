@@ -42,6 +42,7 @@
 - [36: Claims Registry](docs/36-claims-registry.md)
 - [37: Research Dossier (December 2026 sweep)](docs/37-research-dossier.md)
 - [38: Workflow, Awareness and Marketing Budget](docs/38-workflow-and-marketing.md)
+- [39: Full Execution Roadmap](docs/39-roadmap.md)
 
 ## Key files
 

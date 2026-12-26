@@ -48,3 +48,34 @@ Active, SIC 68209 (letting of own or leased real estate), one average employee, 
 | ES | Regional/municipal; late kiosks common in nightlife districts | V-40 |
 
 Read: Berlin and Paris are the permissive late-food markets; Dublin and Amsterdam constrain hours by category and per-night permission. The scaling order follows the licence: Berlin first, Paris second, Dublin via franchise only.
+
+## Licensing precedent near 730 GWR (Dec 2026)
+
+The GCC committee papers show a clear pattern for late-hours catering near our location:
+
+| Year | Address | Hours sought | Outcome |
+|---|---|---|---|
+| 2009 | 526 GWR (200m away) | 03:00 Thu-Sun | Granted |
+| 2013 | 665 GWR (Persia, 60m) | 03:00 Mon-Sun | Granted |
+| 2018 | 727 GWR (100m away) | 03:00 Sun-Thu, 03:30 Fri-Sat | Granted with conditions |
+
+The 03:00 grant is well-precedented on this stretch of GWR. Hillhead Community Council objects repeatedly, but the committee grants anyway when the applicant has a clean record and a managed queue.
+
+## Glasgow hotel market (2026)
+
+82% occupancy (Jan-Sep), ADR £107 (vs Edinburgh £177). Glasgow has the largest RevPAR increase forecast for 2026 (~6%). Hotel demand in the West End is growing as UofG expands (Keystone 2028, Church Street beds 2028/29).
+
+## Hot chocolate search volume
+
+~201,000 UK monthly searches. Seasonal peak October-February. 2025 December was the highest since 2020. The trend is stable, not declining.
+
+## EU late-hours licensing comparison
+
+| Market | Late food trading | Per-night cost | Source |
+|---|---|---|---|
+| GB/Glasgow | 03:00 cap, grant-based, 3-year | £233 application | V-7, docs/15 |
+| IE/Dublin | SEO per night to 02:30 | EUR 205/night | V-40 |
+| DE/Berlin | No closing restriction from 8 Jan 2027 | None | V-40 |
+| NL/Amsterdam | Fastfood 01:00/02:00; exemption possible | Permit fee | V-40 |
+| FR/Paris | Food-only unrestricted | None | V-40 |
+| ES | Regional/municipal | Varies | V-40 |
