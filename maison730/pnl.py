@@ -84,6 +84,7 @@ class Scenario:
     under_21: bool = False
     weeks: int = UK.trading_weeks
     capex: float = UK.capex
+    marketing: float = 0.0              # annual marketing spend (docs/38)
 
     def weekly_hours(self) -> float:
         if self.roles:
@@ -162,7 +163,7 @@ def compute(s: Scenario, u: UK2026 = UK) -> PnLResult:
 
     fixed = s.fixed_overheads * (1 + s.contingency_pct)
     card_fees = eff_revenue * s.card_fee_pct
-    overheads = fixed + card_fees
+    overheads = fixed + card_fees + s.marketing
 
     vat_cost = net_vat_cost(eff_revenue, cogs_amount, fixed, s.vat, u)
 

@@ -39,7 +39,8 @@ def _build(raw: dict) -> Scenario:
     kw["roster"] = tuple(Daypart(**d) for d in kw["roster"])
     kw["roles"] = tuple(Role(**r) for r in kw["roles"]) if kw["roles"] else None
     vat = dict(kw["vat"])
-    vat["strategy"] = VatStrategy(vat["strategy"]["value"])
+    strat = vat["strategy"]
+    vat["strategy"] = VatStrategy(strat["value"] if isinstance(strat, dict) else strat)
     kw["vat"] = VatParams(**vat)
     bonus = kw["bonus"]
     if bonus == dataclasses.asdict(NO_BONUS):

@@ -37,3 +37,4 @@
 | 35-channel-pilots.md          | v1.0           | 2026-12-24 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 36-claims-registry.md         | v1.0           | 2026-12-24 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 37-research-dossier.md        | v1.0           | 2026-12-24 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 38-workflow-and-marketing.md  | v1.0           | 2026-12-26 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
