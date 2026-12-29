@@ -2,14 +2,14 @@
   "data": {
     "counts": {
       "README.md": 15,
-      "docs/01-concept-and-brand.md": 5,
+      "docs/01-concept-and-brand.md": 4,
       "docs/02-market-and-dayparts.md": 18,
-      "docs/03-menu-and-unit-economics.md": 32,
+      "docs/03-menu-and-unit-economics.md": 31,
       "docs/04-financial-model.md": 36,
       "docs/05-operations.md": 15,
-      "docs/06-compliance.md": 6,
+      "docs/06-compliance.md": 5,
       "docs/07-diligence-checklist.md": 2,
-      "docs/08-decision-record.md": 14,
+      "docs/08-decision-record.md": 13,
       "docs/09-uncertainty-and-risk.md": 57,
       "docs/10-competitive-intel.md": 13,
       "docs/11-benchmarks.md": 33,
@@ -25,7 +25,8 @@
       "docs/38-workflow-and-marketing.md": 26,
       "docs/40-brand-brief.md": 3,
       "docs/41-franchise-operations.md": 12,
-      "docs/43-alternative-sites.md": 1
+      "docs/43-alternative-sites.md": 1,
+      "docs/43a-edinburgh-popup.md": 13
     }
   },
   "fmt": "estate.data",

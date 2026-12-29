@@ -86,7 +86,7 @@ def repomap_block() -> str:
     """The README repo map: doc rows from each H1, code rows curated here."""
     rows = []
     for p in sorted(Path("docs").glob("*.md")):
-        if p.name in ("INDEX.md", "dev-licences.md", "12a-macphail-chase.md", "reviews"):  # generated data, not a governed doc
+        if p.name in ("INDEX.md", "dev-licences.md", "12a-macphail-chase.md", "43a-edinburgh-popup.md", "43b-ready-to-send-emails.md", "reviews"):  # generated data, not a governed doc
             continue
         title = next((l[2:].strip() for l in p.read_text().splitlines() if l.startswith("# ")), p.stem)
         rows.append([f"`{p.as_posix()}`", title])
@@ -107,7 +107,7 @@ def manifest_block() -> str:
     """The docs index, generated from each doc's own control line (docs/24 #92)."""
     rows = []
     for p in sorted(Path("docs").glob("*.md")):
-        if p.name in ("INDEX.md", "dev-licences.md", "12a-macphail-chase.md", "reviews"):  # generated data, not a governed doc
+        if p.name in ("INDEX.md", "dev-licences.md", "12a-macphail-chase.md", "43a-edinburgh-popup.md", "43b-ready-to-send-emails.md", "reviews"):  # generated data, not a governed doc
             continue
         m = DOC_CONTROL.search(p.read_text())
         if not m:
@@ -130,7 +130,7 @@ def llms_block() -> str:
         "",
     ]
     for p in sorted(Path("docs").glob("*.md")):
-        if p.name in ("INDEX.md", "dev-licences.md", "12a-macphail-chase.md", "reviews"):  # generated data, not a governed doc
+        if p.name in ("INDEX.md", "dev-licences.md", "12a-macphail-chase.md", "43a-edinburgh-popup.md", "43b-ready-to-send-emails.md", "reviews"):  # generated data, not a governed doc
             continue
         title = next((l[2:].strip() for l in p.read_text().splitlines() if l.startswith("# ")), p.stem)
         lines.append(f"- [{title}]({p.as_posix()})")

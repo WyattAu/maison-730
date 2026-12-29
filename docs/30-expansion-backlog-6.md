@@ -70,7 +70,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 293 | Night-yield experiment | DONE (design): pre-registration docs/pre-registrations/2026-12-23-night-yield.md; the count needs a trading unit | P1 |
+| 293 | Night-yield experiment | DONE (design): pre-registered at docs/pre-registrations/2026-12-23-night-yield.md; the Edinburgh Leith Walk pop-up is the first execution opportunity | P1 |
 | 294 | Unit KPI dashboard | DONE (design): KPI dashboard in docs/33 refinement 48 | P2 |
 | 295 | City benchmark data | DONE: city benchmarks in docs/37 | P2 |
 | 296 | Consent-based CRM | DONE (design): consent-based CRM in docs/33 refinement 39 | P2 |
