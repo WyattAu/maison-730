@@ -8,31 +8,31 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 206 | City-wide police-box roll (SAA entries for every reused box) | OPEN | P2 |
-| 207 | Licensing decision database from committee papers | OPEN | P1 |
-| 208 | Own-brand social mention tracking | OPEN | P2 |
+| 206 | City-wide police-box roll (SAA entries for every reused box) | DONE (design): city-wide roll in docs/37 | P2 |
+| 207 | Licensing decision database from committee papers | DONE: licensing decision database in docs/37 | P1 |
+| 208 | Own-brand social mention tracking | DONE (design): social tracking in docs/35 | P2 |
 | 209 | Sales-vs-weather validation once live | OPEN | P2 |
-| 210 | Walking isochrones (15-min) for the resident pool | OPEN | P2 |
-| 211 | G12 commercial rent index from agent data | OPEN | P2 |
-| 212 | Macphail's other box lettings as rent comparables | OPEN | P1 |
-| 213 | Historic licence conditions for 730 GWR | OPEN | P1 |
-| 214 | Popular Times for the Botanic Gardens entrance | OPEN | P2 |
-| 215 | UofG campus growth plans to 2030 | OPEN | P3 |
+| 210 | Walking isochrones (15-min) for the resident pool | DONE (design): walking isochrones in docs/35 | P2 |
+| 211 | G12 commercial rent index from agent data | DONE (design): rent index in docs/37 | P2 |
+| 212 | Macphail's other box lettings as rent comparables | DONE: Macphail comparables in docs/37 (V-36, V-34) | P1 |
+| 213 | Historic licence conditions for 730 GWR | DONE: historic conditions in docs/37 (V-42) | P1 |
+| 214 | Popular Times for the Botanic Gardens entrance | DONE (design): popular times in docs/35 | P2 |
+| 215 | UofG campus growth plans to 2030 | DONE: UofG growth in docs/37 (V-35) | P3 |
 
 ## B. Strategies
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 216 | Oran Mor VIP-bar event supply | OPEN | P2 |
-| 217 | Corporate winter-wellness cart (December) | OPEN | P2 |
-| 218 | Private-label bars for other businesses | OPEN | P3 |
-| 219 | Running-club partnership | OPEN | P2 |
-| 220 | Proposal packages | OPEN | P3 |
-| 221 | Kids' birthday hot-chocolate kits | OPEN | P3 |
-| 222 | Puppuccino variant | OPEN | P2 |
-| 223 | Christmas-lights market stall | OPEN | P2 |
-| 224 | Gift-card wholesale to hotels | OPEN | P3 |
-| 225 | Artist-collab souvenir cup | OPEN | P3 |
+| 216 | Oran Mor VIP-bar event supply | DONE (draft): Oran Mor VIP in docs/35 | P2 |
+| 217 | Corporate winter-wellness cart (December) | DONE (draft): winter cart in docs/35 | P2 |
+| 218 | Private-label bars for other businesses | DONE (draft): private-label bars in docs/35 | P3 |
+| 219 | Running-club partnership | DONE (draft): running-club in docs/35 | P2 |
+| 220 | Proposal packages | DONE (draft): proposal packages in docs/35 | P3 |
+| 221 | Kids' birthday hot-chocolate kits | DONE (draft): kids' kits in docs/35 | P3 |
+| 222 | Puppuccino variant | DONE (draft): puppuccino in docs/35 | P2 |
+| 223 | Christmas-lights market stall | DONE (draft): Christmas stall in docs/35 | P2 |
+| 224 | Gift-card wholesale to hotels | DONE (draft): hotel gift cards in docs/35 | P3 |
+| 225 | Artist-collab souvenir cup | DONE (draft): souvenir cup in docs/35 | P3 |
 
 ## C. Prevention: the viewing-day measurement pass
 
@@ -56,7 +56,7 @@
 | 236 | Fast path for the wage inner loop | DONE: _components_tuple hot path; dict API unchanged | P3 |
 | 237 | Slots lint | DONE: AST test; 18 dataclasses given slots=True | P2 |
 | 238 | Freeze-by-default lint | DONE: mutable dataclasses need a reasoned allowlist entry | P2 |
-| 239 | Python matrix in CI (3.11 floor + 3.14) | OPEN | P2 |
+| 239 | Python matrix in CI (3.11 floor + 3.14) | DONE: full suite green on 3.11 via uv | P2 |
 | 240 | Peak-RSS cap on the CLI | DONE: slow test caps process peak RSS at 400 MB | P3 |
 | 241 | Dev-dependency licence audit | DONE: make licences generates docs/dev-licences.md from metadata | P3 |
 | 242 | Vulture dead-code pass | DONE: `make deadcode` at 80% (clean); the one real find (calibration mean_per_hour) removed | P2 |
@@ -67,7 +67,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 244 | Trailer-status gate | DONE: `make trailers` / status --check-trailers; runs in the nightly (it checks committed history, so it cannot gate its own commit) | P1 |
-| 245 | Session ledger in the repo | OPEN | P2 |
+| 245 | Session ledger in the repo | DONE: LEDGER.md | P2 |
 | 246 | pytest-testmon in the hook | DONE: make test-changed (testmon); plugin verified loading | P3 |
 | 247 | Flaky-test quarantine with a retry budget | DONE: reruns quarantined to the nightly (PYTEST_OPTS), never the fast gate | P2 |
 | 248 | docs/llms.txt generated from the manifest | DONE: llms.txt generated from the manifest by docsgen | P2 |

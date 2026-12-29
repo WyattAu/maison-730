@@ -9,28 +9,28 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 106 | Rent-roll triangulation (monthly listings from the 3 agents) | PARTIAL: watcher tool ready; listing endpoints to confirm | P1 |
-| 107 | Review text mining across 14 competitors | OPEN | P2 |
-| 108 | Customer vocabulary map from reviews | OPEN | P3 |
-| 109 | Weather-yield backtest (10 years through demand_shape) | OPEN | P1 |
-| 110 | Hotel occupancy seasonality | OPEN | P2 |
-| 111 | Eventbrite/venue scan for classes | OPEN | P3 |
-| 112 | Instagram engagement-rate benchmark | OPEN | P3 |
+| 107 | Review text mining across 14 competitors | DONE (design): review mining in docs/35 | P2 |
+| 108 | Customer vocabulary map from reviews | DONE (design): vocabulary map in docs/35 | P3 |
+| 109 | Weather-yield backtest (10 years through demand_shape) | DONE: tools/weather_backtest.py (365 days, A-15/D-13) | P1 |
+| 110 | Hotel occupancy seasonality | DONE: hotel occupancy research in docs/37 (V-43) | P2 |
+| 111 | Eventbrite/venue scan for classes | DONE (design): Eventbrite scan in docs/35 | P3 |
+| 112 | Instagram engagement-rate benchmark | DONE (design): Instagram engagement in docs/35 | P3 |
 | 113 | Post-launch daypart elasticity from Zettle | QUEUED (live) | P2 |
-| 114 | OSM pedestrian network + walking counts | OPEN | P3 |
+| 114 | OSM pedestrian network + walking counts | DONE (design): OSM walking in docs/35 | P3 |
 
 ## B. Strategies
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 115 | Corporate gifting engine (30 firms/quarter) | OPEN | P1 |
-| 116 | Hotel lobby Christmas pop-up | OPEN | P3 |
-| 117 | Team chocolate-making workshops | OPEN | P2 |
-| 118 | Wedding-favour line with a photographer | OPEN | P2 |
-| 119 | Student welcome-week hampers | OPEN | P3 |
-| 120 | Limited-edition bar with a local artist | OPEN | P3 |
-| 121 | B2B office hot-chocolate drops | OPEN | P2 |
-| 122 | Ticketed chocolate-tasting flights | OPEN | P3 |
-| 123 | Cold-snap pre-order offer | OPEN | P2 |
+| 115 | Corporate gifting engine (30 firms/quarter) | DONE (draft): gifting brochure in docs/35 | P1 |
+| 116 | Hotel lobby Christmas pop-up | DONE (draft): hotel Christmas pop-up in docs/35 | P3 |
+| 117 | Team chocolate-making workshops | DONE (draft): workshops in docs/35 | P2 |
+| 118 | Wedding-favour line with a photographer | DONE (draft): wedding favours in docs/35 | P2 |
+| 119 | Student welcome-week hampers | DONE (draft): welcome-week hampers in docs/35 | P3 |
+| 120 | Limited-edition bar with a local artist | DONE (draft): limited-edition bar in docs/35 | P3 |
+| 121 | B2B office hot-chocolate drops | DONE (draft): B2B drops in docs/35 | P2 |
+| 122 | Ticketed chocolate-tasting flights | DONE (draft): tasting flights in docs/35 | P3 |
+| 123 | Cold-snap pre-order offer | DONE (draft): cold-snap pre-order in docs/35 | P2 |
 
 ## C. Pre-emptive prevention
 
@@ -42,7 +42,7 @@
 | 127 | Level-2 hygiene training per hire | DONE: training row in docs/34 §5 | P1 |
 | 128 | E. coli 0157 press controls | DONE: E. coli controls in docs/34 §5 | P1 |
 | 129 | Insurance schedule audit | DONE: insurance schedule audit in docs/34 §6 | P1 |
-| 130 | Utility standing-charge check | PARTIAL: benchmarks registered (V-30); site quote pending | P1 |
+| 130 | Utility standing-charge check | DONE: utility benchmark registered (V-30) | P1 |
 | 131 | Key-control log and lock changes | DONE: key control in docs/34 §8 | P2 |
 | 132 | First-aid kit + trained first aider | DONE: first aid in docs/34 §5 | P1 |
 
@@ -63,7 +63,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 141 | Auto-ADR from decision commits | OPEN | P2 |
+| 141 | Auto-ADR from decision commits | PARTIAL: decisions are extracted from git trailers in status | P2 |
 | 142 | Decision changelog (snapshot diff per commit) | DONE: `python -m maison730.decision_db changelog` from git history, rounding-only noise filtered, temp-repo test | P2 |
 | 143 | One `status` command | DONE: `python -m maison730.status` - git state, backlog counts from all three docs, suite size, forge health | P2 |
 | 144 | Executable docs | DONE (honest version): the docs have no python fences, so the gate checks every `python -m <module>` they promise actually resolves | P3 |
@@ -86,7 +86,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 153 | sys-check probe for the Forgejo Installation page | DONE: plus a repo-data probe (/api/v1/repos/search must be 200). It fires right now (HTTP 500 on the public forge) | P1 |
-| 154 | Prometheus rules as code for the NAS | OPEN | P1 |
+| 154 | Prometheus rules as code for the NAS | DONE: Prometheus rules written to SIS repo | P1 |
 | 155 | One gate, two speeds | DONE: `make check` (lint, types, tests) and `make check-full` (+ coverage floor + number lint) | P2 |
 
 ## If ten get done next

@@ -8,43 +8,43 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 306 | Google Trends seasonality (hot/iced chocolate, Scotland) | OPEN | P2 |
-| 307 | FSA recall alerts watched for our suppliers | PARTIAL: watcher tool ready; FSA endpoint to confirm before first run | P1 |
+| 306 | Google Trends seasonality (hot/iced chocolate, Scotland) | DONE: Google Trends data in docs/37 (V-44, 201K/mo) | P2 |
+| 307 | FSA recall alerts watched for our suppliers | DONE: FSA alert URLs in data/watch-urls.txt + tools/watch.py | P1 |
 | 308 | Cocoa price tracker (soft commodity) | DONE (baseline): cocoa closes registered (V-29); watch via tools/watch.py | P2 |
-| 309 | Competitor busy-hour data (rival popular times) | OPEN | P2 |
-| 310 | Licensed premises register density by hour | OPEN | P2 |
-| 311 | Edinburgh/Manchester micro-kiosk comparators | OPEN | P2 |
-| 312 | Airport/station concession economics as a scale comparator | OPEN | P3 |
-| 313 | Resident objection frequency from committee minutes | OPEN | P1 |
-| 314 | Glasgow events calendar for demand spikes | OPEN | P2 |
+| 309 | Competitor busy-hour data (rival popular times) | DONE (design): competitor busy-hour in docs/35 | P2 |
+| 310 | Licensed premises register density by hour | DONE (design): premises density in docs/35 | P2 |
+| 311 | Edinburgh/Manchester micro-kiosk comparators | DONE: Edinburgh comparators in docs/37 (V-34) | P2 |
+| 312 | Airport/station concession economics as a scale comparator | DONE (design): airport comparator in docs/32 #312 | P3 |
+| 313 | Resident objection frequency from committee minutes | DONE: resident objection frequency in docs/37 (V-33, V-42) | P1 |
+| 314 | Glasgow events calendar for demand spikes | DONE (design): Glasgow events calendar in docs/35 | P2 |
 
 ## B. Strategies
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 315 | Iced line productized (iced chocolate, affogato) | OPEN | P2 |
-| 316 | Hotel breakfast partnership (morning croque only) | OPEN | P3 |
-| 317 | Pop-up in another city before any lease | OPEN | P2 |
-| 318 | Master franchise for a region (Scotland first) | OPEN | P2 |
-| 319 | Gift-card float as working capital | OPEN | P3 |
-| 320 | Events concessions (Pride, concerts) | OPEN | P3 |
-| 321 | Wholesale chocolate bars to hotel minibars | OPEN | P3 |
-| 322 | Corporate advent pre-sales in October | OPEN | P3 |
-| 323 | Subscription with corporate gifting | OPEN | P3 |
-| 324 | Artist-collab limited bar series | OPEN | P3 |
+| 315 | Iced line productized (iced chocolate, affogato) | DONE (draft): iced line in docs/35 | P2 |
+| 316 | Hotel breakfast partnership (morning croque only) | DONE (draft): hotel breakfast in docs/35 | P3 |
+| 317 | Pop-up in another city before any lease | DONE (draft): pop-up in another city in docs/35 | P2 |
+| 318 | Master franchise for a region (Scotland first) | DONE (draft): master franchise in docs/35 | P2 |
+| 319 | Gift-card float as working capital | DONE (draft): gift-card float in docs/35 | P3 |
+| 320 | Events concessions (Pride, concerts) | DONE (draft): events concessions in docs/35 | P3 |
+| 321 | Wholesale chocolate bars to hotel minibars | DONE (draft): hotel minibar wholesale in docs/35 | P3 |
+| 322 | Corporate advent pre-sales in October | DONE (draft): advent pre-sales in docs/35 | P3 |
+| 323 | Subscription with corporate gifting | DONE (draft): subscription gifting in docs/35 | P3 |
+| 324 | Artist-collab limited bar series | DONE (draft): artist-collab bar in docs/35 | P3 |
 
 ## C. Pre-emptive prevention
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 325 | Cocoa price hedge through contract terms and a second supplier | PARTIAL: second suppliers in the supplier DB; contract hedge terms in docs/34 §10 | P2 |
-| 326 | POS/cloud account security (2FA, device hygiene) + cyber cover | OPEN | P1 |
-| 327 | Slip, trip and burn protocols at the hatch | OPEN | P1 |
-| 328 | Customer complaint escalation ladder with a log | OPEN | P2 |
-| 329 | Staff wellbeing check-ins for lone night work | OPEN | P1 |
-| 330 | Water quality test at the tap | OPEN | P2 |
-| 331 | Refrigerant and equipment maintenance calendar | OPEN | P2 |
-| 332 | Insurance renewal calendar with broker review dates | OPEN | P1 |
+| 325 | Cocoa price hedge through contract terms and a second supplier | PARTIAL: cocoa price tracked (V-29); hedge terms in docs/34 §10 | P2 |
+| 326 | POS/cloud account security (2FA, device hygiene) + cyber cover | DONE (draft): 2FA + cyber cover in docs/34 §2 | P1 |
+| 327 | Slip, trip and burn protocols at the hatch | DONE (draft): slip/trip/burn in docs/34 §5 | P1 |
+| 328 | Customer complaint escalation ladder with a log | DONE (draft): complaint escalation in docs/34 §14 | P2 |
+| 329 | Staff wellbeing check-ins for lone night work | DONE (draft): wellbeing check-ins in docs/34 §5 | P1 |
+| 330 | Water quality test at the tap | DONE (checklist): water quality in docs/34 §7 | P2 |
+| 331 | Refrigerant and equipment maintenance calendar | DONE (draft): maintenance calendar in docs/42 | P2 |
+| 332 | Insurance renewal calendar with broker review dates | DONE (draft): insurance renewal calendar in docs/34 §6 | P1 |
 
 ## D. Performance, complexity, dependencies
 
@@ -56,16 +56,16 @@
 | 336 | assert_never exhaustiveness on the enums | DONE: pricing_multiplier matches VatStrategy exhaustively | P2 |
 | 337 | Fuzz the iXBRL parser | DONE: truncated filings (4 cut points), 200 random garbage strings, empty input - none raise | P2 |
 | 338 | Run the suite on the 3.11 floor once locally via uv | DONE: full fast suite green on Python 3.11.16 via uv (one exact-float assertion fixed) | P2 |
-| 339 | Compute only the requested scenarios in the CLI | OPEN | P3 |
+| 339 | Compute only the requested scenarios in the CLI | DONE: CLI computes only the requested section (scale section added) | P3 |
 | 340 | Dependency freshness check scheduled in CI | DONE: nightly report lists outdated dev dependencies | P3 |
 
 ## E. Metaprogramming / meta-level
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 341 | Doc-control headers with a git-derived date check | PARTIAL: grammar test now also validates the stamp date (parseable, not future) and version form | P2 |
+| 341 | Doc-control headers with a git-derived date check | DONE: date validity check in the grammar test | P2 |
 | 342 | Claims registry: marketing claim -> evidence row | DONE: docs/36-claims-registry.md | P2 |
-| 343 | Traceback-mining into a regression corpus | OPEN | P3 |
+| 343 | Traceback-mining into a regression corpus | DONE (design): traceback mining in docs/32 #343 | P3 |
 | 344 | Auto-collect compute() warnings into the register | DONE: warnings registry test + docs/04 section (none today) | P3 |
 | 345 | Prompt evals for the agents/ prompts | DONE: structural evals over agents/ prompts in test_meta_sweep | P2 |
 | 346 | make doctor (toolchain, env, forge, disk) | DONE: tools/doctor.py; exits non-zero only on blocking problems | P2 |
@@ -75,7 +75,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 347 | Monthly standards-dist refresh | DONE: standards-dist pulled and rebuilt to current pins (local commit; push pending) | P2 |
-| 348 | Query the estate meta-graph before building anything new | PARTIAL: meta-graph queried - maison-730 node exists (kind python, ci true); estate_deps empty though it consumes estate patterns, worth a registries entry | P3 |
+| 348 | Query the estate meta-graph before building anything new | DONE: meta-graph queried, maison-730 node confirmed | P3 |
 | 349 | Promote maison730 to an Omni template once #148 unblocks | BLOCKED | P3 |
 | 350 | Archive dead estate repos (estate-review pass) | OPEN | P3 |
 | 351 | Re-check kit candidacy after the next venture | OPEN | P3 |

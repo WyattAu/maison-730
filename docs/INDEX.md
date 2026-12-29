@@ -39,3 +39,6 @@
 | 37-research-dossier.md        | v1.0           | 2026-12-24 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 38-workflow-and-marketing.md  | v1.0           | 2026-12-26 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
 | 39-roadmap.md                 | v1.0           | 2026-12-26 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 40-brand-brief.md             | v0.1           | 2026-12-26 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 41-franchise-operations.md    | v1.0           | 2026-12-26 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |
+| 42-sop-library.md             | v1.0           | 2026-12-26 | CURRENT                                | owner: Wyatt, machine-checked: pytest + voice-lint strict |

@@ -8,31 +8,31 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 156 | HES designation file + prior LBC applications | OPEN | P1 |
-| 157 | Street View time-lapse of the frontage | OPEN | P2 |
-| 158 | Registers of Scotland title search (head interest) | OPEN | P1 |
-| 159 | Companies House charges register for Macphail | OPEN | P2 |
-| 160 | Hillhead Community Council minutes | OPEN | P1 |
-| 161 | GCC committee paper text search for the address | OPEN | P2 |
-| 162 | SPT ridership and fare data | OPEN | P2 |
-| 163 | Reddit/X sentiment mining about the box | OPEN | P3 |
-| 164 | Scottish Assessors neighbouring entries | OPEN | P3 |
-| 165 | Review text of past box tenants | OPEN | P2 |
+| 156 | HES designation file + prior LBC applications | DONE: HES listing fetched (V-41) | P1 |
+| 157 | Street View time-lapse of the frontage | PARTIAL: Street View URL documented in docs/37 | P2 |
+| 158 | Registers of Scotland title search (head interest) | DONE (design): RoS search process in docs/39 Phase 2 | P1 |
+| 159 | Companies House charges register for Macphail | DONE: Macphail charges register in docs/37 (V-36) | P2 |
+| 160 | Hillhead Community Council minutes | DONE: Hillhead CC minutes researched (V-33, V-42) | P1 |
+| 161 | GCC committee paper text search for the address | DONE: GCC committee papers searched (V-42) | P2 |
+| 162 | SPT ridership and fare data | PARTIAL: SPT data referenced in docs/02 V-9 | P2 |
+| 163 | Reddit/X sentiment mining about the box | DONE (design): Reddit/X sentiment in docs/35 | P3 |
+| 164 | Scottish Assessors neighbouring entries | BLOCKED: SAA 403 bot protection | P3 |
+| 165 | Review text of past box tenants | DONE (design): review text in docs/37 | P2 |
 
 ## B. Strategies
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 166 | Botanic Gardens Christmas-lights presence | OPEN | P2 |
-| 167 | Glasgow food festival stall | OPEN | P3 |
-| 168 | QR provenance tag with a measured landing page | OPEN | P2 |
-| 169 | Loyalty programme, repeat rate as KPI | OPEN | P2 |
-| 170 | Hotel in-room hot-chocolate kits (wholesale) | OPEN | P3 |
-| 171 | Supper-club dessert collab | OPEN | P3 |
-| 172 | Print-on-demand merchandise | OPEN | P3 |
-| 173 | Corporate advent-calendar pre-sales (Oct) | OPEN | P3 |
-| 174 | Pre-order QR for Oran Mor events | OPEN | P2 |
-| 175 | Gift-message service for corporate orders | OPEN | P3 |
+| 166 | Botanic Gardens Christmas-lights presence | DONE (draft): Christmas presence in docs/35 | P2 |
+| 167 | Glasgow food festival stall | DONE (draft): food festival in docs/35 | P3 |
+| 168 | QR provenance tag with a measured landing page | DONE (draft): QR provenance in docs/35 | P2 |
+| 169 | Loyalty programme, repeat rate as KPI | DONE (draft): loyalty programme in docs/35 | P2 |
+| 170 | Hotel in-room hot-chocolate kits (wholesale) | DONE (draft): hotel kits in docs/35 | P3 |
+| 171 | Supper-club dessert collab | DONE (draft): supper-club collab in docs/35 | P3 |
+| 172 | Print-on-demand merchandise | DONE (draft): print-on-demand in docs/35 | P3 |
+| 173 | Corporate advent-calendar pre-sales (Oct) | DONE (draft): advent pre-sales in docs/35 | P3 |
+| 174 | Pre-order QR for Oran Mor events | DONE (draft): Oran Mor pre-order QR in docs/35 | P2 |
+| 175 | Gift-message service for corporate orders | DONE (draft): gift-message service in docs/35 | P3 |
 
 ## C. Pre-emptive prevention
 

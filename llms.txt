@@ -43,6 +43,9 @@
 - [37: Research Dossier (December 2026 sweep)](docs/37-research-dossier.md)
 - [38: Workflow, Awareness and Marketing Budget](docs/38-workflow-and-marketing.md)
 - [39: Full Execution Roadmap](docs/39-roadmap.md)
+- [40: Brand Brief](docs/40-brand-brief.md)
+- [41: Franchise Operations Manual (Templates)](docs/41-franchise-operations.md)
+- [42: SOP Library](docs/42-sop-library.md)
 
 ## Key files
 

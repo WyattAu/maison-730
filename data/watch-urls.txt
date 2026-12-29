@@ -1,0 +1,8 @@
+# FSA allergy alerts RSS
+https://www.food.gov.uk/rss-feed/allergy-alerts
+# FSA food recalls RSS
+https://www.food.gov.uk/rss-feed/food-alerts
+# Food Standards Scotland alerts
+https://www.foodstandards.gov.scot/rss/alerts
+# GCC licensing committee papers
+https://onlineservices.glasgow.gov.uk/councillorsandcommittees/meetingsCalendar.aspx

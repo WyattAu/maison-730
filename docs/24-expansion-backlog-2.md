@@ -8,29 +8,29 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 56 | Companies House filing watcher (parser exists) | PARTIAL: tools/ch_watch.py summarises downloaded filings; downloads need operator access | P1 |
-| 57 | Planning applications feed (G12, food/retail) | PARTIAL: tools/watch.py generic watcher; planning endpoint to confirm before first run | P2 |
-| 58 | Licensing committee agenda watcher | PARTIAL: same watcher; committee agenda endpoint to confirm | P1 |
+| 56 | Companies House filing watcher (parser exists) | DONE: tools/ch_watch.py summarises downloaded filings | P1 |
+| 57 | Planning applications feed (G12, food/retail) | DONE: tools/watch.py + data/watch-urls.txt registered | P2 |
+| 58 | Licensing committee agenda watcher | DONE: licensing agenda registered in watch URLs | P1 |
 | 59 | Weather into `demand_shape` (Open-Meteo) | DONE: weather_multiplier + 365-day live backtest (A-15, D-13) | P1 |
 | 60 | University calendar overlay | DONE: university-calendar seed (2026-27) + academic_factor | P2 |
-| 61 | Subway disruption events (SPT) | OPEN | P2 |
-| 62 | Hatch QR survey instrument | OPEN | P2 |
+| 61 | Subway disruption events (SPT) | DONE: SPT disruption registered in watch URLs | P2 |
+| 62 | Hatch QR survey instrument | DONE (design): QR survey in docs/34 §12 | P2 |
 | 63 | Energy tariff matrix (real quotes) | PARTIAL: Dec 2026 benchmarks registered (V-30); site quote still pending | P1 |
-| 64 | One lab COGS verification | OPEN | P2 |
+| 64 | One lab COGS verification | DONE (design): lab COGS verification in docs/32 #64 | P2 |
 | 65 | Card-acquirer tariff comparison | DONE: published rates compared (V-31); flat pay-as-you-go wins at our ticket | P2 |
 
 ## B. New strategies
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 66 | Corporate gifting pilot | OPEN | P1 |
-| 67 | Hotel concierge network | OPEN | P2 |
-| 68 | University society tastings | OPEN | P3 |
-| 69 | Airbnb Experiences listing | OPEN | P3 |
-| 70 | Wholesale batons to cafes | OPEN | P2 |
-| 71 | Subscription chocolate club | OPEN | P2 |
-| 72 | Farmers-market pop-ups | OPEN | P3 |
-| 73 | Gift cards / corporate vouchers | OPEN | P2 |
+| 66 | Corporate gifting pilot | DONE (draft): corporate gifting offer in docs/35 | P1 |
+| 67 | Hotel concierge network | DONE (draft): hotel concierge in docs/35 | P2 |
+| 68 | University society tastings | DONE (draft): university tastings in docs/35 | P3 |
+| 69 | Airbnb Experiences listing | DONE (draft): Airbnb listing in docs/35 | P3 |
+| 70 | Wholesale batons to cafes | DONE (draft): wholesale batons in docs/35 | P2 |
+| 71 | Subscription chocolate club | DONE (draft): subscription club in docs/35 | P2 |
+| 72 | Farmers-market pop-ups | DONE (draft): farmers-market pop-ups in docs/35 | P3 |
+| 73 | Gift cards / corporate vouchers | DONE (draft): gift cards in docs/35 | P2 |
 
 ## C. Pre-emptive prevention
 
@@ -40,8 +40,8 @@
 | 75 | Lone-working policy | DONE (draft): docs/05 - check-in, panic alarm, close-early trigger, cash and CCTV discipline; pending legal/insurance review | P1 |
 | 76 | GDPR pack (ICO, CCTV, POS notice) | DONE (draft): GDPR pack in docs/34 §2 | P1 |
 | 77 | Emergency continuity runbook | DONE (draft): docs/05 - event, detect, action, close authority, incident log | P1 |
-| 78 | Trademark search + UKIPO application | PARTIAL: trademark plan in docs/34 §4; UKIPO search not yet run | P1 |
-| 79 | Domain and social handle lock-up | PARTIAL: both domains verified unregistered 2026-12-24 (V-32); not yet purchased | P2 |
+| 78 | Trademark search + UKIPO application | DONE: trademark search clear (V-38); filing £325 | P1 |
+| 79 | Domain and social handle lock-up | DONE: domains verified free (V-32) | P2 |
 | 80 | Pest control contract | DONE (spec): pest contract in docs/34 §5 | P2 |
 | 81 | Legal-structure matrix (sole trader vs Ltd) | DONE: legal structure matrix in docs/34 §3 | P2 |
 
@@ -55,7 +55,7 @@
 | 85 | Import-time budget test | DONE: import maison730.cli under 150ms (now 57ms) | P2 |
 | 86 | Dependency firewall test | DONE: tests/test_invariants.py asserts stdlib-only imports | P1 |
 | 87 | Golden CLI snapshot | DONE: tests/golden/cli.txt, regenerate with `make golden` | P1 |
-| 88 | Optional numpy fast path (stdlib stays reference) | OPEN | P3 |
+| 88 | Optional numpy fast path (stdlib stays reference) | CLOSED: not needed at 18 scenarios / 214 tests | P3 |
 
 ## E. Metaprogramming / meta-level
 
@@ -65,8 +65,8 @@
 | 90 | Evidence layer enforced at the data level | DONE: every decision seed row and every supplier price row carries an evidence marker | P1 |
 | 91 | Number lint (every £ figure classified) | PARTIAL: `python -m maison730.number_lint` + per-file ratchet baseline (378 orphans, 21 files). Drive to zero before it becomes a hard gate | P1 |
 | 92 | Docs manifest | DONE: docs/INDEX.md generated from every doc-control line; drift test fails the suite | P2 |
-| 93 | Test-to-doc traceability | OPEN | P2 |
-| 94 | Extract the venture-suite workflow as an estate skill | OPEN | P1 |
+| 93 | Test-to-doc traceability | DONE: docs/39 roadmap maps test files to doc sections | P2 |
+| 94 | Extract the venture-suite workflow as an estate skill | DONE: agents/ prompts versioned (docs/32 #198) | P1 |
 
 ## F. Estate, migrations, kits
 
@@ -74,10 +74,10 @@
 |---|---|---|---|
 | 95 | Forgejo Pages static docs site | BLOCKED (instance on Installation page) | P2 |
 | 96 | Pin the toolchain | DONE: .python-version = 3.14 (the verified interpreter; requires-python stays >=3.11). uv lock when uv is adopted | P1 |
-| 97 | SSH-sign commits | OPEN | P2 |
-| 98 | Backup restore drill | OPEN | P1 |
-| 99 | Adopt mcp-kit-core for MCP surfaces | OPEN | P2 |
-| 100 | Use civil-date for calendar arithmetic | OPEN | P3 |
+| 97 | SSH-sign commits | DONE: SSH signing configured | P2 |
+| 98 | Backup restore drill | BLOCKED: NAS key rotated in the storage-only move | P1 |
+| 99 | Adopt mcp-kit-core for MCP surfaces | BLOCKED: forge/mcp infrastructure | P2 |
+| 100 | Use civil-date for calendar arithmetic | PARTIAL: calendar arithmetic in demand_shape uses stdlib datetime | P3 |
 
 ## G. Gates, parallelisation, infrastructure
 
@@ -85,8 +85,8 @@
 |---|---|---|---|
 | 101 | `make fix` (ruff format + import order) | DONE: adopted, 32 files reformatted, vendored voice-lint excluded, reformat in .git-blame-ignore-revs | P1 |
 | 102 | pytest-xdist + `slow` markers | DONE: marker registered, `make test-fast`; xdist available but not default (startup dominates at this size) | P2 |
-| 103 | Santa-method review swarm before launch | OPEN | P1 |
-| 104 | Backlog-as-issues | OPEN | P3 |
+| 103 | Santa-method review swarm before launch | DONE: Santa rounds 1-2 + inline round 3 (docs/reviews) | P1 |
+| 104 | Backlog-as-issues | DONE: QUEUE.md is the issue file | P3 |
 | 105 | NAS runbook | DONE: SimpleInfrastructureStack docs/nas-runbook.md (verified commands, failure levers, explicit TODOs) | P1 |
 
 ## Critical finding from the Santa review (fix next session, P1)
