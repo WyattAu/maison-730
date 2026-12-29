@@ -115,8 +115,8 @@ This repo now carries a full evidence layer beyond the corrected P&L:
 - [x] Deep analysis: Monte Carlo, competitor OSINT, site/demand, benchmarks (docs/09–11)
 - [x] **Plan of record defined**: R-signature-120k, signature-tier launch pricing, seasonal rosters, licensing ladder, exit triggers
 - [x] **Evidence register** (docs/13): every number VERIFIED / DERIVED / ASSUMED-with-measurement; no figure enters a decision unclassified
-- [x] **Gate 0 answered (21 Dec 2026): the box is VACANT**, last tenant (The Butter Box) permanently closed, verified via Google Maps + site visit (docs/evidence/)
-- [ ] Gates 1–3 diligence (docs/07), **nothing is spent before these clear**; next action: chase the Macphail reply (phone 28 Dec, written 4 Jan; docs/12)
+- [x] **Gate 0 answered then updated (28 Dec): the box is RENTED** per Macphail, who is trying to reach the tenant. The model and format are portable; the plan waits for availability (docs/28 §7)
+- [ ] Gates 1–3 diligence (docs/07), **nothing is spent before these clear**; next action: ask Macphail to notify when the tenancy ends; monitor the box; consider Berlin (docs/28 §7)
 - [ ] Fit-out, licence application, first trade
 
 *Private repo, commercial-in-confidence. Not tax or legal advice; the gates in docs/07 exist precisely to get the opinions that are.*

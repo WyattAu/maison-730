@@ -1,6 +1,6 @@
 # 28: Business Review (the whole analysis, in one place)
 
-**Verdict: a sound micro-business with a real but modest return. Small capital (£7,200), cheap rent (£7,500 ceiling, ~6% of revenue), 81-83% gross margin on the hero drink, and a plan-of-record EBITDA of £16,721 (RTC 232%, Monte-Carlo P(loss) 11%). The profit is concentrated in the late window, so the late-hours licence is the business: expected EBITDA across grant outcomes is £11,872 and a refusal leaves £1,005. Pursue only through the four gates in docs/07.**
+**Verdict: a sound micro-business with a real but modest return, currently BLOCKED at Gate 0. The box at 730 GWR is rented per Macphail (28 Dec 2026): the landlord is trying to reach the tenant. The plan, the model and the compliance pack are complete and portable. The next action is to ask Macphail for a notification when the tenancy ends, and to ask about his other boxes. Meanwhile the format scales to Berlin (no closing restriction) or Paris (food hours unrestricted) per docs/37.**
 
 *Doc control: v1.0, 2026-12-23, CURRENT, owner: Wyatt, machine-checked: pytest + voice-lint strict*
 
@@ -71,7 +71,24 @@ Rent is cheap, capital is tiny, margins are high, and the downside is bounded: t
 4. **VAT position.** Registered at £120k with prices set for it; below the threshold at £88k with 42.9% labour.
 5. **The box itself.** Electrical capacity, damp and the lease terms are unmeasured, and any of them could cost more than a year's rent.
 
-## 7. Decisions already made, and the next ones
+## 7. Gate 0 status update (28 Dec 2026)
+
+Macphail Property Services confirmed by phone that the box has been rented out and he is trying to reach the tenant. This supersedes the 21 Dec vacancy observation (V-22): the box may have been re-let between the Butter Box closure and our enquiry, or the Butter Box tenancy may not have formally ended.
+
+| What changes | What doesn't |
+|---|---|
+| Gate 0 is now BLOCKED: the box is not available | The model, the recipes, the compliance pack and the supplier relationships are portable |
+| The plan cannot proceed at 730 GWR until the tenancy ends | The late-window format scales to any nightlife-dense city |
+| Macphail is confirmed as the active landlord (positive: he responds) | The 03:00 precedent near 730 GWR is unchanged (V-42) |
+
+| Action | When |
+|---|---|
+| Ask Macphail for a notification when the tenancy ends | This week |
+| Ask about his other boxes (Glasgow has 4 listed Trench boxes) | This week |
+| Monitor the box for trading activity | Monthly |
+| Consider Berlin as the first scaling market (no closing restriction from 8 Jan 2027) | Strategic decision |
+
+## 8. Decisions already made, and the next ones
 
 Made: signature-tier launch pricing (EV +£5,172 over absorbing VAT); apply for 03:00 (EV +£2,082 from the levers); do not cut the baklava price (break-even elasticity −1.86); reject the vegetarian claim at retail cheese prices (−£19,310/yr until wholesale is under £20/kg).
 

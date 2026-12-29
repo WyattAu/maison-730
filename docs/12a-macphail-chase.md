@@ -44,6 +44,16 @@ Kind regards,
 Wyatt
 [phone]
 
+## Result: 28 Dec phone call
+
+Macphail confirmed: **the box is rented out.** He is trying to reach the tenant. He did not name the tenant or give a lease end date.
+
+Actions:
+1. Ask Macphail to notify us when the tenancy ends or a new opportunity arises
+2. Ask if he has other boxes in his portfolio (the answer to scaling)
+3. Monitor the box for activity (walk past, check Google Maps, check social media)
+4. Keep the model and the plan warm: the format, the recipes, the compliance pack and the supplier relationships are portable
+
 ## Escalation rule
 
 If no response by 10 Jan: send again via the enquiry form (licensingenquiries@glasgow.gov.uk is not the right channel for lease enquiries; use the Macphail email directly). If still nothing by 15 Jan, the box stays vacant and the plan pivots to the next site (docs/29 scaling: Berlin first for the late-window format).
