@@ -46,6 +46,7 @@
 - [40: Brand Brief](docs/40-brand-brief.md)
 - [41: Franchise Operations Manual (Templates)](docs/41-franchise-operations.md)
 - [42: SOP Library](docs/42-sop-library.md)
+- [43: Alternative Sites](docs/43-alternative-sites.md)
 
 ## Key files
 
