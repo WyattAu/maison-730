@@ -1,0 +1,137 @@
+{
+  "open": [
+    {
+      "id": "A1",
+      "description": "SAA valuation roll entry (G12 0UE)",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "A4",
+      "description": "UBDC CCTV counts",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "A5",
+      "description": "Monthly review-count deltas for competitors",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "A6",
+      "description": "Automated Deliveroo menu scrape",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "A7",
+      "description": "Instagram last-post watcher",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "A8",
+      "description": "SPT FOI: hourly Hillhead entries",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "D4",
+      "description": "Re-vendor voice-lint pinned to a canon commit",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "D5",
+      "description": "json-envelope crate in any Rust collector",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "D6",
+      "description": "fetch-kit supplier-price collector",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "D7",
+      "description": "sg-mcp FARMIDX fix (4 bad series dirs)",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "D8",
+      "description": "Omni templates for the next venture repo",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "D9",
+      "description": "Register incidents in estate-registries (EP-5)",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "D10",
+      "description": "clawdius evolve loop over maison730",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "E1",
+      "description": "Model generated from a declarative spec",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "F3",
+      "description": "Grosvenor annual agreement",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "F4",
+      "description": "SEIS/EIS structuring if raising",
+      "status": "OPEN",
+      "source": "23-expansion-backlog.md"
+    },
+    {
+      "id": "149",
+      "description": "voice-lint as a pinned submodule",
+      "status": "OPEN",
+      "source": "25-expansion-backlog-3.md"
+    },
+    {
+      "id": "202",
+      "description": "fetch-kit for the Companies House watcher",
+      "status": "OPEN",
+      "source": "26-expansion-backlog-4.md"
+    },
+    {
+      "id": "209",
+      "description": "Sales-vs-weather validation once live",
+      "status": "OPEN",
+      "source": "27-expansion-backlog-5.md"
+    },
+    {
+      "id": "256",
+      "description": "Franchise readiness checklist",
+      "status": "OPEN",
+      "source": "30-expansion-backlog-6.md"
+    },
+    {
+      "id": "350",
+      "description": "Archive dead estate repos (estate-review pass)",
+      "status": "OPEN",
+      "source": "32-expansion-backlog-7.md"
+    },
+    {
+      "id": "351",
+      "description": "Re-check kit candidacy after the next venture",
+      "status": "OPEN",
+      "source": "32-expansion-backlog-7.md"
+    }
+  ],
+  "total": 357
+}
