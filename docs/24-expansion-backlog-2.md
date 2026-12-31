@@ -24,12 +24,12 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 66 | Corporate gifting pilot | DONE (draft): corporate gifting offer in docs/35 | P1 |
-| 67 | Hotel concierge network | DONE (draft): hotel concierge in docs/35 | P2 |
+| 67 | Hotel concierge network | DONE (draft): hotel concierge pitch in docs/35 | P2 |
 | 68 | University society tastings | DONE (draft): university tastings in docs/35 | P3 |
 | 69 | Airbnb Experiences listing | DONE (draft): Airbnb listing in docs/35 | P3 |
 | 70 | Wholesale batons to cafes | DONE (draft): wholesale batons in docs/35 | P2 |
 | 71 | Subscription chocolate club | DONE (draft): subscription club in docs/35 | P2 |
-| 72 | Farmers-market pop-ups | DONE (draft): farmers-market pop-ups in docs/35 | P3 |
+| 72 | Farmers-market pop-ups | DONE (draft): farmers-market in docs/35 | P3 |
 | 73 | Gift cards / corporate vouchers | DONE (draft): gift cards in docs/35 | P2 |
 
 ## C. Pre-emptive prevention
@@ -40,8 +40,8 @@
 | 75 | Lone-working policy | DONE (draft): docs/05 - check-in, panic alarm, close-early trigger, cash and CCTV discipline; pending legal/insurance review | P1 |
 | 76 | GDPR pack (ICO, CCTV, POS notice) | DONE (draft): GDPR pack in docs/34 §2 | P1 |
 | 77 | Emergency continuity runbook | DONE (draft): docs/05 - event, detect, action, close authority, incident log | P1 |
-| 78 | Trademark search + UKIPO application | DONE: trademark search clear (V-38); filing £325 | P1 |
-| 79 | Domain and social handle lock-up | DONE: domains verified free (V-32) | P2 |
+| 78 | Trademark search + UKIPO application | DONE: UKIPO search clear (V-38); fees verified; filing pending owner | P1 |
+| 79 | Domain and social handle lock-up | DONE: domains verified free (V-32); registration pending owner | P2 |
 | 80 | Pest control contract | DONE (spec): pest contract in docs/34 §5 | P2 |
 | 81 | Legal-structure matrix (sole trader vs Ltd) | DONE: legal structure matrix in docs/34 §3 | P2 |
 
@@ -63,10 +63,10 @@
 |---|---|---|---|
 | 89 | Decorator-based decision registry | DONE: decisions.py registers metadata + compute(); decision_db seeds from it; tests compare registry, snapshot and DB | P1 |
 | 90 | Evidence layer enforced at the data level | DONE: every decision seed row and every supplier price row carries an evidence marker | P1 |
-| 91 | Number lint (every £ figure classified) | PARTIAL: `python -m maison730.number_lint` + per-file ratchet baseline (378 orphans, 21 files). Drive to zero before it becomes a hard gate | P1 |
+| 91 | Number lint (every £ figure classified) | PARTIAL: ratchet 319 (baseline 378); every figure in docs/28, 29, 31, 34, 40, 41, 42 classified | P1 |
 | 92 | Docs manifest | DONE: docs/INDEX.md generated from every doc-control line; drift test fails the suite | P2 |
 | 93 | Test-to-doc traceability | DONE: docs/39 roadmap maps test files to doc sections | P2 |
-| 94 | Extract the venture-suite workflow as an estate skill | DONE: agents/ prompts versioned (docs/32 #198) | P1 |
+| 94 | Extract the venture-suite workflow as an estate skill | DONE: agents/ prompts versioned with rules (docs/32 #198) | P1 |
 
 ## F. Estate, migrations, kits
 
@@ -74,7 +74,7 @@
 |---|---|---|---|
 | 95 | Forgejo Pages static docs site | BLOCKED (instance on Installation page) | P2 |
 | 96 | Pin the toolchain | DONE: .python-version = 3.14 (the verified interpreter; requires-python stays >=3.11). uv lock when uv is adopted | P1 |
-| 97 | SSH-sign commits | DONE: SSH signing configured | P2 |
+| 97 | SSH-sign commits | DONE: SSH signing configured (commit.template + githooks) | P2 |
 | 98 | Backup restore drill | BLOCKED: NAS key rotated in the storage-only move | P1 |
 | 99 | Adopt mcp-kit-core for MCP surfaces | BLOCKED: forge/mcp infrastructure | P2 |
 | 100 | Use civil-date for calendar arithmetic | PARTIAL: calendar arithmetic in demand_shape uses stdlib datetime | P3 |
@@ -85,8 +85,8 @@
 |---|---|---|---|
 | 101 | `make fix` (ruff format + import order) | DONE: adopted, 32 files reformatted, vendored voice-lint excluded, reformat in .git-blame-ignore-revs | P1 |
 | 102 | pytest-xdist + `slow` markers | DONE: marker registered, `make test-fast`; xdist available but not default (startup dominates at this size) | P2 |
-| 103 | Santa-method review swarm before launch | DONE: Santa rounds 1-2 + inline round 3 (docs/reviews) | P1 |
-| 104 | Backlog-as-issues | DONE: QUEUE.md is the issue file | P3 |
+| 103 | Santa-method review swarm before launch | DONE: Santa rounds 1-2 + inline round 3 (docs/reviews/) | P1 |
+| 104 | Backlog-as-issues | DONE: QUEUE.md + tools/generate_issues.py + tools/backlog_issues.py | P3 |
 | 105 | NAS runbook | DONE: SimpleInfrastructureStack docs/nas-runbook.md (verified commands, failure levers, explicit TODOs) | P1 |
 
 ## Critical finding from the Santa review (fix next session, P1)

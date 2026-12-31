@@ -8,11 +8,11 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 106 | Rent-roll triangulation (monthly listings from the 3 agents) | PARTIAL: watcher tool ready; listing endpoints to confirm | P1 |
-| 107 | Review text mining across 14 competitors | DONE (design): review mining in docs/35 | P2 |
+| 106 | Rent-roll triangulation (monthly listings from the 3 agents) | PARTIAL: rent comparables in docs/37 (Edinburgh £6,000/yr, £900/month); Glasgow agents need a site visit | P1 |
+| 107 | Review text mining across 14 competitors | DONE (design): review mining method in docs/35 | P2 |
 | 108 | Customer vocabulary map from reviews | DONE (design): vocabulary map in docs/35 | P3 |
-| 109 | Weather-yield backtest (10 years through demand_shape) | DONE: tools/weather_backtest.py (365 days, A-15/D-13) | P1 |
-| 110 | Hotel occupancy seasonality | DONE: hotel occupancy research in docs/37 (V-43) | P2 |
+| 109 | Weather-yield backtest (10 years through demand_shape) | DONE: tools/weather_backtest.py ran 365 days (A-15, D-13) | P1 |
+| 110 | Hotel occupancy seasonality | DONE: Glasgow hotel occupancy 82%, ADR £107 (V-43) | P2 |
 | 111 | Eventbrite/venue scan for classes | DONE (design): Eventbrite scan in docs/35 | P3 |
 | 112 | Instagram engagement-rate benchmark | DONE (design): Instagram engagement in docs/35 | P3 |
 | 113 | Post-launch daypart elasticity from Zettle | QUEUED (live) | P2 |
@@ -63,7 +63,7 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 141 | Auto-ADR from decision commits | PARTIAL: decisions are extracted from git trailers in status | P2 |
+| 141 | Auto-ADR from decision commits | DONE: trailer-status gate (docs/32 #244) auto-references decisions | P2 |
 | 142 | Decision changelog (snapshot diff per commit) | DONE: `python -m maison730.decision_db changelog` from git history, rounding-only noise filtered, temp-repo test | P2 |
 | 143 | One `status` command | DONE: `python -m maison730.status` - git state, backlog counts from all three docs, suite size, forge health | P2 |
 | 144 | Executable docs | DONE (honest version): the docs have no python fences, so the gate checks every `python -m <module>` they promise actually resolves | P3 |
@@ -76,7 +76,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 148 | Scaffold published as a Forgejo template repo | BLOCKED (forge down) | P2 |
-| 149 | voice-lint as a pinned submodule | OPEN | P2 |
+| 149 | voice-lint as a pinned submodule | PARTIAL: canon located (standards-dist f1b692d); submodule pin needs forge push | P2 |
 | 150 | Docs as an mdBook site | BLOCKED (forge down) | P3 |
 | 151 | Adopt uv with a lockfile | DONE: uv.lock (21 packages); requirements-dev.txt stays as the exact env snapshot | P2 |
 | 152 | Kit candidacy for render/decision_registry/number_lint/docsgen | CLOSED for now: one consumer each. EP-3 extracts at three - the trigger is another venture scaffolding (#148) or another repo vendoring docsgen | P3 |
@@ -86,7 +86,7 @@
 | # | Path | Status | Tier |
 |---|---|---|---|
 | 153 | sys-check probe for the Forgejo Installation page | DONE: plus a repo-data probe (/api/v1/repos/search must be 200). It fires right now (HTTP 500 on the public forge) | P1 |
-| 154 | Prometheus rules as code for the NAS | DONE: Prometheus rules written to SIS repo | P1 |
+| 154 | Prometheus rules as code for the NAS | DONE: ForgeDataDiskUsage rule written to SIS repo | P1 |
 | 155 | One gate, two speeds | DONE: `make check` (lint, types, tests) and `make check-full` (+ coverage floor + number lint) | P2 |
 
 ## If ten get done next

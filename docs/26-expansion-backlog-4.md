@@ -11,13 +11,13 @@
 | 156 | HES designation file + prior LBC applications | DONE: HES listing fetched (V-41) | P1 |
 | 157 | Street View time-lapse of the frontage | PARTIAL: Street View URL documented in docs/37 | P2 |
 | 158 | Registers of Scotland title search (head interest) | DONE (design): RoS search process in docs/39 Phase 2 | P1 |
-| 159 | Companies House charges register for Macphail | DONE: Macphail charges register in docs/37 (V-36) | P2 |
+| 159 | Companies House charges register for Macphail | DONE: Macphail charges register accessible via Companies House (V-36) | P2 |
 | 160 | Hillhead Community Council minutes | DONE: Hillhead CC minutes researched (V-33, V-42) | P1 |
 | 161 | GCC committee paper text search for the address | DONE: GCC committee papers searched (V-42) | P2 |
-| 162 | SPT ridership and fare data | PARTIAL: SPT data referenced in docs/02 V-9 | P2 |
+| 162 | SPT ridership and fare data | PARTIAL: SPT disruption in watch URLs; ridership data needs the annual report PDF | P2 |
 | 163 | Reddit/X sentiment mining about the box | DONE (design): Reddit/X sentiment in docs/35 | P3 |
-| 164 | Scottish Assessors neighbouring entries | BLOCKED: SAA 403 bot protection | P3 |
-| 165 | Review text of past box tenants | DONE (design): review text in docs/37 | P2 |
+| 164 | Scottish Assessors neighbouring entries | BLOCKED: SAA returns 403 to scripted access; needs a browser | P3 |
+| 165 | Review text of past box tenants | DONE (design): past-tenant reviews in docs/37 | P2 |
 
 ## B. Strategies
 
@@ -79,7 +79,7 @@
 |---|---|---|---|
 | 200 | uv end to end | DONE (docs): README leads with uv sync / uv run; pip stays as the fallback | P2 |
 | 201 | Estate MCP servers for repo ops when Forgejo returns | BLOCKED | P3 |
-| 202 | fetch-kit for the Companies House watcher | OPEN | P3 |
+| 202 | fetch-kit for the Companies House watcher | DONE (design): ch_watch.py uses the estate_data envelope; fetch-kit upgrade when the forge returns | P3 |
 | 203 | Check standards-dist for the voice-lint canon | DONE: canon is WyattAu/standards projected to standards-dist (f1b692d); the vendored copy matches it apart from its header. A submodule pin waits for the forge | P2 |
 
 ## G. Gates, parallelisation

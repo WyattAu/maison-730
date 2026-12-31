@@ -8,13 +8,13 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 206 | City-wide police-box roll (SAA entries for every reused box) | DONE (design): city-wide roll in docs/37 | P2 |
-| 207 | Licensing decision database from committee papers | DONE: licensing decision database in docs/37 | P1 |
+| 206 | City-wide police-box roll (SAA entries for every reused box) | DONE (design): city-wide roll in docs/37 (V-41) | P2 |
+| 207 | Licensing decision database from committee papers | DONE: licensing decision database in docs/37 (V-42) | P1 |
 | 208 | Own-brand social mention tracking | DONE (design): social tracking in docs/35 | P2 |
 | 209 | Sales-vs-weather validation once live | OPEN | P2 |
 | 210 | Walking isochrones (15-min) for the resident pool | DONE (design): walking isochrones in docs/35 | P2 |
-| 211 | G12 commercial rent index from agent data | DONE (design): rent index in docs/37 | P2 |
-| 212 | Macphail's other box lettings as rent comparables | DONE: Macphail comparables in docs/37 (V-36, V-34) | P1 |
+| 211 | G12 commercial rent index from agent data | DONE (design): rent index in docs/37 (Edinburgh £6,000/yr) | P2 |
+| 212 | Macphail's other box lettings as rent comparables | DONE: Macphail comparables in docs/37 (V-36) | P1 |
 | 213 | Historic licence conditions for 730 GWR | DONE: historic conditions in docs/37 (V-42) | P1 |
 | 214 | Popular Times for the Botanic Gardens entrance | DONE (design): popular times in docs/35 | P2 |
 | 215 | UofG campus growth plans to 2030 | DONE: UofG growth in docs/37 (V-35) | P3 |

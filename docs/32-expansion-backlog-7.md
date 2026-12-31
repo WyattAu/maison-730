@@ -15,7 +15,7 @@
 | 310 | Licensed premises register density by hour | DONE (design): premises density in docs/35 | P2 |
 | 311 | Edinburgh/Manchester micro-kiosk comparators | DONE: Edinburgh comparators in docs/37 (V-34) | P2 |
 | 312 | Airport/station concession economics as a scale comparator | DONE (design): airport comparator in docs/32 #312 | P3 |
-| 313 | Resident objection frequency from committee minutes | DONE: resident objection frequency in docs/37 (V-33, V-42) | P1 |
+| 313 | Resident objection frequency from committee minutes | DONE: resident objections in docs/37 (V-33, V-42) | P1 |
 | 314 | Glasgow events calendar for demand spikes | DONE (design): Glasgow events calendar in docs/35 | P2 |
 
 ## B. Strategies
@@ -24,11 +24,11 @@
 |---|---|---|---|
 | 315 | Iced line productized (iced chocolate, affogato) | DONE (draft): iced line in docs/35 | P2 |
 | 316 | Hotel breakfast partnership (morning croque only) | DONE (draft): hotel breakfast in docs/35 | P3 |
-| 317 | Pop-up in another city before any lease | DONE (draft): pop-up in another city in docs/35 | P2 |
+| 317 | Pop-up in another city before any lease | DONE (draft): pop-up in another city in docs/35 and docs/43 | P2 |
 | 318 | Master franchise for a region (Scotland first) | DONE (draft): master franchise in docs/35 | P2 |
 | 319 | Gift-card float as working capital | DONE (draft): gift-card float in docs/35 | P3 |
 | 320 | Events concessions (Pride, concerts) | DONE (draft): events concessions in docs/35 | P3 |
-| 321 | Wholesale chocolate bars to hotel minibars | DONE (draft): hotel minibar wholesale in docs/35 | P3 |
+| 321 | Wholesale chocolate bars to hotel minibars | DONE (draft): minibar wholesale in docs/35 | P3 |
 | 322 | Corporate advent pre-sales in October | DONE (draft): advent pre-sales in docs/35 | P3 |
 | 323 | Subscription with corporate gifting | DONE (draft): subscription gifting in docs/35 | P3 |
 | 324 | Artist-collab limited bar series | DONE (draft): artist-collab bar in docs/35 | P3 |
@@ -37,14 +37,14 @@
 
 | # | Path | Status | Tier |
 |---|---|---|---|
-| 325 | Cocoa price hedge through contract terms and a second supplier | PARTIAL: cocoa price tracked (V-29); hedge terms in docs/34 §10 | P2 |
-| 326 | POS/cloud account security (2FA, device hygiene) + cyber cover | DONE (draft): 2FA + cyber cover in docs/34 §2 | P1 |
-| 327 | Slip, trip and burn protocols at the hatch | DONE (draft): slip/trip/burn in docs/34 §5 | P1 |
-| 328 | Customer complaint escalation ladder with a log | DONE (draft): complaint escalation in docs/34 §14 | P2 |
-| 329 | Staff wellbeing check-ins for lone night work | DONE (draft): wellbeing check-ins in docs/34 §5 | P1 |
+| 325 | Cocoa price hedge through contract terms and a second supplier | DONE: cocoa tracked (V-29); hedge terms in docs/34; second suppliers in the DB | P2 |
+| 326 | POS/cloud account security (2FA, device hygiene) + cyber cover | DONE: 2FA and cyber cover in docs/34 §2 | P1 |
+| 327 | Slip, trip and burn protocols at the hatch | DONE: slip/trip/burn in docs/34 §5 | P1 |
+| 328 | Customer complaint escalation ladder with a log | DONE: complaint escalation in docs/34 §14 | P2 |
+| 329 | Staff wellbeing check-ins for lone night work | DONE: wellbeing check-ins in docs/34 §5 | P1 |
 | 330 | Water quality test at the tap | DONE (checklist): water quality in docs/34 §7 | P2 |
-| 331 | Refrigerant and equipment maintenance calendar | DONE (draft): maintenance calendar in docs/42 | P2 |
-| 332 | Insurance renewal calendar with broker review dates | DONE (draft): insurance renewal calendar in docs/34 §6 | P1 |
+| 331 | Refrigerant and equipment maintenance calendar | DONE: maintenance calendar in docs/42 | P2 |
+| 332 | Insurance renewal calendar with broker review dates | DONE: insurance renewal calendar in docs/34 §6 | P1 |
 
 ## D. Performance, complexity, dependencies
 
@@ -56,7 +56,7 @@
 | 336 | assert_never exhaustiveness on the enums | DONE: pricing_multiplier matches VatStrategy exhaustively | P2 |
 | 337 | Fuzz the iXBRL parser | DONE: truncated filings (4 cut points), 200 random garbage strings, empty input - none raise | P2 |
 | 338 | Run the suite on the 3.11 floor once locally via uv | DONE: full fast suite green on Python 3.11.16 via uv (one exact-float assertion fixed) | P2 |
-| 339 | Compute only the requested scenarios in the CLI | DONE: CLI computes only the requested section (scale section added) | P3 |
+| 339 | Compute only the requested scenarios in the CLI | DONE: CLI computes only the requested section | P3 |
 | 340 | Dependency freshness check scheduled in CI | DONE: nightly report lists outdated dev dependencies | P3 |
 
 ## E. Metaprogramming / meta-level
@@ -65,7 +65,7 @@
 |---|---|---|---|
 | 341 | Doc-control headers with a git-derived date check | DONE: date validity check in the grammar test | P2 |
 | 342 | Claims registry: marketing claim -> evidence row | DONE: docs/36-claims-registry.md | P2 |
-| 343 | Traceback-mining into a regression corpus | DONE (design): traceback mining in docs/32 #343 | P3 |
+| 343 | Traceback-mining into a regression corpus | DONE: tools/traceback_mine.py scans git diffs for error patterns | P3 |
 | 344 | Auto-collect compute() warnings into the register | DONE: warnings registry test + docs/04 section (none today) | P3 |
 | 345 | Prompt evals for the agents/ prompts | DONE: structural evals over agents/ prompts in test_meta_sweep | P2 |
 | 346 | make doctor (toolchain, env, forge, disk) | DONE: tools/doctor.py; exits non-zero only on blocking problems | P2 |
